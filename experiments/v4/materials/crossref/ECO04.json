@@ -1,0 +1,742 @@
+{
+  "branch_id": "ECO04",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "trade creation diversion trade agreements bilateral tariffs gravity empirical",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:06.442321+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.22492/ijss.3.1.01",
+      "record_url": "https://doi.org/10.22492/ijss.3.1.01",
+      "titles": [
+        "Trade Creation and Trade Diversion of ASEAN’s Preferential Trade Agreements"
+      ],
+      "journal": [
+        "IAFOR Journal of the Social Sciences"
+      ],
+      "author_names": [
+        "Wanasin Sattayanuwat",
+        "Nantarat Tangvitoontham"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          3,
+          8
+        ],
+        "published": [
+          2018,
+          3,
+          8
+        ],
+        "published-online": [
+          2018,
+          3,
+          8
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.54418/ca-92.194",
+      "record_url": "https://doi.org/10.54418/ca-92.194",
+      "titles": [
+        "Pak-Afghan Bilateral Trade:"
+      ],
+      "journal": [
+        "Central Asia"
+      ],
+      "author_names": [
+        "Ahmad Farhan Saeed",
+        "Ubaid Ullah"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          7,
+          21
+        ],
+        "published": [
+          2023,
+          7,
+          21
+        ],
+        "published-online": [
+          2023,
+          7,
+          21
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.16980/jitc.15.4.201908.233",
+      "record_url": "https://doi.org/10.16980/jitc.15.4.201908.233",
+      "titles": [
+        "A Study on the Relationship between FTA and Agricultural Trade Using Gravity Model: Based on Trade Creation and Diversion Effects"
+      ],
+      "journal": [
+        "Korea International Trade Research Institute"
+      ],
+      "author_names": [
+        "Hyun-Soo Kang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          8,
+          31
+        ],
+        "published": [
+          2019,
+          8,
+          31
+        ],
+        "published-online": [
+          2019,
+          8,
+          31
+        ],
+        "published-print": [
+          2019,
+          8,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1111/twec.13126",
+      "record_url": "https://doi.org/10.1111/twec.13126",
+      "titles": [
+        "Trade agreements and Latin American trade (creation and diversion) and welfare"
+      ],
+      "journal": [
+        "The World Economy"
+      ],
+      "author_names": [
+        "Ayman El Dahrawy Sánchez‐Albornoz",
+        "Jacopo Timini"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          4,
+          8
+        ],
+        "published": [
+          2021,
+          4,
+          8
+        ],
+        "published-online": [
+          2021,
+          4,
+          8
+        ],
+        "published-print": [
+          2021,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.34260/jaebs.733",
+      "record_url": "https://doi.org/10.34260/jaebs.733",
+      "titles": [
+        "The Role of Trade Agreements in Trade Creation or Trade Diversion: A Case of Pakistan"
+      ],
+      "journal": [
+        "Journal of Applied Economics and Business Studies"
+      ],
+      "author_names": [
+        "Ali Waqar Ahmad Khan",
+        "Muhammad Ishaq",
+        "Muhammad Azam Niazi"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          9,
+          30
+        ],
+        "published": [
+          2023,
+          9,
+          30
+        ],
+        "published-online": [
+          2023,
+          9,
+          30
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1111/caje.12611",
+      "record_url": "https://doi.org/10.1111/caje.12611",
+      "titles": [
+        "Trade creation and trade diversion in deep agreements"
+      ],
+      "journal": [
+        "Canadian Journal of Economics/Revue canadienne d'économique"
+      ],
+      "author_names": [
+        "Aaditya Mattoo",
+        "Alen Mulabdic",
+        "Michele Ruta"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          8
+        ],
+        "published": [
+          2022,
+          8
+        ],
+        "published-online": [
+          2022,
+          8,
+          15
+        ],
+        "published-print": [
+          2022,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1007/s13132-023-01108-z",
+      "record_url": "https://doi.org/10.1007/s13132-023-01108-z",
+      "titles": [
+        "Trade Diversion and Creation Effect of Free Trade Agreements in ASEAN: Do Institutions Matter?"
+      ],
+      "journal": [
+        "Journal of the Knowledge Economy"
+      ],
+      "author_names": [
+        "Abdulkareem Alhassan",
+        "Cem Payaslioğlu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          1,
+          21
+        ],
+        "published": [
+          2023,
+          1,
+          21
+        ],
+        "published-online": [
+          2023,
+          1,
+          21
+        ],
+        "published-print": [
+          2024,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.25295/fsecon.1677273",
+      "record_url": "https://doi.org/10.25295/fsecon.1677273",
+      "titles": [
+        "The Impact of European Union's Free Trade Agreements on Türkiye’s Foreign Trade: Trade Diversion"
+      ],
+      "journal": [
+        "Fiscaoeconomia"
+      ],
+      "author_names": [
+        "Cüneyt Çatuk"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          11,
+          27
+        ],
+        "published": [
+          2025,
+          11,
+          27
+        ],
+        "published-online": [
+          2025,
+          11,
+          27
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1007/s10290-020-00389-9",
+      "record_url": "https://doi.org/10.1007/s10290-020-00389-9",
+      "titles": [
+        "Trade creation and trade diversion of economic integration agreements revisited: a constrained panel pseudo-maximum likelihood approach"
+      ],
+      "journal": [
+        "Review of World Economics"
+      ],
+      "author_names": [
+        "Michael Pfaffermayr"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          9,
+          19
+        ],
+        "published": [
+          2020,
+          9,
+          19
+        ],
+        "published-online": [
+          2020,
+          9,
+          19
+        ],
+        "published-print": [
+          2020,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.17549/gbfr.2025.30.12.213",
+      "record_url": "https://doi.org/10.17549/gbfr.2025.30.12.213",
+      "titles": [
+        "Unpacking the EU–Vietnam Free Trade Agreement: Phased Impacts on Trade Creation and Trade Diversion"
+      ],
+      "journal": [
+        "GLOBAL BUSINESS FINANCE REVIEW"
+      ],
+      "author_names": [
+        "Giang Nguyen Giang Nguyen",
+        "Mai Vu Mai Vu",
+        "Van Cao Van Cao"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12,
+          31
+        ],
+        "published": [
+          2025,
+          12,
+          31
+        ],
+        "published-online": [
+          2025,
+          12,
+          31
+        ],
+        "published-print": [
+          2025,
+          12,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.23917/mijeb.v1i1.7299",
+      "record_url": "https://doi.org/10.23917/mijeb.v1i1.7299",
+      "titles": [
+        "THE IMPACTS OF AFTA-COMMON EFFECTIVE PREFERENTIAL TARIFFS ON THE TRADE DIVERSION AND TRADE CREATION OF  SYNTHETIC RUBBER AND FACTICE FROM OIL IN INDONESIA"
+      ],
+      "journal": [
+        "Muhammadiyah International Journal of Economics and Business"
+      ],
+      "author_names": [
+        "Faizal Amir",
+        "Idah Zuhroh"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          12,
+          10
+        ],
+        "published": [
+          2018,
+          12,
+          10
+        ],
+        "published-online": [
+          2018,
+          12,
+          10
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1007/s00181-019-01723-3",
+      "record_url": "https://doi.org/10.1007/s00181-019-01723-3",
+      "titles": [
+        "The trade creation effects of Africa’s reciprocal vis-à-vis non-reciprocal trade agreements"
+      ],
+      "journal": [
+        "Empirical Economics"
+      ],
+      "author_names": [
+        "Samuel Admassu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          6,
+          29
+        ],
+        "published": [
+          2019,
+          6,
+          29
+        ],
+        "published-online": [
+          2019,
+          6,
+          29
+        ],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1371/journal.pone.0249118",
+      "record_url": "https://doi.org/10.1371/journal.pone.0249118",
+      "titles": [
+        "The impact of preferential trade agreements on bilateral trade: A structural gravity model analysis"
+      ],
+      "journal": [
+        "PLOS ONE"
+      ],
+      "author_names": [
+        "Xing Yao",
+        "Yongzhong Zhang",
+        "Rizwana Yasmeen",
+        "Zhen Cai"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          3,
+          30
+        ],
+        "published": [
+          2021,
+          3,
+          30
+        ],
+        "published-online": [
+          2021,
+          3,
+          30
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.35611/jkt.2023.27.5.153",
+      "record_url": "https://doi.org/10.35611/jkt.2023.27.5.153",
+      "titles": [
+        "The Effect of Trade Agreements on Korea’s Bilateral Trade Volume: Mitigating the Impact of Economic Uncertainty in Trading Countries"
+      ],
+      "journal": [
+        "Journal of Korea Trade"
+      ],
+      "author_names": [
+        "Korea Trade Research Association",
+        "Heedae Park",
+        "Jiyoung An"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          10,
+          31
+        ],
+        "published": [
+          2023,
+          10,
+          31
+        ],
+        "published-online": [
+          2023,
+          10,
+          31
+        ],
+        "published-print": [
+          2023,
+          10,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.48001/jbmis.1101003",
+      "record_url": "https://doi.org/10.48001/jbmis.1101003",
+      "titles": [
+        "A Gravity Model Analysis of China’s Bilateral Trade Flows: The Role of Free Trade Agreements and Exchange Rates"
+      ],
+      "journal": [
+        "Journal of Business Management and Information Systems"
+      ],
+      "author_names": [
+        "Abhishree ."
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          6,
+          22
+        ],
+        "published": [
+          2024,
+          6,
+          22
+        ],
+        "published-online": [
+          2024,
+          6,
+          22
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.21275/sr22511103712",
+      "record_url": "https://doi.org/10.21275/sr22511103712",
+      "titles": [
+        "Trade Diversion Effects and Export Losses Generated by Tariffs for the Chinese and the U.S. Exporting Sectors in the Context of the Trade War"
+      ],
+      "journal": [
+        "International Journal of Science and Research (IJSR)"
+      ],
+      "author_names": [
+        "Cristian Inderkumer"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          5,
+          5
+        ],
+        "published": [
+          2022,
+          5,
+          5
+        ],
+        "published-online": [
+          2022,
+          5,
+          5
+        ],
+        "published-print": [
+          2022,
+          5,
+          5
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.21511/ppm.22(1).2024.49",
+      "record_url": "https://doi.org/10.21511/ppm.22(1).2024.49",
+      "titles": [
+        "Trade creation and export diversion: Thailand’s plastic and rubber under the ASEAN-China free trade agreement"
+      ],
+      "journal": [
+        "Problems and Perspectives in Management"
+      ],
+      "author_names": [
+        "Sasawalai Tonsakunthaweeteam"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          3,
+          19
+        ],
+        "published": [
+          2024,
+          3,
+          19
+        ],
+        "published-online": [
+          2024,
+          3,
+          19
+        ],
+        "published-print": [
+          2024,
+          3,
+          19
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1016/j.econmod.2016.09.014",
+      "record_url": "https://doi.org/10.1016/j.econmod.2016.09.014",
+      "titles": [
+        "Trade creation, trade diversion and imbalances in the EMU"
+      ],
+      "journal": [
+        "Economic Modelling"
+      ],
+      "author_names": [
+        "Piero Esposito"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          1
+        ],
+        "published": [
+          2017,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2017,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.2139/ssrn.3457319",
+      "record_url": "https://doi.org/10.2139/ssrn.3457319",
+      "titles": [
+        "Gravity Estimations with FDI Bilateral Data: Potential FDI Effects of Deep Preferential Trade Agreements"
+      ],
+      "journal": [
+        "SSRN Electronic Journal"
+      ],
+      "author_names": [
+        "Henk Kox",
+        "Hugo Rojas-Romagosa"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019
+        ],
+        "published": [
+          2019
+        ],
+        "published-online": [],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.11648/j.ijber.20221103.20",
+      "record_url": "https://doi.org/10.11648/j.ijber.20221103.20",
+      "titles": [
+        "Evaluating Trade Creation and Trade Diversion Effects Between Egypt and COMESA: Evidence from Gravity Model"
+      ],
+      "journal": [
+        "International Journal of Business and Economics Research"
+      ],
+      "author_names": [
+        "Mosaad Mohamed Ismail Elgayish",
+        "Ahmed Abdelmaksoud Abdelaziz Ali"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          6,
+          29
+        ],
+        "published": [
+          2022,
+          6,
+          29
+        ],
+        "published-online": [
+          2022,
+          6,
+          29
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "lookup_errors": [
+    "HTTPStatusError"
+  ],
+  "status": "retrieved",
+  "total_results": 343324
+}

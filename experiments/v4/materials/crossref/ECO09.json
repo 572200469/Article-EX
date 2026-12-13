@@ -1,0 +1,707 @@
+{
+  "branch_id": "ECO09",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "environmental regulation carbon emissions trading firm innovation empirical",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:11.367932+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.1016/j.frl.2022.103051",
+      "record_url": "https://doi.org/10.1016/j.frl.2022.103051",
+      "titles": [
+        "Environmental regulation and green innovation: Evidence from China's carbon emissions trading policy"
+      ],
+      "journal": [
+        "Finance Research Letters"
+      ],
+      "author_names": [
+        "Menghe Liu",
+        "Yuxiao Li"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          8
+        ],
+        "published": [
+          2022,
+          8
+        ],
+        "published-online": [],
+        "published-print": [
+          2022,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1007/s10640-020-00406-3",
+      "record_url": "https://doi.org/10.1007/s10640-020-00406-3",
+      "titles": [
+        "Structural, Innovation and Efficiency Effects of Environmental Regulation: Evidence from China’s Carbon Emissions Trading Pilot"
+      ],
+      "journal": [
+        "Environmental and Resource Economics"
+      ],
+      "author_names": [
+        "Cenjie Liu",
+        "Chunbo Ma",
+        "Rui Xie"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          2,
+          27
+        ],
+        "published": [
+          2020,
+          2,
+          27
+        ],
+        "published-online": [
+          2020,
+          2,
+          27
+        ],
+        "published-print": [
+          2020,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1016/j.cesys.2025.100299",
+      "record_url": "https://doi.org/10.1016/j.cesys.2025.100299",
+      "titles": [
+        "Can market-oriented environmental regulation achieve synergistic reduction of atmospheric pollution and carbon emissions? Evidence from China's carbon emissions trading policy"
+      ],
+      "journal": [
+        "Cleaner Environmental Systems"
+      ],
+      "author_names": [
+        "Yuechao Zhao",
+        "Yin Feng",
+        "Jun Shen",
+        "Yijie He"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          9
+        ],
+        "published": [
+          2025,
+          9
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.57030/23364890.cemj.31.2.25",
+      "record_url": "https://doi.org/10.57030/23364890.cemj.31.2.25",
+      "titles": [
+        "Environmental Regulation, technological innovation and firm performance-Empirical Evidence from Yangtze River Delta Region, China"
+      ],
+      "journal": [
+        "Central European Management Journal"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023
+        ],
+        "published": [
+          2023
+        ],
+        "published-online": [],
+        "published-print": [
+          2023
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.63313/ebm.9117",
+      "record_url": "https://doi.org/10.63313/ebm.9117",
+      "titles": [
+        "Market-based environmental regulation and labor demand — An empirical study based on carbon emissions trading pilot policies"
+      ],
+      "journal": [
+        "Economics &amp; Business Management"
+      ],
+      "author_names": [
+        "Tongtong Ge",
+        "Junming Pan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10,
+          28
+        ],
+        "published": [
+          2025,
+          10,
+          28
+        ],
+        "published-online": [
+          2025,
+          10,
+          28
+        ],
+        "published-print": [
+          2025,
+          10,
+          28
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.36543/kauiibfd.2023.034",
+      "record_url": "https://doi.org/10.36543/kauiibfd.2023.034",
+      "titles": [
+        "DO ENVIRONMENTAL POLICY STRINGENCY AND INNOVATION REDUCE CARBON EMISSIONS: EMPIRICAL EVIDENCE FROM G-7 COUNTRIES"
+      ],
+      "journal": [
+        "Kafkas Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi"
+      ],
+      "author_names": [
+        "Cengizhan GÜLER",
+        "Başak ÖZARSLAN DOĞAN"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          12,
+          29
+        ],
+        "published": [
+          2023,
+          12,
+          29
+        ],
+        "published-online": [
+          2023,
+          12,
+          29
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.3389/fenvs.2024.1419720",
+      "record_url": "https://doi.org/10.3389/fenvs.2024.1419720",
+      "titles": [
+        "Impact of carbon emission trading on urban green innovation: empirical evidence from China’s carbon emission trading pilot policy"
+      ],
+      "journal": [
+        "Frontiers in Environmental Science"
+      ],
+      "author_names": [
+        "Kun Tian",
+        "Duanqiang Zhai",
+        "Shuo Han"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          9,
+          10
+        ],
+        "published": [
+          2024,
+          9,
+          10
+        ],
+        "published-online": [
+          2024,
+          9,
+          10
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.54097/fbem.v10i1.9859",
+      "record_url": "https://doi.org/10.54097/fbem.v10i1.9859",
+      "titles": [
+        "Carbon Emissions Trading and Corporate Green Technology Innovation"
+      ],
+      "journal": [
+        "Frontiers in Business, Economics and Management"
+      ],
+      "author_names": [
+        "Cheng Fu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          7,
+          17
+        ],
+        "published": [
+          2023,
+          7,
+          17
+        ],
+        "published-online": [
+          2023,
+          7,
+          17
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1007/s11356-024-31999-7",
+      "record_url": "https://doi.org/10.1007/s11356-024-31999-7",
+      "titles": [
+        "Trading our way to a greener future: how environmental rights trading reduces urban carbon emissions in China—empirical analysis based on China’s emission rights trading"
+      ],
+      "journal": [
+        "Environmental Science and Pollution Research"
+      ],
+      "author_names": [
+        "Xu Wang",
+        "Xiang Su",
+        "Yu Feng"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          2,
+          1
+        ],
+        "published": [
+          2024,
+          2,
+          1
+        ],
+        "published-online": [
+          2024,
+          2,
+          1
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1080/1331677x.2020.1771745",
+      "record_url": "https://doi.org/10.1080/1331677x.2020.1771745",
+      "titles": [
+        "Environmental regulation, innovation quality and firms’ competitivity―Quasi-natural experiment based on China’s carbon emissions trading pilot"
+      ],
+      "journal": [
+        "Economic Research-Ekonomska Istraživanja"
+      ],
+      "author_names": [
+        "Jiangfeng Hu",
+        "Qinghua Huang",
+        "Xiding Chen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          1,
+          1
+        ],
+        "published": [
+          2020,
+          1,
+          1
+        ],
+        "published-online": [
+          2020,
+          8,
+          24
+        ],
+        "published-print": [
+          2020,
+          1,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.3390/ijerph192416700",
+      "record_url": "https://doi.org/10.3390/ijerph192416700",
+      "titles": [
+        "Carbon Emissions Trading and Green Technology Innovation—A Quasi-natural Experiment Based on a Carbon Trading Market Pilot"
+      ],
+      "journal": [
+        "International Journal of Environmental Research and Public Health"
+      ],
+      "author_names": [
+        "Weiming Liu",
+        "Yating Qiu",
+        "Lijiang Jia",
+        "Hang Zhou"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          12,
+          12
+        ],
+        "published": [
+          2022,
+          12,
+          12
+        ],
+        "published-online": [
+          2022,
+          12,
+          12
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1016/j.jenvman.2024.120577",
+      "record_url": "https://doi.org/10.1016/j.jenvman.2024.120577",
+      "titles": [
+        "Reducing carbon emissions at the expense of firm physical capital investments and growing financialization? Impacts of carbon trading policy from a regression discontinuity design"
+      ],
+      "journal": [
+        "Journal of Environmental Management"
+      ],
+      "author_names": [
+        "Hongyan Liu",
+        "Hanyu Pan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          4
+        ],
+        "published": [
+          2024,
+          4
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1016/j.techfore.2020.120122",
+      "record_url": "https://doi.org/10.1016/j.techfore.2020.120122",
+      "titles": [
+        "Quantity or quality? The impacts of environmental regulation on firms’ innovation–Quasi-natural experiment based on China's carbon emissions trading pilot"
+      ],
+      "journal": [
+        "Technological Forecasting and Social Change"
+      ],
+      "author_names": [
+        "Jiangfeng Hu",
+        "Xinxin Pan",
+        "Qinghua Huang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          9
+        ],
+        "published": [
+          2020,
+          9
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.3390/su14095381",
+      "record_url": "https://doi.org/10.3390/su14095381",
+      "titles": [
+        "The Impact of Environmental Regulation and Carbon Emissions on Green Technology Innovation from the Perspective of Spatial Interaction: Empirical Evidence from Urban Agglomeration in China"
+      ],
+      "journal": [
+        "Sustainability"
+      ],
+      "author_names": [
+        "Xiaowen Wang",
+        "Shuting Wang",
+        "Yunsheng Zhang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          4,
+          29
+        ],
+        "published": [
+          2022,
+          4,
+          29
+        ],
+        "published-online": [
+          2022,
+          4,
+          29
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1016/j.apenergy.2024.124802",
+      "record_url": "https://doi.org/10.1016/j.apenergy.2024.124802",
+      "titles": [
+        "Have China's emissions trading systems reduced carbon emissions? Firm-level evidence from the power sector"
+      ],
+      "journal": [
+        "Applied Energy"
+      ],
+      "author_names": [
+        "Baixue Wang",
+        "Maosheng Duan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          1
+        ],
+        "published": [
+          2025,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1016/j.eiar.2021.106589",
+      "record_url": "https://doi.org/10.1016/j.eiar.2021.106589",
+      "titles": [
+        "Assessing the impact of emissions trading scheme on low-carbon technological innovation: Evidence from China"
+      ],
+      "journal": [
+        "Environmental Impact Assessment Review"
+      ],
+      "author_names": [
+        "Zhonglu Liu",
+        "Haibo Sun"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          7
+        ],
+        "published": [
+          2021,
+          7
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.30955/gnj.06291",
+      "record_url": "https://doi.org/10.30955/gnj.06291",
+      "titles": [
+        "Do Technological Innovation and Environmental Regulation Reduce Carbon Dioxide Emissions? Evidence from China"
+      ],
+      "journal": [
+        "Global NEST Journal"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          7,
+          24
+        ],
+        "published": [
+          2024,
+          7,
+          24
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          7,
+          24
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1016/j.eneco.2023.107282",
+      "record_url": "https://doi.org/10.1016/j.eneco.2023.107282",
+      "titles": [
+        "How to achieve both environmental protection and firm performance improvement: Based on China's carbon emissions trading (CET) policy"
+      ],
+      "journal": [
+        "Energy Economics"
+      ],
+      "author_names": [
+        "Chuanwang Sun",
+        "Ying Tie",
+        "Lili Yu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          2
+        ],
+        "published": [
+          2024,
+          2
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.3389/fenvs.2025.1604038",
+      "record_url": "https://doi.org/10.3389/fenvs.2025.1604038",
+      "titles": [
+        "Legal regulation of China’s carbon emissions trading market"
+      ],
+      "journal": [
+        "Frontiers in Environmental Science"
+      ],
+      "author_names": [
+        "Min Yu",
+        "Jia-Mei Bai",
+        "Yuqin Qiu",
+        "Yingjie Lin",
+        "Shaojun Liu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          9,
+          22
+        ],
+        "published": [
+          2025,
+          9,
+          22
+        ],
+        "published-online": [
+          2025,
+          9,
+          22
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1155/2023/9813053",
+      "record_url": "https://doi.org/10.1155/2023/9813053",
+      "titles": [
+        "Retracted: Influence of China’s Carbon Emissions Trading Scheme on Green Innovation of Enterprises"
+      ],
+      "journal": [
+        "Journal of Environmental and Public Health"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          7,
+          26
+        ],
+        "published": [
+          2023,
+          7,
+          26
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          7,
+          26
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 2002470
+}

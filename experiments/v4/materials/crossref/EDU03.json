@@ -1,0 +1,751 @@
+{
+  "branch_id": "EDU03",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "measurement invariance international student educational assessment cross cultural",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:20.869347+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.7575/aiac.ijels.v.8n.2p.16",
+      "record_url": "https://doi.org/10.7575/aiac.ijels.v.8n.2p.16",
+      "titles": [
+        "Cross-cultural Measurement Invariance of the Items in the Science Literacy Test in the Programme for International Student Assessment (PISA-2015)"
+      ],
+      "journal": [
+        "International Journal of Education and Literacy Studies"
+      ],
+      "author_names": [
+        "Betül Alatlı"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          5,
+          6
+        ],
+        "published": [
+          2020,
+          5,
+          6
+        ],
+        "published-online": [
+          2020,
+          5,
+          6
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1177/10693971241312459",
+      "record_url": "https://doi.org/10.1177/10693971241312459",
+      "titles": [
+        "Why We Need to Rethink Measurement Invariance: The Role of Measurement Invariance for Cross-Cultural Research"
+      ],
+      "journal": [
+        "Cross-Cultural Research"
+      ],
+      "author_names": [
+        "Ronald Fischer",
+        "Johannes A. Karl",
+        "Markus Luczak-Roesch",
+        "Larissa Hartle"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          1,
+          6
+        ],
+        "published": [
+          2025,
+          1,
+          6
+        ],
+        "published-online": [
+          2025,
+          1,
+          6
+        ],
+        "published-print": [
+          2025,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.14689/ejer.2016.66.22",
+      "record_url": "https://doi.org/10.14689/ejer.2016.66.22",
+      "titles": [
+        "Examination of the TIMSS 2011 Fourth Grade Mathematics Test in Terms of Cross-Cultural Measurement Invariance"
+      ],
+      "journal": [
+        "Eurasian Journal of Educational Research"
+      ],
+      "author_names": [
+        "Betul KARAKOC ALATLI",
+        "Cansu AYAN",
+        "Betul POLATDEMIR",
+        "Gulcin UZUN"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          1,
+          3
+        ],
+        "published": [
+          2017,
+          1,
+          3
+        ],
+        "published-online": [
+          2017,
+          1,
+          3
+        ],
+        "published-print": [
+          2017,
+          1,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1177/10731911221101912",
+      "record_url": "https://doi.org/10.1177/10731911221101912",
+      "titles": [
+        "Cross-Cultural Measurement Invariance of the Harvard Trauma Questionnaire Across Nine Adolescent Samples"
+      ],
+      "journal": [
+        "Assessment"
+      ],
+      "author_names": [
+        "Andrew Rasmussen",
+        "Michelle Leon",
+        "Ask Elklit"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          6,
+          14
+        ],
+        "published": [
+          2022,
+          6,
+          14
+        ],
+        "published-online": [
+          2022,
+          6,
+          14
+        ],
+        "published-print": [
+          2023,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1037/pas0000689.supp",
+      "record_url": "https://doi.org/10.1037/pas0000689.supp",
+      "titles": [
+        "Supplemental Material for Cross-Cultural Examination of Negative Alcohol-Related Consequences: Measurement Invariance of the Young Adult Alcohol Consequences Questionnaire in Spain, Argentina, and USA"
+      ],
+      "journal": [
+        "Psychological Assessment"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019
+        ],
+        "published": [
+          2019
+        ],
+        "published-online": [
+          2019,
+          1,
+          21
+        ],
+        "published-print": [
+          2019
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1177/1470595817750684",
+      "record_url": "https://doi.org/10.1177/1470595817750684",
+      "titles": [
+        "The cross-country measurement invariance of the Business Cultural Intelligence Quotient (BCIQ)"
+      ],
+      "journal": [
+        "International Journal of Cross Cultural Management"
+      ],
+      "author_names": [
+        "Andres Velez-Calle",
+        "Juan Pablo Roman-Calderon",
+        "Cristina Robledo-Ardila"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          1,
+          7
+        ],
+        "published": [
+          2018,
+          1,
+          7
+        ],
+        "published-online": [
+          2018,
+          1,
+          7
+        ],
+        "published-print": [
+          2018,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1177/0022022117717028",
+      "record_url": "https://doi.org/10.1177/0022022117717028",
+      "titles": [
+        "Multidimensional Measurement Invariance in an International Context: Fit Measure Performance With Many Groups"
+      ],
+      "journal": [
+        "Journal of Cross-Cultural Psychology"
+      ],
+      "author_names": [
+        "Dubravka Svetina",
+        "Leslie Rutkowski"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          6,
+          29
+        ],
+        "published": [
+          2017,
+          6,
+          29
+        ],
+        "published-online": [
+          2017,
+          6,
+          29
+        ],
+        "published-print": [
+          2017,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1037/pas0000353",
+      "record_url": "https://doi.org/10.1037/pas0000353",
+      "titles": [
+        "Universal happiness? Cross-cultural measurement invariance of scales assessing positive mental health."
+      ],
+      "journal": [
+        "Psychological Assessment"
+      ],
+      "author_names": [
+        "Angela Bieda",
+        "Gerrit Hirschfeld",
+        "Pia Schönfeld",
+        "Julia Brailovskaia",
+        "Xiao Chi Zhang",
+        "Jürgen Margraf"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          4
+        ],
+        "published": [
+          2017,
+          4
+        ],
+        "published-online": [
+          2017,
+          4
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1177/1073191120936359",
+      "record_url": "https://doi.org/10.1177/1073191120936359",
+      "titles": [
+        "Chinese Version of the Nine Item ARFID Screen: Psychometric Properties and Cross-Cultural Measurement Invariance"
+      ],
+      "journal": [
+        "Assessment"
+      ],
+      "author_names": [
+        "Jinbo He",
+        "Hana F. Zickgraf",
+        "Jordan M. Ellis",
+        "Zhicheng Lin",
+        "Xitao Fan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          7
+        ],
+        "published": [
+          2020,
+          7
+        ],
+        "published-online": [
+          2020,
+          7
+        ],
+        "published-print": [
+          2021,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1037/pas0000686.supp",
+      "record_url": "https://doi.org/10.1037/pas0000686.supp",
+      "titles": [
+        "Supplemental Material for Brief Form of the Perceived Social Support Questionnaire (F-SozU K-6): Validation, Norms, and Cross-Cultural Measurement Invariance in the USA, Germany, Russia, and China"
+      ],
+      "journal": [
+        "Psychological Assessment"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          12,
+          27
+        ],
+        "published": [
+          2018,
+          12,
+          27
+        ],
+        "published-online": [
+          2018,
+          12,
+          27
+        ],
+        "published-print": [
+          2019
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1177/00131644241282982",
+      "record_url": "https://doi.org/10.1177/00131644241282982",
+      "titles": [
+        "Invariance: What Does Measurement Invariance Allow Us to Claim?"
+      ],
+      "journal": [
+        "Educational and Psychological Measurement"
+      ],
+      "author_names": [
+        "John Protzko"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          10,
+          28
+        ],
+        "published": [
+          2024,
+          10,
+          28
+        ],
+        "published-online": [
+          2024,
+          10,
+          28
+        ],
+        "published-print": [
+          2025,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1016/j.infbeh.2023.101888",
+      "record_url": "https://doi.org/10.1016/j.infbeh.2023.101888",
+      "titles": [
+        "Cross-cultural measurement invariance of a developmental assessment tool in a small-scale intervention study"
+      ],
+      "journal": [
+        "Infant Behavior and Development"
+      ],
+      "author_names": [
+        "Nadine Doennecke",
+        "Janin Brandenburg",
+        "Claudia Maehler"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          11
+        ],
+        "published": [
+          2023,
+          11
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1027/1015-5759/a000476",
+      "record_url": "https://doi.org/10.1027/1015-5759/a000476",
+      "titles": [
+        "Perfectionism in Italy and the USA"
+      ],
+      "journal": [
+        "European Journal of Psychological Assessment"
+      ],
+      "author_names": [
+        "Sean P. M. Rice",
+        "Yura Loscalzo",
+        "Marco Giannini",
+        "Kenneth G. Rice"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          1
+        ],
+        "published": [
+          2020,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1177/1073191115590854",
+      "record_url": "https://doi.org/10.1177/1073191115590854",
+      "titles": [
+        "Measurement Invariance and the Five-Factor Model of Personality"
+      ],
+      "journal": [
+        "Assessment"
+      ],
+      "author_names": [
+        "David Rollock",
+        "P. Priscilla Lui"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          7,
+          28
+        ],
+        "published": [
+          2016,
+          7,
+          28
+        ],
+        "published-online": [
+          2016,
+          7,
+          28
+        ],
+        "published-print": [
+          2016,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1017/s1041610220001039",
+      "record_url": "https://doi.org/10.1017/s1041610220001039",
+      "titles": [
+        "Analyzing the invariance of measurement instruments for dementia caregivers: an opportunity for cross-cultural research"
+      ],
+      "journal": [
+        "International Psychogeriatrics"
+      ],
+      "author_names": [
+        "Isabel Cabrera",
+        "Laura Gallego-Alberto"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          9
+        ],
+        "published": [
+          2020,
+          9
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1037/pas0001270.supp",
+      "record_url": "https://doi.org/10.1037/pas0001270.supp",
+      "titles": [
+        "Supplemental Material for The Coronavirus Anxiety Scale: Cross-National Measurement Invariance and Convergent Validity Evidence"
+      ],
+      "journal": [
+        "Psychological Assessment"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          11,
+          27
+        ],
+        "published": [
+          2023,
+          11,
+          27
+        ],
+        "published-online": [
+          2023,
+          11,
+          27
+        ],
+        "published-print": [
+          2024
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1037/pas0000557",
+      "record_url": "https://doi.org/10.1037/pas0000557",
+      "titles": [
+        "Assessing the Implicit Theory of Willpower for Strenuous Mental Activities Scale: Multigroup, across-gender, and cross-cultural measurement invariance and convergent and divergent validity."
+      ],
+      "journal": [
+        "Psychological Assessment"
+      ],
+      "author_names": [
+        "Christopher M. Napolitano",
+        "Veronika Job"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          8
+        ],
+        "published": [
+          2018,
+          8
+        ],
+        "published-online": [
+          2018,
+          8
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1177/0734282918789561",
+      "record_url": "https://doi.org/10.1177/0734282918789561",
+      "titles": [
+        "The Chinese Version of the EPOCH Measure of Adolescent Well-Being: Testing Cross-Cultural Measurement Invariance"
+      ],
+      "journal": [
+        "Journal of Psychoeducational Assessment"
+      ],
+      "author_names": [
+        "Margaret L. Kern",
+        "Guang Zeng",
+        "Hanchao Hou",
+        "Kaiping Peng"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          7,
+          28
+        ],
+        "published": [
+          2018,
+          7,
+          28
+        ],
+        "published-online": [
+          2018,
+          7,
+          28
+        ],
+        "published-print": [
+          2019,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.12973/eu-jer.11.4.2243",
+      "record_url": "https://doi.org/10.12973/eu-jer.11.4.2243",
+      "titles": [
+        "Teaching and Student Evaluation Tasks: Cross-Cultural Adaptation, Psychometric Properties and Measurement Invariance of Work Tasks Motivation Scale for Teachers"
+      ],
+      "journal": [
+        "European Journal of Educational Research"
+      ],
+      "author_names": [
+        "Girum Tareke Zewude",
+        "Maria Hercz",
+        "Ngan Thi Ngoc Duong",
+        "Ferenc Pozsonyi"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          10,
+          15
+        ],
+        "published": [
+          2022,
+          10,
+          15
+        ],
+        "published-online": [
+          2022,
+          10,
+          15
+        ],
+        "published-print": [
+          2022,
+          10,
+          15
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1177/0022022117749042",
+      "record_url": "https://doi.org/10.1177/0022022117749042",
+      "titles": [
+        "On Detecting Systematic Measurement Error in Cross-Cultural Research: A Review and Critical Reflection on Equivalence and Invariance Tests"
+      ],
+      "journal": [
+        "Journal of Cross-Cultural Psychology"
+      ],
+      "author_names": [
+        "Diana Boer",
+        "Katja Hanke",
+        "Jia He"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          5,
+          21
+        ],
+        "published": [
+          2018,
+          5,
+          21
+        ],
+        "published-online": [
+          2018,
+          5,
+          21
+        ],
+        "published-print": [
+          2018,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "lookup_errors": [
+    "HTTPStatusError"
+  ],
+  "status": "retrieved",
+  "total_results": 5488503
+}

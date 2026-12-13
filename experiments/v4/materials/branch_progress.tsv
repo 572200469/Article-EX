@@ -1,0 +1,41 @@
+discipline	draw_rank	branch_id	branch_zh	pair_id	draw_status	crossref_hits	source_reviewed	chinese_ranked_source	pair_status	reserve_action
+COM	1	COM07	媒介产业、经济与管理	COM-P01	primary_proposed	20	2	pending_public_leads_only	screening_pending	not_activated
+COM	2	COM05	政治传播、公共传播与国际传播	COM-P02	primary_proposed	20	0	pending	screening_pending	not_activated
+COM	3	COM04	人际、组织与战略传播	COM-P03	primary_proposed	20	0	pending	screening_pending	not_activated
+COM	4	COM06	媒介文化、身份与跨文化传播	COM-P04	primary_proposed	20	0	pending	screening_pending	not_activated
+COM	5	COM03	媒介技术与数字传播		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+COM	6	COM08	健康、科学、环境与其他专业传播		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+COM	7	COM02	新闻研究与大众传播		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+COM	8	COM01	传播理论、传播史与研究方法		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+ECO	1	ECO06	劳动、人口与福利经济学	ECO-P01	primary_proposed	20	3	pending_public_leads_only	screening_pending	not_activated
+ECO	2	ECO04	国际经济学	ECO-P02	primary_proposed	20	0	pending	screening_pending	not_activated
+ECO	3	ECO02	微观经济学与产业组织	ECO-P03	primary_proposed	20	0	pending	screening_pending	not_activated
+ECO	4	ECO09	资源环境、区域与部门经济学	ECO-P04	primary_proposed	20	2	pending	provisional_requires_ranked_chinese_source_and_review	not_activated
+ECO	5	ECO07	发展经济学、增长与政治经济学		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+ECO	6	ECO05	公共经济学与法律经济学		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+ECO	7	ECO03	宏观经济学、货币与金融		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+ECO	8	ECO01	经济理论、经济思想与研究方法		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+ECO	9	ECO08	经济史		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+SOC	1	SOC01	社会学理论、思想史与方法	SOC-P01	primary_proposed	20	0	pending	screening_pending	not_activated
+SOC	2	SOC05	政治、法律、社会运动与社会冲突	SOC-P02	primary_proposed	20	0	pending	screening_pending	not_activated
+SOC	3	SOC08	教育、健康与社会福利	SOC-P03	primary_proposed	20	0	pending	screening_pending	not_activated
+SOC	4	SOC02	社会分层、不平等与身份	SOC-P04	primary_proposed	20	2	pending_public_leads_only	screening_pending	not_activated
+SOC	5	SOC03	家庭、人口与生命历程		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+SOC	6	SOC04	经济、劳动、组织与发展		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+SOC	7	SOC07	社区、城乡、科技与环境		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+SOC	8	SOC06	文化、社会心理与社会互动		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+EDU	1	EDU02	课程、教学与教育技术	EDU-P01	primary_proposed	20	2	pending_public_leads_only	screening_pending	not_activated
+EDU	2	EDU08	教育阶段与终身学习	EDU-P02	primary_proposed	20	2	pending	provisional_requires_ranked_chinese_source_and_review	not_activated
+EDU	3	EDU04	教育心理、发展与特殊教育	EDU-P03	primary_proposed	20	0	pending_public_leads_only	screening_pending	not_activated
+EDU	4	EDU03	教育测量、评价与研究方法	EDU-P04	primary_proposed	20	0	pending	screening_pending	not_activated
+EDU	5	EDU05	教育社会学、教育公平与社会情境		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+EDU	6	EDU01	教育原理、教育史与比较教育		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+EDU	7	EDU06	教育政策、治理与管理		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+EDU	8	EDU07	教师教育与专业教育		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+HIS	1	HIS02	政治史、制度史与国际关系史	HIS-P01	primary_proposed	20	1	pending_public_leads_only	screening_pending	not_activated
+HIS	2	HIS04	社会史、人口史与日常生活史	HIS-P02	primary_proposed	20	1	pending_public_leads_only	screening_pending	not_activated
+HIS	3	HIS05	思想史、文化史与宗教史	HIS-P03	primary_proposed	20	0	pending	screening_pending	not_activated
+HIS	4	HIS01	史学理论、史学史与历史研究方法	HIS-P04	primary_proposed	20	0	pending	screening_pending	not_activated
+HIS	5	HIS06	科学技术史、医学史与物质文化史		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+HIS	6	HIS07	通史、比较史与全球史		reserve_proposed	0	0	pending	reserve_not_screened	not_activated
+HIS	7	HIS03	经济史、劳动史与环境史		reserve_proposed	0	0	pending	reserve_not_screened	not_activated

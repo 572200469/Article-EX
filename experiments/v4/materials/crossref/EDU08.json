@@ -1,0 +1,755 @@
+{
+  "branch_id": "EDU08",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "adult education participation lifelong learning inequality",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:17.715435+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.1080/02601370.2019.1618402",
+      "record_url": "https://doi.org/10.1080/02601370.2019.1618402",
+      "titles": [
+        "Inequality in adult learning and education participation: the effects of social origins and social inequality"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Jeongwoo Lee",
+        "Richard Desjardins"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          5,
+          4
+        ],
+        "published": [
+          2019,
+          5,
+          4
+        ],
+        "published-online": [
+          2019,
+          5,
+          20
+        ],
+        "published-print": [
+          2019,
+          5,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1080/02601370.2022.2128449",
+      "record_url": "https://doi.org/10.1080/02601370.2022.2128449",
+      "titles": [
+        "Perpetuating inequality through participation in adult learning and education in Russia"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Natalia Karmaeva",
+        "Yuliya Kosyakova"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          9,
+          3
+        ],
+        "published": [
+          2022,
+          9,
+          3
+        ],
+        "published-online": [
+          2022,
+          10,
+          7
+        ],
+        "published-print": [
+          2022,
+          9,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1080/02601370.2018.1462265",
+      "record_url": "https://doi.org/10.1080/02601370.2018.1462265",
+      "titles": [
+        "Conceptual foundations for understanding inequality in participation in adult learning and education (ALE) for international comparisons"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Jeongwoo Lee"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          4,
+          16
+        ],
+        "published": [
+          2018,
+          4,
+          16
+        ],
+        "published-online": [
+          2018,
+          4,
+          16
+        ],
+        "published-print": [
+          2018,
+          5,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1080/02601370.2025.2496654",
+      "record_url": "https://doi.org/10.1080/02601370.2025.2496654",
+      "titles": [
+        "Participation reimagined: beyond the one-dimensional approach to participation in adult learning and education"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Tomáš Karger",
+        "Jan Kalenda",
+        "Jitka Vaculíková"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          4,
+          28
+        ],
+        "published": [
+          2025,
+          4,
+          28
+        ],
+        "published-online": [
+          2025,
+          4,
+          28
+        ],
+        "published-print": [
+          2025,
+          5,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.5456/wpll.20.3.90",
+      "record_url": "https://doi.org/10.5456/wpll.20.3.90",
+      "titles": [
+        "Supporting adult learners from disadvantaged backgrounds into higher education"
+      ],
+      "journal": [
+        "Widening Participation and Lifelong Learning"
+      ],
+      "author_names": [
+        "Wendy Fowle"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          7,
+          31
+        ],
+        "published": [
+          2018,
+          7,
+          31
+        ],
+        "published-online": [],
+        "published-print": [
+          2018,
+          7,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.5456/wpll.21.1.139",
+      "record_url": "https://doi.org/10.5456/wpll.21.1.139",
+      "titles": [
+        "Co-operative Higher Education is the Answer: How to Save Adult Education for the Last Time"
+      ],
+      "journal": [
+        "Widening Participation and Lifelong Learning"
+      ],
+      "author_names": [
+        "Malcolm Noble"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          3,
+          1
+        ],
+        "published": [
+          2019,
+          3,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2019,
+          3,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1080/0158037x.2017.1310096",
+      "record_url": "https://doi.org/10.1080/0158037x.2017.1310096",
+      "titles": [
+        "Understanding adult lifelong learning participation as a layered problem"
+      ],
+      "journal": [
+        "Studies in Continuing Education"
+      ],
+      "author_names": [
+        "Ellen Boeren"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          4,
+          10
+        ],
+        "published": [
+          2017,
+          4,
+          10
+        ],
+        "published-online": [
+          2017,
+          4,
+          10
+        ],
+        "published-print": [
+          2017,
+          5,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.5456/wpll.23.1.201",
+      "record_url": "https://doi.org/10.5456/wpll.23.1.201",
+      "titles": [
+        "Adult education and the impacts of the COVID-19 pandemic: an international perspective"
+      ],
+      "journal": [
+        "Widening Participation and Lifelong Learning"
+      ],
+      "author_names": [
+        "Oksana Dikhtyar",
+        "Abigail Helsinger",
+        "Phyllis Cummins"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          6,
+          1
+        ],
+        "published": [
+          2021,
+          6,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          6,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.5456/wpll.27.2.148",
+      "record_url": "https://doi.org/10.5456/wpll.27.2.148",
+      "titles": [
+        "Awkward associations: a critique of the language of widening participation for adult learners"
+      ],
+      "journal": [
+        "Widening Participation and Lifelong Learning"
+      ],
+      "author_names": [
+        "Bill Jones"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          8,
+          20
+        ],
+        "published": [
+          2025,
+          8,
+          20
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          8,
+          20
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.5456/wpll.20.2.122",
+      "record_url": "https://doi.org/10.5456/wpll.20.2.122",
+      "titles": [
+        "Repositioning lifelong learning in legal education"
+      ],
+      "journal": [
+        "Widening Participation and Lifelong Learning"
+      ],
+      "author_names": [
+        "Alperhan Babacan",
+        "Hurriyet Babacan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          2,
+          28
+        ],
+        "published": [
+          2018,
+          2,
+          28
+        ],
+        "published-online": [],
+        "published-print": [
+          2018,
+          2,
+          28
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.56105/cjsae.v33i2.5659",
+      "record_url": "https://doi.org/10.56105/cjsae.v33i2.5659",
+      "titles": [
+        "Adult Education and Lifelong Learning in Canada"
+      ],
+      "journal": [
+        "Canadian Journal for the Study of Adult Education"
+      ],
+      "author_names": [
+        "Adam Perry"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          11,
+          10
+        ],
+        "published": [
+          2021,
+          11,
+          10
+        ],
+        "published-online": [
+          2021,
+          11,
+          10
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1080/02601370.2025.2571540",
+      "record_url": "https://doi.org/10.1080/02601370.2025.2571540",
+      "titles": [
+        "Does the implementation of quality management systems increase participation in adult learning and education? A study with a staggered treatment"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Fabian Rüter",
+        "Martin Reuter"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          11,
+          2
+        ],
+        "published": [
+          2025,
+          11,
+          2
+        ],
+        "published-online": [
+          2025,
+          11,
+          2
+        ],
+        "published-print": [
+          2026,
+          5,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1080/02601370.2024.2398516",
+      "record_url": "https://doi.org/10.1080/02601370.2024.2398516",
+      "titles": [
+        "How perception affects participation: the case of adult learning and continued vocational education and training in Europe"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Annika Heuer",
+        "Luis Serratos-Sotelo",
+        "Andreas Motel-Klingebiel"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          9,
+          15
+        ],
+        "published": [
+          2024,
+          9,
+          15
+        ],
+        "published-online": [
+          2024,
+          9,
+          15
+        ],
+        "published-print": [
+          2025,
+          1,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1080/02601370.2018.1554717",
+      "record_url": "https://doi.org/10.1080/02601370.2018.1554717",
+      "titles": [
+        "Participation in adult education and training in countries with high and low participation rates: demand and barriers"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Elisabeth Hovdhaugen",
+        "Vibeke Opheim"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          9,
+          3
+        ],
+        "published": [
+          2018,
+          9,
+          3
+        ],
+        "published-online": [
+          2018,
+          12,
+          12
+        ],
+        "published-print": [
+          2018,
+          9,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.5456/wpll.18.1.46",
+      "record_url": "https://doi.org/10.5456/wpll.18.1.46",
+      "titles": [
+        "Lifelong learning and higher education in the German context – organisational change in higher education institutions?"
+      ],
+      "journal": [
+        "Widening Participation and Lifelong Learning"
+      ],
+      "author_names": [
+        "Gudrun Hessler"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          2,
+          20
+        ],
+        "published": [
+          2016,
+          2,
+          20
+        ],
+        "published-online": [],
+        "published-print": [
+          2016,
+          2,
+          20
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.5456/wpll.18.1",
+      "record_url": "https://doi.org/10.5456/wpll.18.1",
+      "titles": [
+        "Universities and Engagement: international perspectives on higher education and lifelong learning"
+      ],
+      "journal": [
+        "Widening Participation and Lifelong Learning"
+      ],
+      "author_names": [
+        "Bill Jones"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          2,
+          20
+        ],
+        "published": [
+          2016,
+          2,
+          20
+        ],
+        "published-online": [],
+        "published-print": [
+          2016,
+          2,
+          20
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1080/02601370.2023.2179590",
+      "record_url": "https://doi.org/10.1080/02601370.2023.2179590",
+      "titles": [
+        "Epistemologies and ethics in adult education and lifelong learning"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Thomas Howard Morris"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          1,
+          2
+        ],
+        "published": [
+          2023,
+          1,
+          2
+        ],
+        "published-online": [
+          2023,
+          3,
+          2
+        ],
+        "published-print": [
+          2023,
+          1,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.35637/klehrd.2017.13.2.002",
+      "record_url": "https://doi.org/10.35637/klehrd.2017.13.2.002",
+      "titles": [
+        "Exploring the Process of Transformative Learning through Participation of Adult Cancer Patients in Learning Communities"
+      ],
+      "journal": [
+        "The Journal of Lifelong Education and HRD"
+      ],
+      "author_names": [
+        "전신영",
+        "이현우"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          4
+        ],
+        "published": [
+          2017,
+          4
+        ],
+        "published-online": [],
+        "published-print": [
+          2017,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1080/02601370.2022.2153388",
+      "record_url": "https://doi.org/10.1080/02601370.2022.2153388",
+      "titles": [
+        "Does father’s class or mother’s education matter more? Decomposing and contextualising the influence of social origin on adult learning participation"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Kaloyan Haralampiev",
+        "Petya Ilieva-Trichkova",
+        "Pepka Boyadjieva"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          12,
+          12
+        ],
+        "published": [
+          2022,
+          12,
+          12
+        ],
+        "published-online": [
+          2022,
+          12,
+          12
+        ],
+        "published-print": [
+          2023,
+          3,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1080/02601370.2025.2597196",
+      "record_url": "https://doi.org/10.1080/02601370.2025.2597196",
+      "titles": [
+        "Navigating layers: enhancing participation in adult education for employed individuals"
+      ],
+      "journal": [
+        "International Journal of Lifelong Education"
+      ],
+      "author_names": [
+        "Anu Järvensivu",
+        "Pinja Ryky",
+        "Mirkka Vuorento"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12,
+          3
+        ],
+        "published": [
+          2025,
+          12,
+          3
+        ],
+        "published-online": [
+          2025,
+          12,
+          3
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "lookup_errors": [
+    "HTTPStatusError"
+  ],
+  "status": "retrieved",
+  "total_results": 2484082
+}

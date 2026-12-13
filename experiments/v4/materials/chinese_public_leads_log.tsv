@@ -1,0 +1,8 @@
+branch_id	search_date	query	source	scope	observation
+ECO06	2026-12-13	中国最低工资 就业 2016 2017 2018 2019 2020 2021 2022 2023 site:ccj.pku.edu.cn OR site:nsd.pku.edu.cn OR site:sle.ajcass.com	公开网页检索	补充定位原刊；非正式中文来源排名	有可核候选；北大期刊库
+COM07	2026-12-13	新闻 数字订阅 付费墙 传媒经济 新闻网站 付费订阅 site:cjjc.ruc.edu.cn OR site:xwxz.cbpt.cnki.net OR site:jil.nju.edu.cn OR site:journal.whu.edu.cn	公开网页检索	补充定位原刊；非正式中文来源排名	未登记可直接匹配中国刊方记录
+EDU02	2026-12-13	翻转课堂 学习成效 元分析 高等教育 翻转课堂 学业成绩 2016 2017 2018 2019 2020 site:edu.cn OR site:ecnu.edu.cn OR site:cnki.net	公开网页检索	补充定位原刊；非正式中文来源排名	有高校期刊全文线索；类型和可比性待审
+SOC02	2026-12-13	中国 代际 职业 流动 城乡 社会学研究 中国社会科学 2016 2018 2020 2022 2024 site:sociology.cssn.cn OR site:society.shu.edu.cn OR site:ccj.pku.edu.cn	公开网页检索	补充定位原刊；非正式中文来源排名	有相关中文期刊；主观感知与真实职业流动口径不同
+HIS02	2026-12-13	清代 财政 州县 清代地方财政 制度史 钱粮 学术论文 site:cssn.cn OR site:history.ruc.edu.cn OR site:ccj.pku.edu.cn	公开网页检索	补充定位原刊；非正式中文来源排名	中文正式论文与同类档案研究需补核
+EDU04	2026-12-13	融合教育 教师 态度 随班就读 2016 2020 2024 site:xuebao.hpe.cn OR site:edu.cn OR site:cnki.net 中国特殊教育 教师	公开网页检索	补充定位原刊；非正式中文来源排名	有原刊候选线索；题录与研究构念待审
+HIS04	2026-12-13	清代 人口史 婚姻 族谱 家庭 清代人口 2016 2020 2024 site:cssn.cn OR site:ccj.pku.edu.cn OR site:iqh.ruc.edu.cn	公开网页检索	补充定位原刊；非正式中文来源排名	有清史资源路径；部分转载无正式年份窗内记录

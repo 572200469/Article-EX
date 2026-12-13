@@ -1,0 +1,778 @@
+{
+  "branch_id": "COM04",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "organizational communication supervisor listening employee voice",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:03.640597+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.3389/fcomm.2022.1084703",
+      "record_url": "https://doi.org/10.3389/fcomm.2022.1084703",
+      "titles": [
+        "Enhancing organizational communication via intelligent voice assistant for knowledge workers: The role of perceived supervisor support, psychological capital, and employee wellbeing"
+      ],
+      "journal": [
+        "Frontiers in Communication"
+      ],
+      "author_names": [
+        "Bin Yin",
+        "Shu-Qi Wu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          1,
+          6
+        ],
+        "published": [
+          2023,
+          1,
+          6
+        ],
+        "published-online": [
+          2023,
+          1,
+          6
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1108/jmp-09-2022-0454",
+      "record_url": "https://doi.org/10.1108/jmp-09-2022-0454",
+      "titles": [
+        "Perceived organizational politics and employee voice: the role of affect and supervisor political support"
+      ],
+      "journal": [
+        "Journal of Managerial Psychology"
+      ],
+      "author_names": [
+        "Yanzhe Zhou",
+        "Jian-min Sun"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          6,
+          4
+        ],
+        "published": [
+          2024,
+          6,
+          4
+        ],
+        "published-online": [
+          2024,
+          6,
+          4
+        ],
+        "published-print": [
+          2024,
+          8,
+          29
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1080/1062726x.2024.2390466",
+      "record_url": "https://doi.org/10.1080/1062726x.2024.2390466",
+      "titles": [
+        "Organizational employee listening competency for participatory employee communication: Employee perspectives"
+      ],
+      "journal": [
+        "Journal of Public Relations Research"
+      ],
+      "author_names": [
+        "Minjeong Kang",
+        "Bitt Moon"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          9,
+          2
+        ],
+        "published": [
+          2024,
+          9,
+          2
+        ],
+        "published-online": [
+          2024,
+          9,
+          2
+        ],
+        "published-print": [
+          2024,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1177/0893318918804890",
+      "record_url": "https://doi.org/10.1177/0893318918804890",
+      "titles": [
+        "Proactive Personality, LMX, and Voice Behavior: Employee–Supervisor Sex (Dis)similarity as a Moderator"
+      ],
+      "journal": [
+        "Management Communication Quarterly"
+      ],
+      "author_names": [
+        "Nikodemus Hans Setiadi Wijaya"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          10,
+          10
+        ],
+        "published": [
+          2018,
+          10,
+          10
+        ],
+        "published-online": [
+          2018,
+          10,
+          10
+        ],
+        "published-print": [
+          2019,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1017/mor.2024.18",
+      "record_url": "https://doi.org/10.1017/mor.2024.18",
+      "titles": [
+        "It's More About ‘We’ Than ‘I’: Employee-Supervisor Fit in Achievement Striving, Organizational Identification, and Employee Voice"
+      ],
+      "journal": [
+        "Management and Organization Review"
+      ],
+      "author_names": [
+        "Xiaotong (Janey) Zheng",
+        "Michele Williams",
+        "Xiaoyu (Christina) Wang",
+        "Jian Liang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          6
+        ],
+        "published": [
+          2024,
+          6
+        ],
+        "published-online": [
+          2024,
+          10,
+          7
+        ],
+        "published-print": [
+          2024,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1080/17459435.2020.1742777",
+      "record_url": "https://doi.org/10.1080/17459435.2020.1742777",
+      "titles": [
+        "The allegory of the university: Employee voice, employee silence, and organizational power"
+      ],
+      "journal": [
+        "Qualitative Research Reports in Communication"
+      ],
+      "author_names": [
+        "Ivan Gan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          1,
+          1
+        ],
+        "published": [
+          2020,
+          1,
+          1
+        ],
+        "published-online": [
+          2020,
+          3,
+          22
+        ],
+        "published-print": [
+          2020,
+          1,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.5465/amproc.2024.307bp",
+      "record_url": "https://doi.org/10.5465/amproc.2024.307bp",
+      "titles": [
+        "Employee-Supervisor Proactive Personality Incongruence and Employee Voice Behavior"
+      ],
+      "journal": [
+        "Academy of Management Proceedings"
+      ],
+      "author_names": [
+        "Wu Wei",
+        "Ming Jin"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          8
+        ],
+        "published": [
+          2024,
+          8
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1108/jcom-11-2023-0117",
+      "record_url": "https://doi.org/10.1108/jcom-11-2023-0117",
+      "titles": [
+        "How internal listening inspires remote employee engagement: examining the mediating effects of perceived organizational support and affective organizational commitment"
+      ],
+      "journal": [
+        "Journal of Communication Management"
+      ],
+      "author_names": [
+        "Yufan Sunny Qin"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          6,
+          20
+        ],
+        "published": [
+          2024,
+          6,
+          20
+        ],
+        "published-online": [
+          2024,
+          6,
+          20
+        ],
+        "published-print": [
+          2024,
+          11,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1177/23294884251377037",
+      "record_url": "https://doi.org/10.1177/23294884251377037",
+      "titles": [
+        "Supervisor Humor as a Predictor of Employee Voice and Intention to Quit"
+      ],
+      "journal": [
+        "International Journal of Business Communication"
+      ],
+      "author_names": [
+        "Stephanie Kelly",
+        "Cheng Zeng",
+        "Michael K. Cundall",
+        "Matthew Ramsey"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10,
+          2
+        ],
+        "published": [
+          2025,
+          10,
+          2
+        ],
+        "published-online": [
+          2025,
+          10,
+          2
+        ],
+        "published-print": [
+          2027,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1080/10510974.2021.1953093",
+      "record_url": "https://doi.org/10.1080/10510974.2021.1953093",
+      "titles": [
+        "Employee Perceptions of Supervisor Communication Competence and Associations with Supervisor Credibility"
+      ],
+      "journal": [
+        "Communication Studies"
+      ],
+      "author_names": [
+        "Alan C. Mikkelson",
+        "David Sloan",
+        "Cris J. Tietsort"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          7,
+          4
+        ],
+        "published": [
+          2021,
+          7,
+          4
+        ],
+        "published-online": [
+          2021,
+          7,
+          21
+        ],
+        "published-print": [
+          2021,
+          7,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1080/08934215.2017.1300677",
+      "record_url": "https://doi.org/10.1080/08934215.2017.1300677",
+      "titles": [
+        "Relational Communication Messages and Employee Outcomes in Supervisor/Employee Relationships"
+      ],
+      "journal": [
+        "Communication Reports"
+      ],
+      "author_names": [
+        "Alan C. Mikkelson",
+        "Colin Hesse",
+        "David Sloan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          3,
+          31
+        ],
+        "published": [
+          2017,
+          3,
+          31
+        ],
+        "published-online": [
+          2017,
+          3,
+          31
+        ],
+        "published-print": [
+          2017,
+          9,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1177/15480518231168209",
+      "record_url": "https://doi.org/10.1177/15480518231168209",
+      "titles": [
+        "Managing Workplace Boredom: Employee Coping Strategies, Supervisor Communication, and Job Satisfaction"
+      ],
+      "journal": [
+        "Journal of Leadership &amp; Organizational Studies"
+      ],
+      "author_names": [
+        "Donald R. Martin",
+        "Michaela R. Winchatz",
+        "Kendra Knight",
+        "Luke Burrows"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          4,
+          18
+        ],
+        "published": [
+          2023,
+          4,
+          18
+        ],
+        "published-online": [
+          2023,
+          4,
+          18
+        ],
+        "published-print": [
+          2023,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.2224/sbp.7098",
+      "record_url": "https://doi.org/10.2224/sbp.7098",
+      "titles": [
+        "Supervisor‐Subordinate Guanxi and Employee Voice Behavior: Trust in Supervisor as a Mediator"
+      ],
+      "journal": [
+        "Social Behavior and Personality: an international journal"
+      ],
+      "author_names": [
+        "Peilin Yan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          7,
+          1
+        ],
+        "published": [
+          2018,
+          7,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2018,
+          7,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1080/08824096.2025.2548261",
+      "record_url": "https://doi.org/10.1080/08824096.2025.2548261",
+      "titles": [
+        "An investigation of supervisor listening skills: listening in leadership"
+      ],
+      "journal": [
+        "Communication Research Reports"
+      ],
+      "author_names": [
+        "Stephanie Kelly",
+        "Ryan Goke",
+        "Seongeun Kim"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          8,
+          8
+        ],
+        "published": [
+          2025,
+          8,
+          8
+        ],
+        "published-online": [
+          2025,
+          8,
+          16
+        ],
+        "published-print": [
+          2025,
+          8,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1108/ijpdlm-11-2024-0447",
+      "record_url": "https://doi.org/10.1108/ijpdlm-11-2024-0447",
+      "titles": [
+        "Employees’ perceived respect and performance in Logistics 4.0: a dyadic perspective of the congruence between employee voice and supervisor listening"
+      ],
+      "journal": [
+        "International Journal of Physical Distribution &amp; Logistics Management"
+      ],
+      "author_names": [
+        "Qiwei Pang",
+        "Mengmeng Wang",
+        "Jinge Yao",
+        "Mingjie Fang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          4,
+          29
+        ],
+        "published": [
+          2025,
+          4,
+          29
+        ],
+        "published-online": [
+          2025,
+          4,
+          29
+        ],
+        "published-print": [
+          2026,
+          2,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.3390/su9101829",
+      "record_url": "https://doi.org/10.3390/su9101829",
+      "titles": [
+        "Voice Behavior, Supervisor Attribution and Employee Performance Appraisal"
+      ],
+      "journal": [
+        "Sustainability"
+      ],
+      "author_names": [
+        "Xiaoyan Su",
+        "Yating Liu",
+        "Nancy Hanson-Rasmussen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          10,
+          12
+        ],
+        "published": [
+          2017,
+          10,
+          12
+        ],
+        "published-online": [
+          2017,
+          10,
+          12
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1002/job.70022",
+      "record_url": "https://doi.org/10.1002/job.70022",
+      "titles": [
+        "Prosocial, Pro‐Self, or Combined? Three Types of Employee Voice and Supervisor Responses"
+      ],
+      "journal": [
+        "Journal of Organizational Behavior"
+      ],
+      "author_names": [
+        "Jinyun Duan",
+        "Zhaobiao Zong",
+        "Jiaxin Chen",
+        "Yue Zhu",
+        "Yudong Guo",
+        "Tingxi Wang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          9,
+          3
+        ],
+        "published": [
+          2025,
+          9,
+          3
+        ],
+        "published-online": [
+          2025,
+          9,
+          3
+        ],
+        "published-print": [
+          2026,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.34260/jbt.v5i1.130",
+      "record_url": "https://doi.org/10.34260/jbt.v5i1.130",
+      "titles": [
+        "Impact of Organizational Communication Strength on  Employee Engagement: The Mediating Role of  Perceived Supervisor Support and Moderating  Role of Organizational Trust"
+      ],
+      "journal": [
+        "Journal of Business &amp; Tourism"
+      ],
+      "author_names": [
+        "DR. MUZAMMEL SHAH",
+        "DR. MUZAMMEL SHAH",
+        "DR. MUZAMMEL SHAH"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          11,
+          6
+        ],
+        "published": [
+          2021,
+          11,
+          6
+        ],
+        "published-online": [
+          2021,
+          11,
+          6
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.56596/jbem.v2i2.75",
+      "record_url": "https://doi.org/10.56596/jbem.v2i2.75",
+      "titles": [
+        "THE IMPACT OF SUPPORTIVE LEADERSHIP AND PERCEIVED SUPERVISOR VOICE BEHAVIOR ON EMPLOYEE VOICE BEHAVIOR"
+      ],
+      "journal": [
+        "Journal for Business Education and Management"
+      ],
+      "author_names": [
+        "Kehkashan Nizam"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          12,
+          31
+        ],
+        "published": [
+          2022,
+          12,
+          31
+        ],
+        "published-online": [
+          2022,
+          12,
+          31
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1080/01463373.2024.2344760",
+      "record_url": "https://doi.org/10.1080/01463373.2024.2344760",
+      "titles": [
+        "Employee voice as a means to facilitate organizational safety and crisis preparedness"
+      ],
+      "journal": [
+        "Communication Quarterly"
+      ],
+      "author_names": [
+        "Cheng Zeng",
+        "Stephanie Kelly",
+        "Ryan Goke",
+        "Audra Diers-Lawson"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          4,
+          21
+        ],
+        "published": [
+          2024,
+          4,
+          21
+        ],
+        "published-online": [
+          2024,
+          4,
+          21
+        ],
+        "published-print": [
+          2024,
+          5,
+          26
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 529611
+}

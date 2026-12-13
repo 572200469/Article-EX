@@ -1,0 +1,128 @@
+{
+  "timeout_seconds": 180,
+  "max_output_tokens": 4096,
+  "planning_input_tokens_per_request": 2048,
+  "defaults": {
+    "GPT": "relay",
+    "Gemini": "official",
+    "DeepSeek": "official",
+    "Qwen": "official"
+  },
+  "options": {
+    "GPT": {
+      "relay": {
+        "model": "gpt-5.6-terra",
+        "surface": "chat",
+        "base_url": "https://token.mmh1.top/v1",
+        "credential_env": "RELAY_API_KEY",
+        "parameters": {
+          "reasoning_effort": "none"
+        },
+        "output_field": "max_completion_tokens",
+        "price": {
+          "currency": "CNY",
+          "input": "1.30",
+          "output": "7.80",
+          "evidence": "2026-10-11 historical relay quotation, current account pricing not verified"
+        }
+      },
+      "official": {
+        "model": "gpt-5.6-terra",
+        "surface": "chat",
+        "base_url": "https://api.openai.com/v1",
+        "credential_env": "OPENAI_API_KEY",
+        "parameters": {
+          "reasoning_effort": "none"
+        },
+        "output_field": "max_completion_tokens",
+        "price": {
+          "currency": "USD",
+          "input": "2.00",
+          "output": "12.00",
+          "source": "https://developers.openai.com/api/docs/models/gpt-5.6-terra",
+          "checked": "2026-12-13"
+        }
+      }
+    },
+    "Gemini": {
+      "official": {
+        "model": "gemini-3.8-flash",
+        "surface": "gemini",
+        "base_url": "https://generativelanguage.googleapis.com/v1beta",
+        "credential_env": "GEMINI_API_KEY",
+        "parameters": {
+          "thinkingConfig": {
+            "thinkingLevel": "LOW"
+          }
+        },
+        "output_field": "maxOutputTokens",
+        "price": {
+          "currency": "USD",
+          "input": "0.75",
+          "output": "3.75",
+          "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash",
+          "checked": "2026-12-13",
+          "valid_through": "2026-12-31"
+        }
+      },
+      "relay": {
+        "model": "gemini-3.8-flash",
+        "surface": "chat",
+        "base_url": "https://token.mmh1.top/v1",
+        "credential_env": "RELAY_API_KEY",
+        "parameters": {
+          "reasoning_effort": "low"
+        },
+        "output_field": "max_tokens",
+        "price": {
+          "currency": "CNY",
+          "input": "2.40",
+          "output": "14.40",
+          "evidence": "2026-10-11 historical relay quotation, current account pricing not verified"
+        }
+      }
+    },
+    "DeepSeek": {
+      "official": {
+        "model": "deepseek-flash",
+        "surface": "chat",
+        "base_url": "https://api.deepseek.com/v1",
+        "credential_env": "DEEPSEEK_API_KEY",
+        "parameters": {
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "output_field": "max_tokens",
+        "price": {
+          "currency": "USD",
+          "input": "0.30",
+          "output": "1.20",
+          "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "checked": "2026-12-13",
+          "evidence": "Peak, uncached input"
+        }
+      }
+    },
+    "Qwen": {
+      "official": {
+        "model": "qwen3.8-flash",
+        "surface": "chat",
+        "base_url_env": "QWEN_BASE_URL",
+        "credential_env": "DASHSCOPE_API_KEY",
+        "parameters": {
+          "enable_thinking": false
+        },
+        "output_field": "max_tokens",
+        "price": {
+          "currency": "CNY",
+          "input": "0.80",
+          "output": "2.70",
+          "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+          "checked": "2026-12-13",
+          "evidence": "Beijing text tier, no free allowance or cache discounts assumed"
+        }
+      }
+    }
+  }
+}

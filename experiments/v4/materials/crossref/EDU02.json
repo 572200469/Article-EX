@@ -1,0 +1,699 @@
+{
+  "branch_id": "EDU02",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "flipped classroom higher education learning outcomes teaching",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:15.055475+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.1016/j.tate.2024.104785",
+      "record_url": "https://doi.org/10.1016/j.tate.2024.104785",
+      "titles": [
+        "Flipped classroom with case-based learning for improving preservice teachers’ classroom management learning outcomes"
+      ],
+      "journal": [
+        "Teaching and Teacher Education"
+      ],
+      "author_names": [
+        "Chi Yuan Chen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          12
+        ],
+        "published": [
+          2024,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.70997/2546-1796.1028",
+      "record_url": "https://doi.org/10.70997/2546-1796.1028",
+      "titles": [
+        "Flipped Classroom: Maximizing Face Time in Teaching  and Learning"
+      ],
+      "journal": [
+        "CNU Journal of Higher Education"
+      ],
+      "author_names": [
+        "Filomena Dayagbil",
+        "Angeline Pogoy"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          7,
+          26
+        ],
+        "published": [
+          2018,
+          7,
+          26
+        ],
+        "published-online": [
+          2018,
+          7,
+          26
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.37074/jalt.2022.5.2.2",
+      "record_url": "https://doi.org/10.37074/jalt.2022.5.2.2",
+      "titles": [
+        "Lecturers’ perceptions of flipped learning in higher education: A case study on flipped classroom implementation in Singapore Polytechnic"
+      ],
+      "journal": [
+        "Journal of Applied Learning &amp; Teaching"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          7,
+          19
+        ],
+        "published": [
+          2022,
+          7,
+          19
+        ],
+        "published-online": [
+          2022,
+          7,
+          19
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1108/jarhe-04-2023-0173",
+      "record_url": "https://doi.org/10.1108/jarhe-04-2023-0173",
+      "titles": [
+        "Reinventing teaching pedagogy: the benefits of quiz-enhanced flipped classroom model on students' learning outcomes and engagement"
+      ],
+      "journal": [
+        "Journal of Applied Research in Higher Education"
+      ],
+      "author_names": [
+        "Kamaludeen Samaila",
+        "Hosam Al-Samarraie"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          11,
+          30
+        ],
+        "published": [
+          2023,
+          11,
+          30
+        ],
+        "published-online": [
+          2023,
+          11,
+          30
+        ],
+        "published-print": [
+          2024,
+          7,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.18686/ahe.v4i9.2642",
+      "record_url": "https://doi.org/10.18686/ahe.v4i9.2642",
+      "titles": [
+        "Research on the Application of Flipped Classroom Teaching Mode in Higher Vocational English Teaching"
+      ],
+      "journal": [
+        "Advances in Higher Education"
+      ],
+      "author_names": [
+        "Na Ni"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          11,
+          4
+        ],
+        "published": [
+          2020,
+          11,
+          4
+        ],
+        "published-online": [
+          2020,
+          11,
+          4
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.21100/compass.v11i1.704",
+      "record_url": "https://doi.org/10.21100/compass.v11i1.704",
+      "titles": [
+        "Flipped classroom: a student experience"
+      ],
+      "journal": [
+        "Compass: Journal of Learning and Teaching in Higher Education"
+      ],
+      "author_names": [
+        "Fon Yan Li",
+        "Gemma Boden"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          4,
+          24
+        ],
+        "published": [
+          2018,
+          4,
+          24
+        ],
+        "published-online": [
+          2018,
+          4,
+          24
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.62517/jhet.202415407",
+      "record_url": "https://doi.org/10.62517/jhet.202415407",
+      "titles": [
+        "Exploration and Innovation of College Physical Education Teaching Based on \"Flipped Classroom\""
+      ],
+      "journal": [
+        "Journal of Higher Education Teaching"
+      ],
+      "author_names": [
+        "Mu Ranhua"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          8
+        ],
+        "published": [
+          2024,
+          8
+        ],
+        "published-online": [
+          2024,
+          8
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1177/14697874251347184",
+      "record_url": "https://doi.org/10.1177/14697874251347184",
+      "titles": [
+        "Examining the impact of flipped classroom learning (FCL) and gamified-flipped classroom learning (G-FCL) on students’ attitudes and emotions toward learning in a university course"
+      ],
+      "journal": [
+        "Active Learning in Higher Education"
+      ],
+      "author_names": [
+        "Jin Su Jeong",
+        "David González-Gómez"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          6,
+          18
+        ],
+        "published": [
+          2025,
+          6,
+          18
+        ],
+        "published-online": [
+          2025,
+          6,
+          18
+        ],
+        "published-print": [
+          2026,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.18686/ahe.v3i3.1502",
+      "record_url": "https://doi.org/10.18686/ahe.v3i3.1502",
+      "titles": [
+        "Reconstruction of the Relationship Between Teaching and Learning in \"Flipped Classroom\" -- A Case Study of Pedagogy"
+      ],
+      "journal": [
+        "Advances in Higher Education"
+      ],
+      "author_names": [
+        "Rui Zhang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          8,
+          30
+        ],
+        "published": [
+          2019,
+          8,
+          30
+        ],
+        "published-online": [
+          2019,
+          8,
+          30
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.23977/aduhe.2024.060204",
+      "record_url": "https://doi.org/10.23977/aduhe.2024.060204",
+      "titles": [
+        "Research on the application of flipped classroom teaching mode in college English teaching"
+      ],
+      "journal": [
+        "Adult and Higher Education"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024
+        ],
+        "published": [
+          2024
+        ],
+        "published-online": [
+          2024
+        ],
+        "published-print": [
+          2024
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.18686/ahe.v4i10.2959",
+      "record_url": "https://doi.org/10.18686/ahe.v4i10.2959",
+      "titles": [
+        "Research on Flipped Classroom Teaching Mode Based on MOOC——Taking Physical Education Teaching in Higher Vocational Colleges as an Example"
+      ],
+      "journal": [
+        "Advances in Higher Education"
+      ],
+      "author_names": [
+        "Yating Huang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          11,
+          19
+        ],
+        "published": [
+          2020,
+          11,
+          19
+        ],
+        "published-online": [
+          2020,
+          11,
+          19
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.30870/vanos.v7i1.14537",
+      "record_url": "https://doi.org/10.30870/vanos.v7i1.14537",
+      "titles": [
+        "Blended Learning with Flipped Classroom through Contextual Teaching and Learning Approach to Increase Motivation and Learning Outcomes"
+      ],
+      "journal": [
+        "VANOS Journal of Mechanical Engineering Education"
+      ],
+      "author_names": [
+        "Rahmadi Rahmadi"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          5,
+          31
+        ],
+        "published": [
+          2022,
+          5,
+          31
+        ],
+        "published-online": [
+          2022,
+          5,
+          31
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1080/13562517.2017.1379481",
+      "record_url": "https://doi.org/10.1080/13562517.2017.1379481",
+      "titles": [
+        "A qualitative investigation of student engagement in a flipped classroom"
+      ],
+      "journal": [
+        "Teaching in Higher Education"
+      ],
+      "author_names": [
+        "Anna Therese Steen-Utheim",
+        "Njål Foldnes"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          9,
+          18
+        ],
+        "published": [
+          2017,
+          9,
+          18
+        ],
+        "published-online": [
+          2017,
+          9,
+          18
+        ],
+        "published-print": [
+          2018,
+          4,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.18282/l-e.v10i8.3050",
+      "record_url": "https://doi.org/10.18282/l-e.v10i8.3050",
+      "titles": [
+        "Comparison Between Flipped Classroom Teaching Model And Traditional Teaching"
+      ],
+      "journal": [
+        "Learning &amp; Education"
+      ],
+      "author_names": [
+        "Guolong Wang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          6,
+          20
+        ],
+        "published": [
+          2022,
+          6,
+          20
+        ],
+        "published-online": [
+          2022,
+          6,
+          20
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1177/1469787415616726",
+      "record_url": "https://doi.org/10.1177/1469787415616726",
+      "titles": [
+        "The flipped classroom and cooperative learning: Evidence from a randomised experiment"
+      ],
+      "journal": [
+        "Active Learning in Higher Education"
+      ],
+      "author_names": [
+        "Njål Foldnes"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          3
+        ],
+        "published": [
+          2016,
+          3
+        ],
+        "published-online": [
+          2016,
+          3,
+          17
+        ],
+        "published-print": [
+          2016,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.21083/nrsc.v0i11.4016",
+      "record_url": "https://doi.org/10.21083/nrsc.v0i11.4016",
+      "titles": [
+        "Flipped Classroom, Flipped Teaching and Flipped Learning in the Foreign/Second Language Post–Secondary Classroom"
+      ],
+      "journal": [
+        "Nouvelle Revue Synergies Canada"
+      ],
+      "author_names": [
+        "Denise Mohan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          2,
+          4
+        ],
+        "published": [
+          2018,
+          2,
+          4
+        ],
+        "published-online": [
+          2018,
+          2,
+          4
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.62517/jhet.202515241",
+      "record_url": "https://doi.org/10.62517/jhet.202515241",
+      "titles": [
+        "The Practical Application and Reflection of Flipped Classroom in College English Translation Teaching"
+      ],
+      "journal": [
+        "Journal of Higher Education Teaching"
+      ],
+      "author_names": [
+        "Chuanzhen Xia"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          4
+        ],
+        "published": [
+          2025,
+          4
+        ],
+        "published-online": [
+          2025,
+          4
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.62583/rseltl.v1i2.10",
+      "record_url": "https://doi.org/10.62583/rseltl.v1i2.10",
+      "titles": [
+        "Efficacy of Flipped Classroom Models in English Language Teaching: Investigating the Impact of Flipped Classroom Strategies on Student Motivation, Engagement, and Learning Outcomes"
+      ],
+      "journal": [
+        "Research Studies in English Language Teaching and Learning"
+      ],
+      "author_names": [
+        "Rowena Maeve O'Malley",
+        "William Blakeley-Jones",
+        "Isadora Grace Vasquez",
+        "Samuelson Osei"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          5,
+          8
+        ],
+        "published": [
+          2023,
+          5,
+          8
+        ],
+        "published-online": [
+          2023,
+          5,
+          8
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.23977/aduhe.2023.050612",
+      "record_url": "https://doi.org/10.23977/aduhe.2023.050612",
+      "titles": [
+        "Application of MOOC+ Flipped Classroom in the Teaching of Basic Programming Course"
+      ],
+      "journal": [
+        "Adult and Higher Education"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023
+        ],
+        "published": [
+          2023
+        ],
+        "published-online": [
+          2023
+        ],
+        "published-print": [
+          2023
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.51178/jetl.v5i2.1400",
+      "record_url": "https://doi.org/10.51178/jetl.v5i2.1400",
+      "titles": [
+        "Flipped Classroom Learning Model With Kahoot Media:  the Effectiveness to Affect Students Motivation and Learning Outcomes in Biology Subject"
+      ],
+      "journal": [
+        "Journal Of Education And Teaching Learning (JETL)"
+      ],
+      "author_names": [
+        "Diana Zulyetti"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          7,
+          6
+        ],
+        "published": [
+          2023,
+          7,
+          6
+        ],
+        "published-online": [
+          2023,
+          7,
+          6
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "lookup_errors": [
+    "HTTPStatusError"
+  ],
+  "status": "retrieved",
+  "total_results": 2948151
+}

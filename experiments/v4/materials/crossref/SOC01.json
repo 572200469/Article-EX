@@ -1,0 +1,760 @@
+{
+  "branch_id": "SOC01",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "mixed methods research sociology methodological triangulation",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:12.032966+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.2478/ausp-2023-0013",
+      "record_url": "https://doi.org/10.2478/ausp-2023-0013",
+      "titles": [
+        "Methodological Aspects for Applied Linguistic Research – Mixed Methods, Triangulation"
+      ],
+      "journal": [
+        "Acta Universitatis Sapientiae, Philologica"
+      ],
+      "author_names": [
+        "Kálmán Sántha",
+        "Ágnes Malomsoki-Sántha"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          11,
+          1
+        ],
+        "published": [
+          2023,
+          11,
+          1
+        ],
+        "published-online": [
+          2023,
+          11,
+          27
+        ],
+        "published-print": [
+          2023,
+          11,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1177/1558689817748110",
+      "record_url": "https://doi.org/10.1177/1558689817748110",
+      "titles": [
+        "WITHDRAWAL–Administrative Duplicate Publication: After Triangulation, What Next?"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "David L. Morgan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          4,
+          6
+        ],
+        "published": [
+          2022,
+          4,
+          6
+        ],
+        "published-online": [
+          2022,
+          4,
+          6
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1177/1558689818780596",
+      "record_url": "https://doi.org/10.1177/1558689818780596",
+      "titles": [
+        "Commentary—After Triangulation, What Next?"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "David L. Morgan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          12,
+          10
+        ],
+        "published": [
+          2018,
+          12,
+          10
+        ],
+        "published-online": [
+          2018,
+          12,
+          10
+        ],
+        "published-print": [
+          2019,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.2298/soc2101005v",
+      "record_url": "https://doi.org/10.2298/soc2101005v",
+      "titles": [
+        "Overcoming methodological dogmatism in social sciences: Triangulation, multimethod, and mixed methods"
+      ],
+      "journal": [
+        "Sociologija"
+      ],
+      "author_names": [
+        "Vladan Vidicki",
+        "Snezana Stojsin"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021
+        ],
+        "published": [
+          2021
+        ],
+        "published-online": [],
+        "published-print": [
+          2021
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1177/15586898221122758",
+      "record_url": "https://doi.org/10.1177/15586898221122758",
+      "titles": [
+        "Response to David Morgan on Triangulation"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Joseph A. Maxwell"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          8,
+          23
+        ],
+        "published": [
+          2022,
+          8,
+          23
+        ],
+        "published-online": [
+          2022,
+          8,
+          23
+        ],
+        "published-print": [
+          2022,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.59455/jomes.2023.7.2",
+      "record_url": "https://doi.org/10.59455/jomes.2023.7.2",
+      "titles": [
+        "School Psychologists’ Use of Mixed Methods Research in the Field: A Call for More Mixed Methods Research and Mixed Methodological Articles"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Studies"
+      ],
+      "author_names": [
+        "Nancy L. Leech"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          3,
+          20
+        ],
+        "published": [
+          2023,
+          3,
+          20
+        ],
+        "published-online": [
+          2023,
+          3,
+          20
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1177/1558689816651032",
+      "record_url": "https://doi.org/10.1177/1558689816651032",
+      "titles": [
+        "The Trials and Tribulations of Applied Triangulation: Weighing Different Data Sources"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Florian G. Kern"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          5,
+          24
+        ],
+        "published": [
+          2016,
+          5,
+          24
+        ],
+        "published-online": [
+          2016,
+          5,
+          24
+        ],
+        "published-print": [
+          2018,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1177/15586898241302592",
+      "record_url": "https://doi.org/10.1177/15586898241302592",
+      "titles": [
+        "Editorial: Mixed Methods Research Systematic Methodological Reviews—Benefits, Challenges, and Solutions"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Sergi Fàbregues",
+        "Timothy C Guetterman"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          11,
+          20
+        ],
+        "published": [
+          2024,
+          11,
+          20
+        ],
+        "published-online": [
+          2024,
+          11,
+          20
+        ],
+        "published-print": [
+          2025,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.18546/herj.16.1.01",
+      "record_url": "https://doi.org/10.18546/herj.16.1.01",
+      "titles": [
+        "Mixed methods and triangulation in history education research: Introduction"
+      ],
+      "journal": [
+        "History Education Research Journal"
+      ],
+      "author_names": [
+        "Roland Bernhard",
+        "Christoph Bramann",
+        "Christoph Kühberger"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          4,
+          30
+        ],
+        "published": [
+          2019,
+          4,
+          30
+        ],
+        "published-online": [
+          2019,
+          4,
+          30
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.19181/4m.2025.34.1.1",
+      "record_url": "https://doi.org/10.19181/4m.2025.34.1.1",
+      "titles": [
+        "Theoretical foundations of the application of triangulation strategy in sociological research"
+      ],
+      "journal": [
+        "Sociology: methodology, methods, mathematical modeling (Sociology: 4M)"
+      ],
+      "author_names": [
+        "Alexey Mikhailov"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          8,
+          20
+        ],
+        "published": [
+          2025,
+          8,
+          20
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          8,
+          20
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1177/1558689820954023",
+      "record_url": "https://doi.org/10.1177/1558689820954023",
+      "titles": [
+        "Proposing a Methodological Borderland: Combining Chicana Feminist Theory With Transformative Mixed Methods Research"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Gina A. Garcia",
+        "Jenesis J. Ramirez"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          2,
+          3
+        ],
+        "published": [
+          2021,
+          2,
+          3
+        ],
+        "published-online": [
+          2021,
+          2,
+          3
+        ],
+        "published-print": [
+          2021,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1177/1094428116639133",
+      "record_url": "https://doi.org/10.1177/1094428116639133",
+      "titles": [
+        "Elaboration, Generalization, Triangulation, and Interpretation"
+      ],
+      "journal": [
+        "Organizational Research Methods"
+      ],
+      "author_names": [
+        "Cristina B. Gibson"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          7,
+          8
+        ],
+        "published": [
+          2016,
+          7,
+          8
+        ],
+        "published-online": [
+          2016,
+          7,
+          8
+        ],
+        "published-print": [
+          2017,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1177/20597991231188121",
+      "record_url": "https://doi.org/10.1177/20597991231188121",
+      "titles": [
+        "Generating metainferences in mixed methods research: A worked example in convergent mixed methods designs"
+      ],
+      "journal": [
+        "Methodological Innovations"
+      ],
+      "author_names": [
+        "Ahtisham Younas",
+        "Sergi Fàbregues",
+        "John W Creswell"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          7,
+          24
+        ],
+        "published": [
+          2023,
+          7,
+          24
+        ],
+        "published-online": [
+          2023,
+          7,
+          24
+        ],
+        "published-print": [
+          2023,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1177/1558689820967626",
+      "record_url": "https://doi.org/10.1177/1558689820967626",
+      "titles": [
+        "Conducting Mixed Methods Research Systematic Methodological Reviews: A Review of Practice and Recommendations"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Michelle C. Howell Smith",
+        "Pamela Shanahan Bazis"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          10,
+          26
+        ],
+        "published": [
+          2020,
+          10,
+          26
+        ],
+        "published-online": [
+          2020,
+          10,
+          26
+        ],
+        "published-print": [
+          2021,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1177/15586898241300785",
+      "record_url": "https://doi.org/10.1177/15586898241300785",
+      "titles": [
+        "In This Issue: Mixed Methods Systematic Methodological Reviews, Pillar Integration Applications, Mixed Methods Analysis of Video Interaction Data, Intersectional Mixed Methods Research, Mixed Methods Analysis of Witness Statements, and Combining Community-Based Participatory Approaches to Study Neighborhoods"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Timothy C. Guetterman",
+        "Sergi Fàbregues"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          11,
+          12
+        ],
+        "published": [
+          2024,
+          11,
+          12
+        ],
+        "published-online": [
+          2024,
+          11,
+          12
+        ],
+        "published-print": [
+          2025,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1177/1094428115610808",
+      "record_url": "https://doi.org/10.1177/1094428115610808",
+      "titles": [
+        "Research Design for Mixed Methods"
+      ],
+      "journal": [
+        "Organizational Research Methods"
+      ],
+      "author_names": [
+        "Scott F. Turner",
+        "Laura B. Cardinal",
+        "Richard M. Burton"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          7,
+          8
+        ],
+        "published": [
+          2016,
+          7,
+          8
+        ],
+        "published-online": [
+          2016,
+          7,
+          8
+        ],
+        "published-print": [
+          2017,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1177/15586898251363644",
+      "record_url": "https://doi.org/10.1177/15586898251363644",
+      "titles": [
+        "Mixing Research and Religion: Methodological Insights From a Participatory Mixed Methods Study"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Robert Donmoyer",
+        "Fred Galloway",
+        "Robert Cardinal McElroy",
+        "Robert Ehnow",
+        "Craig Goodman"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          8,
+          6
+        ],
+        "published": [
+          2025,
+          8,
+          6
+        ],
+        "published-online": [
+          2025,
+          8,
+          6
+        ],
+        "published-print": [
+          2026,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1177/1558689820956400",
+      "record_url": "https://doi.org/10.1177/1558689820956400",
+      "titles": [
+        "In This Issue: Mixed Methods Case Study, Fractal Heuristics and Integration, Methodological Rigor and Quality, Q Methodology, and Game Heuristics in Mixed Methods Research"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "José F. Molina-Azorin",
+        "Michael D. Fetters"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          9,
+          13
+        ],
+        "published": [
+          2020,
+          9,
+          13
+        ],
+        "published-online": [
+          2020,
+          9,
+          13
+        ],
+        "published-print": [
+          2020,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1177/1558689819900585",
+      "record_url": "https://doi.org/10.1177/1558689819900585",
+      "titles": [
+        "Methodological Rigor in Mixed Methods: An Application in Management Studies"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Robert L. Harrison",
+        "Timothy M. Reilly",
+        "John W. Creswell"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          2,
+          2
+        ],
+        "published": [
+          2020,
+          2,
+          2
+        ],
+        "published-online": [
+          2020,
+          2,
+          2
+        ],
+        "published-print": [
+          2020,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1177/1558689820937882",
+      "record_url": "https://doi.org/10.1177/1558689820937882",
+      "titles": [
+        "A Systematic Methodological Review of Hierarchical Linear Modeling in Mixed Methods Research"
+      ],
+      "journal": [
+        "Journal of Mixed Methods Research"
+      ],
+      "author_names": [
+        "Kirstie L. Bash",
+        "Michelle C. Howell Smith",
+        "Pam S. Trantham"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          7,
+          2
+        ],
+        "published": [
+          2020,
+          7,
+          2
+        ],
+        "published-online": [
+          2020,
+          7,
+          2
+        ],
+        "published-print": [
+          2021,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 4627357
+}

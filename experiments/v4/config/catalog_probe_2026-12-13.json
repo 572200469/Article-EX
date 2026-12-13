@@ -1,0 +1,96 @@
+{
+  "selected": {
+    "GPT": {
+      "family": "GPT",
+      "model": "gpt-5.6-terra",
+      "channel": "relay",
+      "credential_present": true,
+      "exact_id_confirmed": true,
+      "generation_verified": false,
+      "checked_at_utc": "2026-12-13T07:16:01.727268+00:00",
+      "metadata_requests": [
+        {
+          "path": "/models/gpt-5.6-terra",
+          "http_status": 200,
+          "application_error": false
+        }
+      ],
+      "status": "catalog_confirmed"
+    },
+    "Gemini": {
+      "family": "Gemini",
+      "model": "gemini-3.8-flash",
+      "channel": "official",
+      "credential_present": false,
+      "exact_id_confirmed": false,
+      "generation_verified": false,
+      "checked_at_utc": "2026-12-13T07:16:02.662723+00:00",
+      "metadata_requests": [],
+      "status": "missing_credential_or_endpoint"
+    },
+    "DeepSeek": {
+      "family": "DeepSeek",
+      "model": "deepseek-flash",
+      "channel": "official",
+      "credential_present": true,
+      "exact_id_confirmed": true,
+      "generation_verified": false,
+      "checked_at_utc": "2026-12-13T07:16:02.662732+00:00",
+      "metadata_requests": [
+        {
+          "path": "/models",
+          "http_status": 200,
+          "application_error": false
+        }
+      ],
+      "status": "catalog_confirmed"
+    },
+    "Qwen": {
+      "family": "Qwen",
+      "model": "qwen3.8-flash",
+      "channel": "official",
+      "credential_present": true,
+      "exact_id_confirmed": true,
+      "generation_verified": false,
+      "checked_at_utc": "2026-12-13T07:16:02.792157+00:00",
+      "metadata_requests": [
+        {
+          "path": "/models",
+          "http_status": 200,
+          "application_error": false
+        }
+      ],
+      "status": "catalog_confirmed"
+    }
+  },
+  "alternatives": {
+    "GPT": {
+      "family": "GPT",
+      "model": "gpt-5.6-terra",
+      "channel": "official",
+      "credential_present": false,
+      "exact_id_confirmed": false,
+      "generation_verified": false,
+      "checked_at_utc": "2026-12-13T07:16:06.540152+00:00",
+      "metadata_requests": [],
+      "status": "missing_credential_or_endpoint"
+    },
+    "Gemini": {
+      "family": "Gemini",
+      "model": "gemini-3.8-flash",
+      "channel": "relay",
+      "credential_present": true,
+      "exact_id_confirmed": false,
+      "generation_verified": false,
+      "checked_at_utc": "2026-12-13T07:16:06.540166+00:00",
+      "metadata_requests": [
+        {
+          "path": "/models/gemini-3.8-flash",
+          "http_status": 200,
+          "application_error": true
+        }
+      ],
+      "status": "exact_model_not_confirmed"
+    }
+  }
+}

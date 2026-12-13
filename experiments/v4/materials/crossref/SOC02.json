@@ -1,0 +1,662 @@
+{
+  "branch_id": "SOC02",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "intergenerational occupational mobility social class stratification sociology",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:14.398830+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.1016/j.rssm.2020.100507",
+      "record_url": "https://doi.org/10.1016/j.rssm.2020.100507",
+      "titles": [
+        "On class and earnings trajectories: The use of class and earnings to study intergenerational mobility"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Meir Yaish",
+        "Vered Kraus"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12
+        ],
+        "published": [
+          2020,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1016/j.rssm.2021.100609",
+      "record_url": "https://doi.org/10.1016/j.rssm.2021.100609",
+      "titles": [
+        "On the way to becoming a society of downward mobility? Intergenerational occupational mobility in seven West German birth cohorts (1944–1978)"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Richard Nennstiel"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          6
+        ],
+        "published": [
+          2021,
+          6
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1016/j.rssm.2017.12.002",
+      "record_url": "https://doi.org/10.1016/j.rssm.2017.12.002",
+      "titles": [
+        "Climbing up a steeper staircase: Intergenerational class mobility across birth cohorts in Argentina (2003–2010)"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Pablo Dalle"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          4
+        ],
+        "published": [
+          2018,
+          4
+        ],
+        "published-online": [],
+        "published-print": [
+          2018,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1016/j.rssm.2015.01.003",
+      "record_url": "https://doi.org/10.1016/j.rssm.2015.01.003",
+      "titles": [
+        "Educational attainment - relative or absolute - as a mediator of intergenerational class mobility in Britain"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Erzsébet Bukodi",
+        "John H. Goldthorpe"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          3
+        ],
+        "published": [
+          2016,
+          3
+        ],
+        "published-online": [],
+        "published-print": [
+          2016,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1016/j.rssm.2025.101087",
+      "record_url": "https://doi.org/10.1016/j.rssm.2025.101087",
+      "titles": [
+        "Occupational class and income stratification in South Korea, 1998–2022"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Hae-Chang Lee",
+        "Sun-Jae Hwang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10
+        ],
+        "published": [
+          2025,
+          10
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1016/j.rssm.2023.100868",
+      "record_url": "https://doi.org/10.1016/j.rssm.2023.100868",
+      "titles": [
+        "Historical evolution of intergenerational class mobility and educational effects in urban Argentina: 1960–2017"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Jorge Raúl Jorrat",
+        "Pablo Dalle",
+        "Sandra Fachelli",
+        "Manuel Riveiro"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          2
+        ],
+        "published": [
+          2024,
+          2
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1016/j.rssm.2019.100455",
+      "record_url": "https://doi.org/10.1016/j.rssm.2019.100455",
+      "titles": [
+        "Intergenerational mobility, intergenerational effects, sibling correlations, and equality of opportunity: A comparison of four approaches"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Anders Björklund",
+        "Markus Jäntti"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12
+        ],
+        "published": [
+          2020,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1016/j.rssm.2021.100621",
+      "record_url": "https://doi.org/10.1016/j.rssm.2021.100621",
+      "titles": [
+        "High schools and intergenerational mobility"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Jason Fletcher",
+        "Joel Kaiyuan Han"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          12
+        ],
+        "published": [
+          2021,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1016/j.rssm.2017.10.004",
+      "record_url": "https://doi.org/10.1016/j.rssm.2017.10.004",
+      "titles": [
+        "Change or continuity? Intergenerational social mobility and post-communist transition"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Alexi Gugushvili"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          12
+        ],
+        "published": [
+          2017,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2017,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1016/j.rssm.2024.100956",
+      "record_url": "https://doi.org/10.1016/j.rssm.2024.100956",
+      "titles": [
+        "Socio-economic change and intergenerational class mobility: A dynamic analysis of the experiences of West Germans born between 1929 and 1971"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Rolf Becker",
+        "Hans-Peter Blossfeld",
+        "Karl Ulrich Mayer"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          8
+        ],
+        "published": [
+          2024,
+          8
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1016/j.rssm.2024.100917",
+      "record_url": "https://doi.org/10.1016/j.rssm.2024.100917",
+      "titles": [
+        "Educational mobility and subjective well-being from an intergenerational perspective"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Yanwen Wang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          4
+        ],
+        "published": [
+          2024,
+          4
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1016/j.rssm.2019.100469",
+      "record_url": "https://doi.org/10.1016/j.rssm.2019.100469",
+      "titles": [
+        "Measurement error in occupation and the impact on intergenerational mobility"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Christina Houseworth",
+        "Jonathan Fisher"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12
+        ],
+        "published": [
+          2020,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1177/0038038517704819",
+      "record_url": "https://doi.org/10.1177/0038038517704819",
+      "titles": [
+        "Mapping the Social Class Structure: From Occupational Mobility to Social Class Categories Using Network Analysis"
+      ],
+      "journal": [
+        "Sociology"
+      ],
+      "author_names": [
+        "Jonas Toubøl",
+        "Anton Grau Larsen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          5,
+          30
+        ],
+        "published": [
+          2017,
+          5,
+          30
+        ],
+        "published-online": [
+          2017,
+          5,
+          30
+        ],
+        "published-print": [
+          2017,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1016/j.rssm.2020.100521",
+      "record_url": "https://doi.org/10.1016/j.rssm.2020.100521",
+      "titles": [
+        "The declining significance of occupation in research on intergenerational mobility"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Arthur Sakamoto",
+        "Sharron Xuanren Wang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12
+        ],
+        "published": [
+          2020,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1016/j.rssm.2023.100783",
+      "record_url": "https://doi.org/10.1016/j.rssm.2023.100783",
+      "titles": [
+        "The importance of intergenerational stability for the social origins of undereducation and overeducation"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Marvin Bürmann"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          4
+        ],
+        "published": [
+          2023,
+          4
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1016/j.rssm.2021.100671",
+      "record_url": "https://doi.org/10.1016/j.rssm.2021.100671",
+      "titles": [
+        "Positional education and intergenerational status transmission in Brazil"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Andre Salata",
+        "Sin Yi Cheung"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          2
+        ],
+        "published": [
+          2022,
+          2
+        ],
+        "published-online": [],
+        "published-print": [
+          2022,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1016/j.rssm.2018.11.009",
+      "record_url": "https://doi.org/10.1016/j.rssm.2018.11.009",
+      "titles": [
+        "Occupational mobility for whom?: Education, cohorts, the life course and occupational gender composition, 1970–2010"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Jessica Pearlman"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          2
+        ],
+        "published": [
+          2019,
+          2
+        ],
+        "published-online": [],
+        "published-print": [
+          2019,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1016/j.rssm.2022.100713",
+      "record_url": "https://doi.org/10.1016/j.rssm.2022.100713",
+      "titles": [
+        "Intergenerational income mobility table revisited: A trajectory group perspective"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Xi Song",
+        "Emma Zang",
+        "Kenneth C. Land",
+        "Boyan Zheng"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          8
+        ],
+        "published": [
+          2022,
+          8
+        ],
+        "published-online": [],
+        "published-print": [
+          2022,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1016/j.rssm.2021.100644",
+      "record_url": "https://doi.org/10.1016/j.rssm.2021.100644",
+      "titles": [
+        "Resource specificity in intergenerational inequality: The case of education, occupation, and income"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Max Thaning"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          10
+        ],
+        "published": [
+          2021,
+          10
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1016/j.rssm.2020.100549",
+      "record_url": "https://doi.org/10.1016/j.rssm.2020.100549",
+      "titles": [
+        "Occupational mobility in Europe during the crisis: Did the social elevator break?"
+      ],
+      "journal": [
+        "Research in Social Stratification and Mobility"
+      ],
+      "author_names": [
+        "Matthias Pohlig"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          4
+        ],
+        "published": [
+          2021,
+          4
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 1562080
+}

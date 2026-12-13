@@ -1,0 +1,753 @@
+{
+  "branch_id": "HIS01",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "digital history historical methodology archives source criticism historiography",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:26.996667+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.29186/kjhh.2019.40.127",
+      "record_url": "https://doi.org/10.29186/kjhh.2019.40.127",
+      "titles": [
+        "Seo Myeong-eung’s History and Historical Criticism - The Compilation Background and Meaning of the Period in Zizhitongjiangangmu sanbian"
+      ],
+      "journal": [
+        "The Korean Society of the History of Historiography"
+      ],
+      "author_names": [
+        "Nam-Il KIM"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          12,
+          31
+        ],
+        "published": [
+          2019,
+          12,
+          31
+        ],
+        "published-online": [
+          2019,
+          12,
+          31
+        ],
+        "published-print": [
+          2019,
+          12,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.7256/2585-7797.2021.1.35282",
+      "record_url": "https://doi.org/10.7256/2585-7797.2021.1.35282",
+      "titles": [
+        "Digital History, Digital Historical Sources and Criticism: Review of “What is Digital History?”by Hannu Salmi"
+      ],
+      "journal": [
+        "Историческая информатика"
+      ],
+      "author_names": [
+        "Nadezhda Povroznik"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          1
+        ],
+        "published": [
+          2021,
+          1
+        ],
+        "published-online": [
+          2021,
+          1
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.3138/chr-2022-0025",
+      "record_url": "https://doi.org/10.3138/chr-2022-0025",
+      "titles": [
+        "Whiteness in Canada: History, Archives, Historiography"
+      ],
+      "journal": [
+        "Canadian Historical Review"
+      ],
+      "author_names": [
+        "Daniel R. Meister"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          3,
+          1
+        ],
+        "published": [
+          2024,
+          3,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          3,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1080/03468755.2025.2529286",
+      "record_url": "https://doi.org/10.1080/03468755.2025.2529286",
+      "titles": [
+        "Scepticism, Criticism and the Enlightenment: Historical Truth and Method in Swedish Historiography During the Gustavian Era"
+      ],
+      "journal": [
+        "Scandinavian Journal of History"
+      ],
+      "author_names": [
+        "Samu Sarviaho"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          7,
+          16
+        ],
+        "published": [
+          2025,
+          7,
+          16
+        ],
+        "published-online": [
+          2025,
+          7,
+          16
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1080/03468755.2020.1788633",
+      "record_url": "https://doi.org/10.1080/03468755.2020.1788633",
+      "titles": [
+        "The elusive Finn: ethnic identities, source criticism and the early history of Northern Sweden in seventeenth-century Swedish historiography"
+      ],
+      "journal": [
+        "Scandinavian Journal of History"
+      ],
+      "author_names": [
+        "Samu Sarviaho"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          8,
+          10
+        ],
+        "published": [
+          2020,
+          8,
+          10
+        ],
+        "published-online": [
+          2020,
+          8,
+          10
+        ],
+        "published-print": [
+          2021,
+          1,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1515/jdh-2023-0018",
+      "record_url": "https://doi.org/10.1515/jdh-2023-0018",
+      "titles": [
+        "Mapping the Latent Past: Assessing Large Language Models as Digital Tools through Source Criticism"
+      ],
+      "journal": [
+        "Journal of Digital History"
+      ],
+      "author_names": [
+        "Daniel Hutchinson"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          6,
+          19
+        ],
+        "published": [
+          2024,
+          6,
+          19
+        ],
+        "published-online": [
+          2025,
+          10,
+          30
+        ],
+        "published-print": [
+          2024,
+          6,
+          19
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.29186/kjhh.2023.48.131",
+      "record_url": "https://doi.org/10.29186/kjhh.2023.48.131",
+      "titles": [
+        "Wooden Tablet of the Household Register from Lelang Commandery’s Characteristic as a Historical Source and the Commandery’s Composition of Residents"
+      ],
+      "journal": [
+        "The Korean Society of the History of Historiography"
+      ],
+      "author_names": [
+        "The Korean Society of History of Historiography",
+        "Jongrok Lee"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          12,
+          31
+        ],
+        "published": [
+          2023,
+          12,
+          31
+        ],
+        "published-online": [
+          2023,
+          12,
+          31
+        ],
+        "published-print": [
+          2023,
+          12,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.29186/kjhh.2024.50.381",
+      "record_url": "https://doi.org/10.29186/kjhh.2024.50.381",
+      "titles": [
+        "Thucydides’ Historical Narrative in the Comtemporary Historiography"
+      ],
+      "journal": [
+        "The Korean Society of the History of Historiography"
+      ],
+      "author_names": [
+        "The Korean Society of History of Historiography",
+        "Lee-jung Song"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          12,
+          31
+        ],
+        "published": [
+          2024,
+          12,
+          31
+        ],
+        "published-online": [
+          2024,
+          12,
+          31
+        ],
+        "published-print": [
+          2024,
+          12,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.5617/dhnbpub.11512",
+      "record_url": "https://doi.org/10.5617/dhnbpub.11512",
+      "titles": [
+        "Source criticism, bias, and representativeness in the digital age"
+      ],
+      "journal": [
+        "Digital Humanities in the Nordic and Baltic Countries Publications"
+      ],
+      "author_names": [
+        "Jørgen Burchardt"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          9,
+          18
+        ],
+        "published": [
+          2024,
+          9,
+          18
+        ],
+        "published-online": [
+          2024,
+          9,
+          18
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.35634/2412-9534-2022-32-6-1339-1349",
+      "record_url": "https://doi.org/10.35634/2412-9534-2022-32-6-1339-1349",
+      "titles": [
+        "SOVIET CINEMATOGRAPH AS A HISTORICAL SOURCE IN CONTEMPORARY RUSSIAN HISTORIOGRAPHY"
+      ],
+      "journal": [
+        "Bulletin of Udmurt University. Series History and Philology"
+      ],
+      "author_names": [
+        "V.A. Slesarchuk"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          12,
+          23
+        ],
+        "published": [
+          2022,
+          12,
+          23
+        ],
+        "published-online": [
+          2022,
+          12,
+          23
+        ],
+        "published-print": [
+          2022,
+          12,
+          23
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.9734/acri/2025/v25i121694",
+      "record_url": "https://doi.org/10.9734/acri/2025/v25i121694",
+      "titles": [
+        "Artificial Intelligence and Digital Historiography: Rethinking Historical Knowledge in Contemporary Nigeria"
+      ],
+      "journal": [
+        "Archives of Current Research International"
+      ],
+      "author_names": [
+        "Opeyemi Anthony Iroju"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12,
+          31
+        ],
+        "published": [
+          2025,
+          12,
+          31
+        ],
+        "published-online": [
+          2025,
+          12,
+          31
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.29186/kjhh.2024.50.415",
+      "record_url": "https://doi.org/10.29186/kjhh.2024.50.415",
+      "titles": [
+        "Machiavelli’s Historical Writing and Its Irony"
+      ],
+      "journal": [
+        "The Korean Society of the History of Historiography"
+      ],
+      "author_names": [
+        "The Korean Society of History of Historiography",
+        "Byung-chul Lim"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          12,
+          31
+        ],
+        "published": [
+          2024,
+          12,
+          31
+        ],
+        "published-online": [
+          2024,
+          12,
+          31
+        ],
+        "published-print": [
+          2024,
+          12,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.28995/2658-6541-2024-6-4-94-115",
+      "record_url": "https://doi.org/10.28995/2658-6541-2024-6-4-94-115",
+      "titles": [
+        "ELECTRONIC HISTORICAL SOURCES AND ARCHIVES. A SOURCE EXPERT’S VIEW"
+      ],
+      "journal": [
+        "History and Archives"
+      ],
+      "author_names": [
+        "“DIMI-CENTER”, Co. Ltd",
+        "Yulia Yu. Yumasheva"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024
+        ],
+        "published": [
+          2024
+        ],
+        "published-online": [],
+        "published-print": [
+          2024
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.51889/2020-2.1728-5461.13",
+      "record_url": "https://doi.org/10.51889/2020-2.1728-5461.13",
+      "titles": [
+        "THE HUNS AND THE GREAT MIGRATION IN EUROPE"
+      ],
+      "journal": [
+        "BULLETIN Series Historical and socio-political sciences"
+      ],
+      "author_names": [
+        "Doctor of Historical Sciences, Professor of the Department of World History, historiography and source studies, Academician, Director of the Scientific- Research Centeron World History Studies, Al-Farabi Kazakh National University e-mail:kalkaman.zhumagulov@kaznu.kz",
+        "K.T. Zhumagulov",
+        "R.O. Sadykova",
+        "Candidate of historical sciences, Associate Professor of the Department of World History, historiography and source studies, Al-Farabi Kazakh National University  e -mail:raikhan.sadykova@gmail.com"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          6,
+          30
+        ],
+        "published": [
+          2020,
+          6,
+          30
+        ],
+        "published-online": [
+          2021,
+          6,
+          29
+        ],
+        "published-print": [
+          2020,
+          6,
+          30
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.51889/2020-3.1728-5461.18",
+      "record_url": "https://doi.org/10.51889/2020-3.1728-5461.18",
+      "titles": [
+        "ACTUAL ISSUES OF RESEARCH OF ATTILA’S INVASION OF NOTHERN ITALY"
+      ],
+      "journal": [
+        "BULLETIN Series Historical and socio-political sciences"
+      ],
+      "author_names": [
+        "Doctor of Historical Sciences, Professor of the Department of World History, historiography and source studies, Academician, Director of the Scientific-Research Center on World History Studies, Al-Farabi Kazakh National Universitye-mail: kalkaman.zhumagulov@kaznu.kz",
+        "K.T. Zhumagulov",
+        "R.O. Sadykova",
+        "Candidate of historical sciences, Associate Professor of the Department of World History, historiography and source studies, Al-Farabi Kazakh National Universitye-mail: raikhan.sadykova@gmail.com"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          9,
+          30
+        ],
+        "published": [
+          2020,
+          9,
+          30
+        ],
+        "published-online": [
+          2021,
+          6,
+          29
+        ],
+        "published-print": [
+          2020,
+          9,
+          30
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.29186/kjhh.2021.43.97",
+      "record_url": "https://doi.org/10.29186/kjhh.2021.43.97",
+      "titles": [
+        "A historical review of Seojeongillok"
+      ],
+      "journal": [
+        "The Korean Society of the History of Historiography"
+      ],
+      "author_names": [
+        "Jun-Ho Jang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          6,
+          30
+        ],
+        "published": [
+          2021,
+          6,
+          30
+        ],
+        "published-online": [
+          2021,
+          6,
+          30
+        ],
+        "published-print": [
+          2021,
+          6,
+          30
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.24036/diakronika/vol25-iss2/491",
+      "record_url": "https://doi.org/10.24036/diakronika/vol25-iss2/491",
+      "titles": [
+        "Digital Source Criticism: Evaluating YouTube as Historical Evidence of Javanese Traditional Wedding Ceremonies"
+      ],
+      "journal": [
+        "Diakronika"
+      ],
+      "author_names": [
+        "Jenny Sista Siregar",
+        "Dian Pertiwi Josua"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12,
+          30
+        ],
+        "published": [
+          2025,
+          12,
+          30
+        ],
+        "published-online": [
+          2025,
+          12,
+          30
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.29186/kjhh.2021.44.123",
+      "record_url": "https://doi.org/10.29186/kjhh.2021.44.123",
+      "titles": [
+        "‘Historical Crisis’: Concepts, Theories, Applications"
+      ],
+      "journal": [
+        "The Korean Society of the History of Historiography"
+      ],
+      "author_names": [
+        "Seong-Cheol Choi"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          12,
+          30
+        ],
+        "published": [
+          2021,
+          12,
+          30
+        ],
+        "published-online": [
+          2021,
+          12,
+          30
+        ],
+        "published-print": [
+          2021,
+          12,
+          30
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1111/hic3.12526",
+      "record_url": "https://doi.org/10.1111/hic3.12526",
+      "titles": [
+        "The Morisco question: Methodology and historiography"
+      ],
+      "journal": [
+        "History Compass"
+      ],
+      "author_names": [
+        "Seth Kimmel"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          3,
+          27
+        ],
+        "published": [
+          2019,
+          3,
+          27
+        ],
+        "published-online": [
+          2019,
+          3,
+          27
+        ],
+        "published-print": [
+          2019,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.29186/kjhh.2023.47.77",
+      "record_url": "https://doi.org/10.29186/kjhh.2023.47.77",
+      "titles": [
+        "Historical Review of Pinanhaengnok"
+      ],
+      "journal": [
+        "The Korean Society of the History of Historiography"
+      ],
+      "author_names": [
+        "The Korean Society of History of Historiography",
+        "Jun-Ho Jang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          6,
+          30
+        ],
+        "published": [
+          2023,
+          6,
+          30
+        ],
+        "published-online": [
+          2023,
+          6,
+          30
+        ],
+        "published-print": [
+          2023,
+          6,
+          30
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 1446463
+}

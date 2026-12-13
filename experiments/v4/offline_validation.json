@@ -1,0 +1,71 @@
+{
+  "checked_on_asia_shanghai": "2026-12-13",
+  "source_main_before_implementation": "63ce6103b34879137f22357e2ac78e6b4eb7df97",
+  "unit_tests": 14,
+  "unit_test_failures": 0,
+  "matrix_audit": {
+    "validated": {
+      "s1_pilot": 16,
+      "s1_formal": 120,
+      "s2_pilot": 16,
+      "s2_formal": 320,
+      "draw_rows": 40
+    },
+    "source_sha256": {
+      "README.md": "c8b3e42b8469cff81ecebc179821e18b58af46fffae360f5effc454215341ae8",
+      "protocol_v1.json": "537b24c2df56762ba2c372f9cb1b40adaca814023d834ae349fb4a8700683efc",
+      "study1_tasks.tsv": "103a43044928b760bc8023da3f596e8e629a83a6fa0978c53037f0cebdf88e26",
+      "study2_tasks.tsv": "ac25fb6709c8fb6de913c38a2bc287a1ef8c7db56abd2b1dd8999ed54ca9bff2",
+      "study2_branch_draw.tsv": "885b393a9d05e0e3931945b17cc8c7e1cad9858c276f2398059a089ba24b9902",
+      "../discipline_branch_frame_v0.1.tsv": "483b133f2de82d614e9715b528aef819bcda55b3d36889f17ad6332245bf7fbf"
+    }
+  },
+  "mock_runs": {
+    "study1/pilot": {
+      "mock_tasks": 16,
+      "raw_hash_verified": 16,
+      "rerun_did_not_duplicate": true
+    },
+    "study1/formal": {
+      "mock_tasks": 120,
+      "raw_hash_verified": 120,
+      "rerun_did_not_duplicate": true
+    },
+    "study2/pilot": {
+      "mock_tasks": 16,
+      "raw_hash_verified": 16,
+      "rerun_did_not_duplicate": true
+    },
+    "study2/formal": {
+      "mock_tasks": 320,
+      "raw_hash_verified": 320,
+      "rerun_did_not_duplicate": true
+    }
+  },
+  "total_mock_tasks": 472,
+  "live_guards_rejected": [
+    "explicit authorization file",
+    "Approved Study 2 materials",
+    "Technical pilot has not met the gate",
+    "Catalog controls did not confirm"
+  ],
+  "real_model_generations": 0,
+  "price_estimates_by_phase": {
+    "study1/pilot": {
+      "CNY": "0.189236",
+      "USD": "0.089703"
+    },
+    "study1/formal": {
+      "CNY": "1.419264",
+      "USD": "0.672768"
+    },
+    "study2/pilot": {
+      "CNY": "0.189236",
+      "USD": "0.089703"
+    },
+    "study2/formal": {
+      "CNY": "3.784704",
+      "USD": "1.794048"
+    }
+  }
+}

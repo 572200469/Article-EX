@@ -1,0 +1,691 @@
+{
+  "branch_id": "HIS02",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "Qing fiscal institutions state revenue central local administration history",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:23.449898+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.2139/ssrn.3205509",
+      "record_url": "https://doi.org/10.2139/ssrn.3205509",
+      "titles": [
+        "Differential Effects of Fiscal Decentralization: Local Revenue Share vs. Local Fiscal Autonomy"
+      ],
+      "journal": [
+        "SSRN Electronic Journal"
+      ],
+      "author_names": [
+        "Sunhyung Lee"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018
+        ],
+        "published": [
+          2018
+        ],
+        "published-online": [],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.5089/9781484301913.087",
+      "record_url": "https://doi.org/10.5089/9781484301913.087",
+      "titles": [
+        "Understanding Revenue Administration"
+      ],
+      "journal": [
+        "Departmental Papers"
+      ],
+      "author_names": [
+        "Duncan Cleary"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          6
+        ],
+        "published": [
+          2017,
+          6
+        ],
+        "published-online": [],
+        "published-print": [
+          2017,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1017/jch.2025.10",
+      "record_url": "https://doi.org/10.1017/jch.2025.10",
+      "titles": [
+        "State Revenue Extraction and Local Collection Expediency in Qing China: “Equal Sharing” of Tax Quota on “Renamed lands” in Henan Province"
+      ],
+      "journal": [
+        "Journal of Chinese History"
+      ],
+      "author_names": [
+        "Xiaoqun Xu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          5,
+          23
+        ],
+        "published": [
+          2025,
+          5,
+          23
+        ],
+        "published-online": [
+          2025,
+          5,
+          23
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1353/trn.2022.a905640",
+      "record_url": "https://doi.org/10.1353/trn.2022.a905640",
+      "titles": [
+        "Local Municipalities, Central Fiscal Reform, and Regional Blocs: Revenue Relationships and Local Government in Limpopo, 1980–2020"
+      ],
+      "journal": [
+        "Transformation: Critical Perspectives on Southern Africa"
+      ],
+      "author_names": [
+        "Joel Pearson"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022
+        ],
+        "published": [
+          2022
+        ],
+        "published-online": [],
+        "published-print": [
+          2022
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1177/0160323x18794014",
+      "record_url": "https://doi.org/10.1177/0160323x18794014",
+      "titles": [
+        "Fiscal Decentralization and Financial Condition"
+      ],
+      "journal": [
+        "State and Local Government Review"
+      ],
+      "author_names": [
+        "Akheil Singla",
+        "Samuel B. Stone"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          6
+        ],
+        "published": [
+          2018,
+          6
+        ],
+        "published-online": [
+          2018,
+          8,
+          23
+        ],
+        "published-print": [
+          2018,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.5539/par.v6n2p71",
+      "record_url": "https://doi.org/10.5539/par.v6n2p71",
+      "titles": [
+        "Interrogating the Revenue Allocation in Intergovernmental Relations, Fiscal Federalism and Local Government Finance in Nigeria"
+      ],
+      "journal": [
+        "Public Administration Research"
+      ],
+      "author_names": [
+        "Bolanle W. Shiyanbade"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          10,
+          30
+        ],
+        "published": [
+          2017,
+          10,
+          30
+        ],
+        "published-online": [
+          2017,
+          10,
+          30
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1177/0160323x21990731",
+      "record_url": "https://doi.org/10.1177/0160323x21990731",
+      "titles": [
+        "The Impact of Nonpartisan Fiscal Institutions on Budgetary Delay"
+      ],
+      "journal": [
+        "State and Local Government Review"
+      ],
+      "author_names": [
+        "Colin Emrich"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          9
+        ],
+        "published": [
+          2020,
+          9
+        ],
+        "published-online": [
+          2021,
+          2,
+          5
+        ],
+        "published-print": [
+          2020,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1177/0160323x221094805",
+      "record_url": "https://doi.org/10.1177/0160323x221094805",
+      "titles": [
+        "How Do Balanced Budget Rules Impact Fiscal Performance Based On Revenue Structure?: Evidence From U.S. States"
+      ],
+      "journal": [
+        "State and Local Government Review"
+      ],
+      "author_names": [
+        "Sungchan Kim",
+        "Soyoung Park"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          4,
+          18
+        ],
+        "published": [
+          2022,
+          4,
+          18
+        ],
+        "published-online": [
+          2022,
+          4,
+          18
+        ],
+        "published-print": [
+          2022,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.47743/jopafl-2022-23-08",
+      "record_url": "https://doi.org/10.47743/jopafl-2022-23-08",
+      "titles": [
+        "FISCAL NEUTRALITY HYPOTHESIS: AN ANALYSIS OF THE NIGERIAN LOCAL GOVERNMENT REVENUE AND EXPENDITURE"
+      ],
+      "journal": [
+        "Journal of Public Administration, Finance and Law"
+      ],
+      "author_names": [
+        "Gbenga Festus BABARINDE"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022
+        ],
+        "published": [
+          2022
+        ],
+        "published-online": [
+          2022
+        ],
+        "published-print": [
+          2022
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1017/jch.2016.30",
+      "record_url": "https://doi.org/10.1017/jch.2016.30",
+      "titles": [
+        "THE STATE, THE GENTRY, AND LOCAL INSTITUTIONS: THE SONG DYNASTY AND LONG-TERM TRENDS FROM TANG TO QING"
+      ],
+      "journal": [
+        "Journal of Chinese History"
+      ],
+      "author_names": [
+        "Song Chen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          1
+        ],
+        "published": [
+          2017,
+          1
+        ],
+        "published-online": [
+          2017,
+          1,
+          10
+        ],
+        "published-print": [
+          2017,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.7176/ppar/10-8-05",
+      "record_url": "https://doi.org/10.7176/ppar/10-8-05",
+      "titles": [
+        "Intergovernmental Fiscal Relations and Performance of Selected Local Government Councils in Anambra State, Nigeria"
+      ],
+      "journal": [
+        "Public Policy and Administration Research"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          8
+        ],
+        "published": [
+          2020,
+          8
+        ],
+        "published-online": [
+          2020,
+          8
+        ],
+        "published-print": [
+          2020,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1080/03003930.2023.2212586",
+      "record_url": "https://doi.org/10.1080/03003930.2023.2212586",
+      "titles": [
+        "Effects of intergovernmental revenue on local government draw on fiscal reserves: evidence from COVID-19 fiscal stress"
+      ],
+      "journal": [
+        "Local Government Studies"
+      ],
+      "author_names": [
+        "Stephen Kwamena Aikins"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          5,
+          23
+        ],
+        "published": [
+          2023,
+          5,
+          23
+        ],
+        "published-online": [
+          2023,
+          5,
+          23
+        ],
+        "published-print": [
+          2023,
+          11,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.67894/bjpa.2021.2n59tmcl",
+      "record_url": "https://doi.org/10.67894/bjpa.2021.2n59tmcl",
+      "titles": [
+        "REVENUE ALLOCATION AND LOCAL GOVERNMENT SERVICE DELIVERY: A STUDY OF DUKKU LOCAL GOVERNMENT OF GOMBE STATE"
+      ],
+      "journal": [
+        "Bayero Journal of Public Administration"
+      ],
+      "author_names": [
+        "Aisha Balarabe"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          12
+        ],
+        "published": [
+          2021,
+          12
+        ],
+        "published-online": [
+          2021,
+          12
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.5089/9798400210969.002",
+      "record_url": "https://doi.org/10.5089/9798400210969.002",
+      "titles": [
+        "Albania: Technical Assistance Report-Medium-Term Revenue Strategy: Revenue Administration Reform Options"
+      ],
+      "journal": [
+        "IMF Staff Country Reports"
+      ],
+      "author_names": [
+        "International Monetary Fund. Fiscal Affairs Dept."
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          5
+        ],
+        "published": [
+          2022,
+          5
+        ],
+        "published-online": [],
+        "published-print": [
+          2022,
+          5
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.5089/9798400209710.002",
+      "record_url": "https://doi.org/10.5089/9798400209710.002",
+      "titles": [
+        "Albania"
+      ],
+      "journal": [
+        "IMF Staff Country Reports"
+      ],
+      "author_names": [
+        "International Monetary Fund. Fiscal Affairs Dept."
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          5
+        ],
+        "published": [
+          2022,
+          5
+        ],
+        "published-online": [],
+        "published-print": [
+          2022,
+          5
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1080/17535654.2020.1829079",
+      "record_url": "https://doi.org/10.1080/17535654.2020.1829079",
+      "titles": [
+        "The mainstay of government finance: land tax and state revenue in the Qing (1730–1911)"
+      ],
+      "journal": [
+        "Journal of Modern Chinese History"
+      ],
+      "author_names": [
+        "Siyuan ZHAO"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          7,
+          2
+        ],
+        "published": [
+          2020,
+          7,
+          2
+        ],
+        "published-online": [
+          2020,
+          12,
+          22
+        ],
+        "published-print": [
+          2020,
+          7,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.32427/klar.2020.17.2.1",
+      "record_url": "https://doi.org/10.32427/klar.2020.17.2.1",
+      "titles": [
+        "The Effect of Local Fiscal Stimulus on Promoting Local Economy"
+      ],
+      "journal": [
+        "Korea Association of Local Administration"
+      ],
+      "author_names": [
+        "Jang Wook Lee"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          8,
+          31
+        ],
+        "published": [
+          2020,
+          8,
+          31
+        ],
+        "published-online": [
+          2020,
+          8,
+          31
+        ],
+        "published-print": [
+          2020,
+          8,
+          31
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1080/01900692.2018.1466899",
+      "record_url": "https://doi.org/10.1080/01900692.2018.1466899",
+      "titles": [
+        "Refining the Concepts of Territorial Revenue Assignment, Substate Fiscal Self-rule and Territorial Fiscal Balance"
+      ],
+      "journal": [
+        "International Journal of Public Administration"
+      ],
+      "author_names": [
+        "Franz Xavier Barrios-Suvelza"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          5,
+          9
+        ],
+        "published": [
+          2018,
+          5,
+          9
+        ],
+        "published-online": [
+          2018,
+          5,
+          9
+        ],
+        "published-print": [
+          2019,
+          4,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1016/j.eap.2025.04.023",
+      "record_url": "https://doi.org/10.1016/j.eap.2025.04.023",
+      "titles": [
+        "The impact of big data tax administration on local fiscal revenue: New evidence from the \"Golden Tax Project Phase III\""
+      ],
+      "journal": [
+        "Economic Analysis and Policy"
+      ],
+      "author_names": [
+        "Shuguang Wang",
+        "Hui Li",
+        "Ying Zhang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          6
+        ],
+        "published": [
+          2025,
+          6
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.11648/j.jppa.20200404.13",
+      "record_url": "https://doi.org/10.11648/j.jppa.20200404.13",
+      "titles": [
+        "China’s Central-Local Government Relationship from the Fiscal System Perspective"
+      ],
+      "journal": [
+        "Journal of Public Policy and Administration"
+      ],
+      "author_names": [
+        "Xiaochun Ren",
+        "Lingguang Meng"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12,
+          8
+        ],
+        "published": [
+          2020,
+          12,
+          8
+        ],
+        "published-online": [
+          2020,
+          12,
+          8
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 1948972
+}

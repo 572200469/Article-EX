@@ -1,0 +1,712 @@
+{
+  "branch_id": "ECO06",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "minimum wage employment policy empirical labor economics China",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:05.536842+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.1086/719690",
+      "record_url": "https://doi.org/10.1086/719690",
+      "titles": [
+        "The Minimum Wage, Self-Employment, and the Online Gig Economy"
+      ],
+      "journal": [
+        "Journal of Labor Economics"
+      ],
+      "author_names": [
+        "Benjamin Glasner"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          1,
+          1
+        ],
+        "published": [
+          2023,
+          1,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          1,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1086/685449",
+      "record_url": "https://doi.org/10.1086/685449",
+      "titles": [
+        "Minimum Wage Shocks, Employment Flows, and Labor Market Frictions"
+      ],
+      "journal": [
+        "Journal of Labor Economics"
+      ],
+      "author_names": [
+        "Arindrajit Dube",
+        "T. William Lester",
+        "Michael Reich"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          7
+        ],
+        "published": [
+          2016,
+          7
+        ],
+        "published-online": [],
+        "published-print": [
+          2016,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1016/j.labeco.2021.102076",
+      "record_url": "https://doi.org/10.1016/j.labeco.2021.102076",
+      "titles": [
+        "Polarization, employment and the minimum wage: Evidence from European local labor markets"
+      ],
+      "journal": [
+        "Labour Economics"
+      ],
+      "author_names": [
+        "Paul Maarek",
+        "Elliot Moiteaux"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          12
+        ],
+        "published": [
+          2021,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1016/j.asieco.2025.102015",
+      "record_url": "https://doi.org/10.1016/j.asieco.2025.102015",
+      "titles": [
+        "Impact of corporate employment: Minimum wage or social insurance policy? Evidence from China"
+      ],
+      "journal": [
+        "Journal of Asian Economics"
+      ],
+      "author_names": [
+        "Junpeng Di",
+        "Wanhe Li",
+        "Mingyuan Zhang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10
+        ],
+        "published": [
+          2025,
+          10
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1515/nleng-2025-0126",
+      "record_url": "https://doi.org/10.1515/nleng-2025-0126",
+      "titles": [
+        "Nonlinear impact of minimum wage on labor employment in China"
+      ],
+      "journal": [
+        "Nonlinear Engineering"
+      ],
+      "author_names": [
+        "Junhan LYU",
+        "Tianle Zhai",
+        "Zicheng Peng",
+        "Xuhang Huang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          1,
+          1
+        ],
+        "published": [
+          2025,
+          1,
+          1
+        ],
+        "published-online": [
+          2025,
+          6,
+          9
+        ],
+        "published-print": [
+          2025,
+          6,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1016/j.jpubeco.2023.105027",
+      "record_url": "https://doi.org/10.1016/j.jpubeco.2023.105027",
+      "titles": [
+        "What we pay in the shadows: Labor tax evasion, minimum wage hike and employment"
+      ],
+      "journal": [
+        "Journal of Public Economics"
+      ],
+      "author_names": [
+        "Nicolas Gavoille",
+        "Anna Zasova"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          12
+        ],
+        "published": [
+          2023,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1086/711355",
+      "record_url": "https://doi.org/10.1086/711355",
+      "titles": [
+        "State Minimum Wages, Employment, and Wage Spillovers: Evidence from Administrative Payroll Data"
+      ],
+      "journal": [
+        "Journal of Labor Economics"
+      ],
+      "author_names": [
+        "Radhakrishnan Gopalan",
+        "Barton H. Hamilton",
+        "Ankit Kalda",
+        "David Sovich"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          7,
+          1
+        ],
+        "published": [
+          2021,
+          7,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          7,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.54097/0bwhxy52",
+      "record_url": "https://doi.org/10.54097/0bwhxy52",
+      "titles": [
+        "The Employment Effects of The Minimum Wage: Evidence from China"
+      ],
+      "journal": [
+        "Highlights in Business, Economics and Management"
+      ],
+      "author_names": [
+        "Xinyi Liu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          3,
+          25
+        ],
+        "published": [
+          2025,
+          3,
+          25
+        ],
+        "published-online": [
+          2025,
+          3,
+          25
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1086/728471",
+      "record_url": "https://doi.org/10.1086/728471",
+      "titles": [
+        "The Employment and Distributional Impacts of Nationwide Minimum Wage Changes"
+      ],
+      "journal": [
+        "Journal of Labor Economics"
+      ],
+      "author_names": [
+        "Giulia Giupponi",
+        "Robert Joyce",
+        "Attila Lindner",
+        "Tom Waters",
+        "Thomas Wernham",
+        "Xiaowei Xu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          4,
+          1
+        ],
+        "published": [
+          2024,
+          4,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          4,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1086/720391",
+      "record_url": "https://doi.org/10.1086/720391",
+      "titles": [
+        "Wage Inequality in Germany after the Minimum Wage Introduction"
+      ],
+      "journal": [
+        "Journal of Labor Economics"
+      ],
+      "author_names": [
+        "Mario Bossler",
+        "Thorsten Schank"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          7,
+          1
+        ],
+        "published": [
+          2023,
+          7,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          7,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1086/740189",
+      "record_url": "https://doi.org/10.1086/740189",
+      "titles": [
+        "The Minimum Wage, Turnover, and the Shape of the Wage Distribution"
+      ],
+      "journal": [
+        "Journal of Labor Economics"
+      ],
+      "author_names": [
+        "Pierre Brochu",
+        "David A. Green",
+        "Thomas Lemieux",
+        "James Townsend"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12,
+          23
+        ],
+        "published": [
+          2025,
+          12,
+          23
+        ],
+        "published-online": [
+          2025,
+          12,
+          23
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1086/726820",
+      "record_url": "https://doi.org/10.1086/726820",
+      "titles": [
+        "The Effect of Minimum Wage Policies on the Wage and Occupational Structure of Establishments"
+      ],
+      "journal": [
+        "Journal of Labor Economics"
+      ],
+      "author_names": [
+        "Eliza Forsythe"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          10,
+          1
+        ],
+        "published": [
+          2023,
+          10,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          10,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.61173/02m09m24",
+      "record_url": "https://doi.org/10.61173/02m09m24",
+      "titles": [
+        "The Impact of Minimum Wage Policy on Service Sector Employment: Evidence from Multi-period DID"
+      ],
+      "journal": [
+        "Finance &amp; Economics"
+      ],
+      "author_names": [
+        "Runkang Ni"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10,
+          23
+        ],
+        "published": [
+          2025,
+          10,
+          23
+        ],
+        "published-online": [
+          2025,
+          10,
+          23
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.61173/rn1c5b80",
+      "record_url": "https://doi.org/10.61173/rn1c5b80",
+      "titles": [
+        "The Effect of Minimum Wage Policy on the Employment in the Media and Entertainment Industry"
+      ],
+      "journal": [
+        "Finance &amp; Economics"
+      ],
+      "author_names": [
+        "Tianyi He"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12,
+          19
+        ],
+        "published": [
+          2025,
+          12,
+          19
+        ],
+        "published-online": [
+          2025,
+          12,
+          19
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.32894/1913-013-003-024",
+      "record_url": "https://doi.org/10.32894/1913-013-003-024",
+      "titles": [
+        "An Empirical Investigation On The Effects Of Kurdistan's Minimum Wage Policy On The Region's Labor Market And Income Levels"
+      ],
+      "journal": [
+        "مجلة جامعة كركوك للعلوم الإدارية والاقتصادية"
+      ],
+      "author_names": [
+        "عماد عزيز محمد"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023
+        ],
+        "published": [
+          2023
+        ],
+        "published-online": [],
+        "published-print": [
+          2023
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1080/00036846.2025.2489146",
+      "record_url": "https://doi.org/10.1080/00036846.2025.2489146",
+      "titles": [
+        "The impact of minimum wage on the employment of rural migrant workers in China"
+      ],
+      "journal": [
+        "Applied Economics"
+      ],
+      "author_names": [
+        "Ya’nan Li",
+        "Mengge Ma",
+        "Shanshan Wu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          4,
+          10
+        ],
+        "published": [
+          2025,
+          4,
+          10
+        ],
+        "published-online": [
+          2025,
+          4,
+          10
+        ],
+        "published-print": [
+          2026,
+          4,
+          21
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1016/j.econlet.2020.109255",
+      "record_url": "https://doi.org/10.1016/j.econlet.2020.109255",
+      "titles": [
+        "Minimum wages and firm employment: Evidence from a minimum wage reduction in Greece"
+      ],
+      "journal": [
+        "Economics Letters"
+      ],
+      "author_names": [
+        "Andreas Georgiadis",
+        "Ioannis Kaplanis",
+        "Vassilis Monastiriotis"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          8
+        ],
+        "published": [
+          2020,
+          8
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1186/s40173-017-0083-3",
+      "record_url": "https://doi.org/10.1186/s40173-017-0083-3",
+      "titles": [
+        "(Un)beliveable wages? An analysis of minimum wage policies in Europe from a living wage perspective"
+      ],
+      "journal": [
+        "IZA Journal of Labor Policy"
+      ],
+      "author_names": [
+        "Brian Fabo",
+        "Sharon Sarah Belli"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          5,
+          30
+        ],
+        "published": [
+          2017,
+          5,
+          30
+        ],
+        "published-online": [
+          2017,
+          5,
+          30
+        ],
+        "published-print": [
+          2017,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1016/j.labeco.2024.102511",
+      "record_url": "https://doi.org/10.1016/j.labeco.2024.102511",
+      "titles": [
+        "Federal minimum wage expansion to homecare workers: Employment and income effects"
+      ],
+      "journal": [
+        "Labour Economics"
+      ],
+      "author_names": [
+        "Ngoc Dao"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          4
+        ],
+        "published": [
+          2024,
+          4
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1086/716347",
+      "record_url": "https://doi.org/10.1086/716347",
+      "titles": [
+        "Does Minimum Wage Increase Labor Productivity? Evidence from Piece Rate Workers"
+      ],
+      "journal": [
+        "Journal of Labor Economics"
+      ],
+      "author_names": [
+        "Hyejin Ku"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          4,
+          1
+        ],
+        "published": [
+          2022,
+          4,
+          1
+        ],
+        "published-online": [],
+        "published-print": [
+          2022,
+          4,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 1462623
+}

@@ -1,0 +1,701 @@
+{
+  "branch_id": "ECO02",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "industrial organization competition concentration retail merger prices empirical",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:08.917075+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.1016/j.ijindorg.2025.103174",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2025.103174",
+      "titles": [
+        "Should competition monopolise merger policy?"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "John Vickers"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          7
+        ],
+        "published": [
+          2025,
+          7
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1016/j.ijindorg.2022.102872",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2022.102872",
+      "titles": [
+        "Regulating recommended retail prices"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Maarten Janssen",
+        "Edona Reshidi"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          12
+        ],
+        "published": [
+          2022,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2022,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1016/j.ijindorg.2019.102537",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2019.102537",
+      "titles": [
+        "Effects of antitrust prosecution on retail fuel prices"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Xulia González",
+        "María J. Moral"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          12
+        ],
+        "published": [
+          2019,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2019,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1016/j.ijindorg.2024.103114",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2024.103114",
+      "titles": [
+        "Merger of complements: Empirical evidence from the eyewear industry"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Germain Gaudin",
+        "Niklas Nagel"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12
+        ],
+        "published": [
+          2025,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1007/s11151-022-09856-z",
+      "record_url": "https://doi.org/10.1007/s11151-022-09856-z",
+      "titles": [
+        "Non-competition Goals and Their Impact on South African Merger Control: An Empirical Analysis"
+      ],
+      "journal": [
+        "Review of Industrial Organization"
+      ],
+      "author_names": [
+        "Prince M. Changole",
+        "Willem H. Boshoff"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          2,
+          7
+        ],
+        "published": [
+          2022,
+          2,
+          7
+        ],
+        "published-online": [
+          2022,
+          2,
+          7
+        ],
+        "published-print": [
+          2022,
+          5
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.4337/clpd.2017.04.04",
+      "record_url": "https://doi.org/10.4337/clpd.2017.04.04",
+      "titles": [
+        "The effects of the Hutchison Austria/Orange Austria merger on retail prices"
+      ],
+      "journal": [
+        "Competition Law &amp; Policy Debate"
+      ],
+      "author_names": [
+        "Dominik Erharter",
+        "Johannes Gruber",
+        "Anton Schwarz",
+        "Georg Ecker"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          11
+        ],
+        "published": [
+          2017,
+          11
+        ],
+        "published-online": [],
+        "published-print": [
+          2017,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1016/j.ijindorg.2018.07.005",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2018.07.005",
+      "titles": [
+        "Flex cars and competition in fuel retail markets"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "João Paulo Pessoa",
+        "Leonardo Rezende",
+        "Juliano Assunção"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          3
+        ],
+        "published": [
+          2019,
+          3
+        ],
+        "published-online": [],
+        "published-print": [
+          2019,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1111/joie.12275",
+      "record_url": "https://doi.org/10.1111/joie.12275",
+      "titles": [
+        "Local Market Structure and Consumer Prices: Evidence from a Retail Merger*"
+      ],
+      "journal": [
+        "The Journal of Industrial Economics"
+      ],
+      "author_names": [
+        "Dennis Rickert",
+        "Jan Philip Schain",
+        "Joel Stiebale"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          9
+        ],
+        "published": [
+          2021,
+          9
+        ],
+        "published-online": [
+          2021,
+          12,
+          10
+        ],
+        "published-print": [
+          2021,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1016/j.ijindorg.2023.102934",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2023.102934",
+      "titles": [
+        "Mergers with future rivals can boost prices, bar entry, and intensify market concentration"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Maysam Rabbani"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          5
+        ],
+        "published": [
+          2023,
+          5
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          5
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1016/j.ijindorg.2019.102566",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2019.102566",
+      "titles": [
+        "Strategic entry and potential competition: Evidence from compressed gas fuel retail"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Giulia Pavan",
+        "Andrea Pozzi",
+        "Gabriele Rovigatti"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          3
+        ],
+        "published": [
+          2020,
+          3
+        ],
+        "published-online": [],
+        "published-print": [
+          2020,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1016/j.ijindorg.2018.03.010",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2018.03.010",
+      "titles": [
+        "The effect of retail competition on relationship-specific investments: evidence from new car advertising"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Charles Murry"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          7
+        ],
+        "published": [
+          2018,
+          7
+        ],
+        "published-online": [],
+        "published-print": [
+          2018,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1515/jafio-2017-0029",
+      "record_url": "https://doi.org/10.1515/jafio-2017-0029",
+      "titles": [
+        "Food Retail Liberalization, Food Retail Structure and Food Prices: The Italian Case"
+      ],
+      "journal": [
+        "Journal of Agricultural &amp; Food Industrial Organization"
+      ],
+      "author_names": [
+        "Elena Castellari",
+        "Alessandro Bonanno",
+        "Paolo Sckokai"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          8,
+          28
+        ],
+        "published": [
+          2018,
+          8,
+          28
+        ],
+        "published-online": [
+          2018,
+          8,
+          28
+        ],
+        "published-print": [
+          2019,
+          8,
+          27
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1016/j.ijindorg.2016.04.010",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2016.04.010",
+      "titles": [
+        "Empirical tools and competition analysis: Past progress and current problems"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Ariel Pakes"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          7
+        ],
+        "published": [
+          2017,
+          7
+        ],
+        "published-online": [],
+        "published-print": [
+          2017,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1007/s11151-018-9670-8",
+      "record_url": "https://doi.org/10.1007/s11151-018-9670-8",
+      "titles": [
+        "When Efficient Firms Flock Together: Merger Incentives Under Yardstick Competition"
+      ],
+      "journal": [
+        "Review of Industrial Organization"
+      ],
+      "author_names": [
+        "Jonas Teusch"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          10,
+          30
+        ],
+        "published": [
+          2018,
+          10,
+          30
+        ],
+        "published-online": [
+          2018,
+          10,
+          30
+        ],
+        "published-print": [
+          2019,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1016/j.ijindorg.2021.102760",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2021.102760",
+      "titles": [
+        "Merger efficiency gains: Evidence from a large transport merger in france"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Ariane Charpin",
+        "Joanna Piechucka"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          6
+        ],
+        "published": [
+          2021,
+          6
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1007/s11151-024-09964-y",
+      "record_url": "https://doi.org/10.1007/s11151-024-09964-y",
+      "titles": [
+        "Potential Competition and the 2023 Merger Guidelines"
+      ],
+      "journal": [
+        "Review of Industrial Organization"
+      ],
+      "author_names": [
+        "Richard J. Gilbert",
+        "A. Douglas Melamed"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          6,
+          25
+        ],
+        "published": [
+          2024,
+          6,
+          25
+        ],
+        "published-online": [
+          2024,
+          6,
+          25
+        ],
+        "published-print": [
+          2024,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1007/s11151-022-09865-y",
+      "record_url": "https://doi.org/10.1007/s11151-022-09865-y",
+      "titles": [
+        "Entry Deterrence, Concentration, and Merger Policy"
+      ],
+      "journal": [
+        "Review of Industrial Organization"
+      ],
+      "author_names": [
+        "Gopal Das Varma",
+        "Martino De Stefano"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          3,
+          30
+        ],
+        "published": [
+          2022,
+          3,
+          30
+        ],
+        "published-online": [
+          2022,
+          3,
+          30
+        ],
+        "published-print": [
+          2022,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1016/j.ijindorg.2021.102714",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2021.102714",
+      "titles": [
+        "Horizontal merger analysis"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Louis Kaplow"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          12
+        ],
+        "published": [
+          2021,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1016/j.ijindorg.2021.102812",
+      "record_url": "https://doi.org/10.1016/j.ijindorg.2021.102812",
+      "titles": [
+        "Dynamic merger policy and pre-merger product choice by an entrant"
+      ],
+      "journal": [
+        "International Journal of Industrial Organization"
+      ],
+      "author_names": [
+        "Richard J. Gilbert",
+        "Michael L. Katz"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          3
+        ],
+        "published": [
+          2022,
+          3
+        ],
+        "published-online": [],
+        "published-print": [
+          2022,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1007/s11151-025-10022-4",
+      "record_url": "https://doi.org/10.1007/s11151-025-10022-4",
+      "titles": [
+        "Implementation of Merger Remedies in Indian Competition/Antitrust Law– Jurisprudential Journey of the Competition Commission of India in the Last Decade"
+      ],
+      "journal": [
+        "Review of Industrial Organization"
+      ],
+      "author_names": [
+        "Devanshu Gupta",
+        "Saroj Chhabra"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10
+        ],
+        "published": [
+          2025,
+          10
+        ],
+        "published-online": [
+          2025,
+          10,
+          23
+        ],
+        "published-print": [
+          2025,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "lookup_errors": [
+    "HTTPStatusError"
+  ],
+  "status": "retrieved",
+  "total_results": 657344
+}

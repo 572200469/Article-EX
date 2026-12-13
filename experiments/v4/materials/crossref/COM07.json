@@ -1,0 +1,757 @@
+{
+  "branch_id": "COM07",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "news paywalls digital subscription local news media economics",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:00.452127+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.1080/21670811.2021.1984972",
+      "record_url": "https://doi.org/10.1080/21670811.2021.1984972",
+      "titles": [
+        "Digital News Readership and Subscription in the United States during COVID-19: A Longitudinal Analysis of Clickstream and Subscription Data from a Local News Site"
+      ],
+      "journal": [
+        "Digital Journalism"
+      ],
+      "author_names": [
+        "Su Jung Kim",
+        "Xiaohan Wang",
+        "Edward C. Malthouse"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          10,
+          20
+        ],
+        "published": [
+          2021,
+          10,
+          20
+        ],
+        "published-online": [
+          2021,
+          10,
+          20
+        ],
+        "published-print": [
+          2022,
+          7,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1093/pnasnexus/pgae511",
+      "record_url": "https://doi.org/10.1093/pnasnexus/pgae511",
+      "titles": [
+        "How digital paywalls shape news coverage"
+      ],
+      "journal": [
+        "PNAS Nexus"
+      ],
+      "author_names": [
+        "Paramveer S Dhillon",
+        "Anmol Panda",
+        "Libby Hemphill"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          12,
+          23
+        ],
+        "published": [
+          2024,
+          12,
+          23
+        ],
+        "published-online": [
+          2025,
+          1,
+          28
+        ],
+        "published-print": [
+          2024,
+          12,
+          23
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.3390/journalmedia4010001",
+      "record_url": "https://doi.org/10.3390/journalmedia4010001",
+      "titles": [
+        "“Spotify for News”? User Perception of Subscription-Based Content Platforms for News Media"
+      ],
+      "journal": [
+        "Journalism and Media"
+      ],
+      "author_names": [
+        "Christopher Buschow",
+        "Christian-Mathias Wellbrock"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          12,
+          22
+        ],
+        "published": [
+          2022,
+          12,
+          22
+        ],
+        "published-online": [
+          2022,
+          12,
+          22
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1080/08997764.2024.2426993",
+      "record_url": "https://doi.org/10.1080/08997764.2024.2426993",
+      "titles": [
+        "Digital transformation’s impact on media concentration and news diversity: a network analysis of cross-platform news usage in Germany"
+      ],
+      "journal": [
+        "Journal of Media Economics"
+      ],
+      "author_names": [
+        "Ingo Knuth",
+        "Thomas Petzold",
+        "Florian Richter"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          12,
+          3
+        ],
+        "published": [
+          2024,
+          12,
+          3
+        ],
+        "published-online": [
+          2024,
+          12,
+          3
+        ],
+        "published-print": [
+          2025,
+          1,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.3390/journalmedia4020031",
+      "record_url": "https://doi.org/10.3390/journalmedia4020031",
+      "titles": [
+        "What Makes for Robust Local News Provision? Structural Correlates of Local News Coverage for an Entire U.S. State, and Mapping Local News Using a New Method"
+      ],
+      "journal": [
+        "Journalism and Media"
+      ],
+      "author_names": [
+        "Sarah Stonbely"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          4,
+          8
+        ],
+        "published": [
+          2023,
+          4,
+          8
+        ],
+        "published-online": [
+          2023,
+          4,
+          8
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1080/21670811.2021.1977668",
+      "record_url": "https://doi.org/10.1080/21670811.2021.1977668",
+      "titles": [
+        "Is Social Media Killing Local News? An Examination of Engagement and Ownership Patterns in U.S. Community News on Facebook"
+      ],
+      "journal": [
+        "Digital Journalism"
+      ],
+      "author_names": [
+        "Benjamin Toff",
+        "Nick Mathews"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          10,
+          8
+        ],
+        "published": [
+          2021,
+          10,
+          8
+        ],
+        "published-online": [
+          2021,
+          10,
+          8
+        ],
+        "published-print": [
+          2024,
+          10,
+          20
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1080/21670811.2021.2000454",
+      "record_url": "https://doi.org/10.1080/21670811.2021.2000454",
+      "titles": [
+        "Understanding the Users of Alternative News Media—Media Epistemologies, News Consumption, and Media Practices"
+      ],
+      "journal": [
+        "Digital Journalism"
+      ],
+      "author_names": [
+        "Christian Schwarzenegger"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          1,
+          12
+        ],
+        "published": [
+          2022,
+          1,
+          12
+        ],
+        "published-online": [
+          2022,
+          1,
+          12
+        ],
+        "published-print": [
+          2023,
+          5,
+          28
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.62517/jnme.202410314",
+      "record_url": "https://doi.org/10.62517/jnme.202410314",
+      "titles": [
+        "Exploring the Approaches and Strategies for the Transformation from Traditional News Transmission to Digital News in the New Era"
+      ],
+      "journal": [
+        "Journal of New Media and Economics"
+      ],
+      "author_names": [
+        "Xu Jingtian"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          5
+        ],
+        "published": [
+          2024,
+          5
+        ],
+        "published-online": [
+          2024,
+          5
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.55206/ygyx6312",
+      "record_url": "https://doi.org/10.55206/ygyx6312",
+      "titles": [
+        "The Rhetoric of Trust in Local News Media: Proximity as a Quintessential News Quality"
+      ],
+      "journal": [
+        "Rhetoric and Communications"
+      ],
+      "author_names": [
+        "Leiden University, The Netherlands",
+        "Willem Koetsenruijter",
+        "Jaap de Jong",
+        "Leiden University, The Netherlands"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          4,
+          29
+        ],
+        "published": [
+          2023,
+          4,
+          29
+        ],
+        "published-online": [
+          2023,
+          4,
+          29
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1177/19312431251342809",
+      "record_url": "https://doi.org/10.1177/19312431251342809",
+      "titles": [
+        "Digital Voices, Discursive Power: The Siege of Turkey's Digital News Media by Interpretive Journalism"
+      ],
+      "journal": [
+        "Electronic News"
+      ],
+      "author_names": [
+        "Sarphan Uzunoğlu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          5,
+          27
+        ],
+        "published": [
+          2025,
+          5,
+          27
+        ],
+        "published-online": [
+          2025,
+          5,
+          27
+        ],
+        "published-print": [
+          2025,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.2139/ssrn.2814483",
+      "record_url": "https://doi.org/10.2139/ssrn.2814483",
+      "titles": [
+        "Printed News is the Old News: The Role of Local Media in Local Trading Activity and Local Stock Returns"
+      ],
+      "journal": [
+        "SSRN Electronic Journal"
+      ],
+      "author_names": [
+        "Taylan Mavruk",
+        "Stefan Sjjgren"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016
+        ],
+        "published": [
+          2016
+        ],
+        "published-online": [],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.20879/kjjcs.2016.60.5.004",
+      "record_url": "https://doi.org/10.20879/kjjcs.2016.60.5.004",
+      "titles": [
+        "Macroanalysis of the Flow of Digital News Agendas in Terms of Traditional News Media, Internet News Media, and Social Media"
+      ],
+      "journal": [
+        "Korean Journal of Journalism &amp; Communication Studies"
+      ],
+      "author_names": [
+        "임종섭"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          10
+        ],
+        "published": [
+          2016,
+          10
+        ],
+        "published-online": [],
+        "published-print": [
+          2016,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1080/21670811.2017.1338527",
+      "record_url": "https://doi.org/10.1080/21670811.2017.1338527",
+      "titles": [
+        "Sharing News Online"
+      ],
+      "journal": [
+        "Digital Journalism"
+      ],
+      "author_names": [
+        "Tim Dwyer",
+        "Fiona Martin"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          7,
+          18
+        ],
+        "published": [
+          2017,
+          7,
+          18
+        ],
+        "published-online": [
+          2017,
+          7,
+          18
+        ],
+        "published-print": [
+          2017,
+          9,
+          14
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1080/1461670x.2019.1633946",
+      "record_url": "https://doi.org/10.1080/1461670x.2019.1633946",
+      "titles": [
+        "Paywalls’ Impact on Local News Websites’ Traffic and Their Civic and Business Implications"
+      ],
+      "journal": [
+        "Journalism Studies"
+      ],
+      "author_names": [
+        "Ragnhild Kristine Olsen",
+        "Aske Kammer",
+        "Mona Kristin Solvoll"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          7,
+          1
+        ],
+        "published": [
+          2019,
+          7,
+          1
+        ],
+        "published-online": [
+          2019,
+          7,
+          1
+        ],
+        "published-print": [
+          2020,
+          1,
+          25
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1080/08997764.2024.2333368",
+      "record_url": "https://doi.org/10.1080/08997764.2024.2333368",
+      "titles": [
+        "Newly subscribed! Effects of e-mail newsletters on news-reading habit and subscriber retention during onboarding: evidence from clickstream and subscription data"
+      ],
+      "journal": [
+        "Journal of Media Economics"
+      ],
+      "author_names": [
+        "Su Jung Kim",
+        "Ho Kim",
+        "Jaewon R. Choi",
+        "Edward C. Malthouse"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          10,
+          2
+        ],
+        "published": [
+          2023,
+          10,
+          2
+        ],
+        "published-online": [
+          2024,
+          3,
+          27
+        ],
+        "published-print": [
+          2023,
+          10,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1111/joie.12245",
+      "record_url": "https://doi.org/10.1111/joie.12245",
+      "titles": [
+        "Local News Online: Aggregators, Geo‐Targeting and the Market for Local News*"
+      ],
+      "journal": [
+        "The Journal of Industrial Economics"
+      ],
+      "author_names": [
+        "Lisa M. George",
+        "Christiaan Hogendorn"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12
+        ],
+        "published": [
+          2020,
+          12
+        ],
+        "published-online": [
+          2021,
+          2,
+          10
+        ],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1080/21670811.2021.1990097",
+      "record_url": "https://doi.org/10.1080/21670811.2021.1990097",
+      "titles": [
+        "Antecedents of News Avoidance: Competing Effects of Political Interest, News Overload, Trust in News Media, and “News Finds Me” Perception"
+      ],
+      "journal": [
+        "Digital Journalism"
+      ],
+      "author_names": [
+        "Manuel Goyanes",
+        "Alberto Ardèvol-Abreu",
+        "Homero Gil de Zúñiga"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          10,
+          26
+        ],
+        "published": [
+          2021,
+          10,
+          26
+        ],
+        "published-online": [
+          2021,
+          10,
+          26
+        ],
+        "published-print": [
+          2023,
+          1,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.18282/inm655",
+      "record_url": "https://doi.org/10.18282/inm655",
+      "titles": [
+        "Digital transformation in journalism: Navigating big data governance and ethical challenges"
+      ],
+      "journal": [
+        "Insight - News Media"
+      ],
+      "author_names": [
+        "Xinyang Li",
+        "Kunpeng Sun"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          11,
+          20
+        ],
+        "published": [
+          2024,
+          11,
+          20
+        ],
+        "published-online": [
+          2024,
+          11,
+          20
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1080/14241277.2021.1958820",
+      "record_url": "https://doi.org/10.1080/14241277.2021.1958820",
+      "titles": [
+        "Are Social Media Worth It for News Media?: Explaining News Engagement on Tumblr and Digital Traffic of News Websites"
+      ],
+      "journal": [
+        "International Journal on Media Management"
+      ],
+      "author_names": [
+        "Dam Hee Kim",
+        "Meera Desai"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          4,
+          3
+        ],
+        "published": [
+          2021,
+          4,
+          3
+        ],
+        "published-online": [
+          2021,
+          8,
+          11
+        ],
+        "published-print": [
+          2021,
+          4,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1080/21670811.2024.2333827",
+      "record_url": "https://doi.org/10.1080/21670811.2024.2333827",
+      "titles": [
+        "Local News in National Elections: An “Audit” Approach to Assessing Local News Performance During a National Election Campaign"
+      ],
+      "journal": [
+        "Digital Journalism"
+      ],
+      "author_names": [
+        "Martin Moore",
+        "Gordon Neil Ramsay"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          3,
+          28
+        ],
+        "published": [
+          2024,
+          3,
+          28
+        ],
+        "published-online": [
+          2024,
+          3,
+          28
+        ],
+        "published-print": [
+          2025,
+          11,
+          26
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 1630056
+}

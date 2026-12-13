@@ -1,0 +1,755 @@
+{
+  "branch_id": "COM05",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "political communication election campaign news framing news coverage",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:02.405385+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.7146/journalistica.v18i1.138567",
+      "record_url": "https://doi.org/10.7146/journalistica.v18i1.138567",
+      "titles": [
+        "Alternative election news coverage?"
+      ],
+      "journal": [
+        "Journalistica"
+      ],
+      "author_names": [
+        "Bengt Johansson",
+        "Jesper Strömbäck"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          7,
+          6
+        ],
+        "published": [
+          2024,
+          7,
+          6
+        ],
+        "published-online": [
+          2024,
+          7,
+          6
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.2478/nor-2024-0008",
+      "record_url": "https://doi.org/10.2478/nor-2024-0008",
+      "titles": [
+        "Political communication as television news: Party-produced news of the Sweden Democrats during the 2022 election campaign"
+      ],
+      "journal": [
+        "Nordicom Review"
+      ],
+      "author_names": [
+        "Mattias Ekman",
+        "Andreas Widholm"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          3,
+          1
+        ],
+        "published": [
+          2024,
+          3,
+          1
+        ],
+        "published-online": [
+          2024,
+          3,
+          12
+        ],
+        "published-print": [
+          2024,
+          3,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1080/10584609.2020.1858379",
+      "record_url": "https://doi.org/10.1080/10584609.2020.1858379",
+      "titles": [
+        "Strategy Framing in News Coverage and Electoral Success: An Analysis of Topic Model Networks Approach"
+      ],
+      "journal": [
+        "Political Communication"
+      ],
+      "author_names": [
+        "Dror Walter",
+        "Yotam Ophir"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12,
+          29
+        ],
+        "published": [
+          2020,
+          12,
+          29
+        ],
+        "published-online": [
+          2020,
+          12,
+          29
+        ],
+        "published-print": [
+          2021,
+          11,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1080/10584609.2022.2128948",
+      "record_url": "https://doi.org/10.1080/10584609.2022.2128948",
+      "titles": [
+        "The Campaign Disinformation Divide: Believing and Sharing News in the 2019 UK General Election"
+      ],
+      "journal": [
+        "Political Communication"
+      ],
+      "author_names": [
+        "Cristian Vaccari",
+        "Andrew Chadwick",
+        "Johannes Kaiser"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          9,
+          29
+        ],
+        "published": [
+          2022,
+          9,
+          29
+        ],
+        "published-online": [
+          2022,
+          9,
+          29
+        ],
+        "published-print": [
+          2023,
+          1,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1177/02673231221082246",
+      "record_url": "https://doi.org/10.1177/02673231221082246",
+      "titles": [
+        "Appropriating media coverage of protests: A framing analysis of the ‘Save Akamas’ campaign in national news"
+      ],
+      "journal": [
+        "European Journal of Communication"
+      ],
+      "author_names": [
+        "Tao Papaioannou"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          2,
+          28
+        ],
+        "published": [
+          2022,
+          2,
+          28
+        ],
+        "published-online": [
+          2022,
+          2,
+          28
+        ],
+        "published-print": [
+          2022,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1080/10584609.2025.2456524",
+      "record_url": "https://doi.org/10.1080/10584609.2025.2456524",
+      "titles": [
+        "Election Denial as a News Coverage Dilemma: A Survey Experiment with Local Journalists"
+      ],
+      "journal": [
+        "Political Communication"
+      ],
+      "author_names": [
+        "Erik Peterson",
+        "Shannon C. McGregor",
+        "Ryan Block"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          1,
+          29
+        ],
+        "published": [
+          2025,
+          1,
+          29
+        ],
+        "published-online": [
+          2025,
+          1,
+          29
+        ],
+        "published-print": [
+          2025,
+          9,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1177/17480485251404806",
+      "record_url": "https://doi.org/10.1177/17480485251404806",
+      "titles": [
+        "Political allies in foreign war news framing: A four-country comparison of the 2022 Russia–Ukraine war news coverage"
+      ],
+      "journal": [
+        "International Communication Gazette"
+      ],
+      "author_names": [
+        "Michael Ofori",
+        "Louisa Ha",
+        "Shudipta Sharma"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12,
+          26
+        ],
+        "published": [
+          2025,
+          12,
+          26
+        ],
+        "published-online": [
+          2025,
+          12,
+          26
+        ],
+        "published-print": [
+          2026,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1080/03637751.2018.1527035",
+      "record_url": "https://doi.org/10.1080/03637751.2018.1527035",
+      "titles": [
+        "Parental mediation during the U.S. 2016 presidential election campaign: How parents criticized, restricted, and co-viewed news coverage"
+      ],
+      "journal": [
+        "Communication Monographs"
+      ],
+      "author_names": [
+        "Amy I. Nathanson",
+        "William P. Eveland"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          10,
+          2
+        ],
+        "published": [
+          2018,
+          10,
+          2
+        ],
+        "published-online": [
+          2018,
+          10,
+          2
+        ],
+        "published-print": [
+          2019,
+          4,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.67107/jcmr.2020.80",
+      "record_url": "https://doi.org/10.67107/jcmr.2020.80",
+      "titles": [
+        "A Comparative Study of Cable News Network and Aljazeeraâ€™s Coverage/Framing of 2015 Nigerian Presidential Election"
+      ],
+      "journal": [
+        "Journal of Communication and Media Research"
+      ],
+      "author_names": [
+        "ITIEKE-IDAMIEBA HARRY",
+        "ABIGAIL CHIDINMA NWAUCHA"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          2,
+          19
+        ],
+        "published": [
+          2020,
+          2,
+          19
+        ],
+        "published-online": [
+          2020,
+          2,
+          19
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1080/10584609.2020.1843571",
+      "record_url": "https://doi.org/10.1080/10584609.2020.1843571",
+      "titles": [
+        "The Winner-Loser Spiral in Political News Coverage: Investigating the Impact of Poll Coverage on Subsequent Party Coverage"
+      ],
+      "journal": [
+        "Political Communication"
+      ],
+      "author_names": [
+        "Per Oleskog Tryggvason"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          11,
+          27
+        ],
+        "published": [
+          2020,
+          11,
+          27
+        ],
+        "published-online": [
+          2020,
+          11,
+          27
+        ],
+        "published-print": [
+          2021,
+          11,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1177/10659129251371701",
+      "record_url": "https://doi.org/10.1177/10659129251371701",
+      "titles": [
+        "Understanding the News Coverage of Gay Candidates: Pete Buttigieg’s 2020 Primary Campaign and the Partisan News Media"
+      ],
+      "journal": [
+        "Political Research Quarterly"
+      ],
+      "author_names": [
+        "Dakota Strode"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          8,
+          28
+        ],
+        "published": [
+          2025,
+          8,
+          28
+        ],
+        "published-online": [
+          2025,
+          8,
+          28
+        ],
+        "published-print": [
+          2025,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.15581/003.38.2.011",
+      "record_url": "https://doi.org/10.15581/003.38.2.011",
+      "titles": [
+        "Political News on Facebook: Analysis of the Most Commented Posts from the Spanish Media During the 2023 General Election Campaign"
+      ],
+      "journal": [
+        "Communication &amp; Society"
+      ],
+      "author_names": [
+        "María-Isabel Míguez-González",
+        "Alberto Dafonte-Gómez"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          11,
+          28
+        ],
+        "published": [
+          2025,
+          11,
+          28
+        ],
+        "published-online": [
+          2025,
+          11,
+          28
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1177/07410883231169622",
+      "record_url": "https://doi.org/10.1177/07410883231169622",
+      "titles": [
+        "Who’s a Vaccine Skeptic? Framing Vaccine Hesitancy in Post-Covid News Coverage"
+      ],
+      "journal": [
+        "Written Communication"
+      ],
+      "author_names": [
+        "Kari Campeau"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          6,
+          8
+        ],
+        "published": [
+          2023,
+          6,
+          8
+        ],
+        "published-online": [
+          2023,
+          6,
+          8
+        ],
+        "published-print": [
+          2023,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.7176/nmmc/88-03",
+      "record_url": "https://doi.org/10.7176/nmmc/88-03",
+      "titles": [
+        "War and Journalism: Framing the Syrian and Yemen War Through the New York Times Online News Coverage"
+      ],
+      "journal": [
+        "New Media and Mass Communication"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          2
+        ],
+        "published": [
+          2020,
+          2
+        ],
+        "published-online": [
+          2020,
+          2
+        ],
+        "published-print": [
+          2020,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1080/10584609.2020.1829762",
+      "record_url": "https://doi.org/10.1080/10584609.2020.1829762",
+      "titles": [
+        "Strategy News Is Good News: How Journalistic Coverage of Politics Reduces Affective Polarization"
+      ],
+      "journal": [
+        "Political Communication"
+      ],
+      "author_names": [
+        "Alon Zoizner",
+        "Shaul R. Shenhav",
+        "Yair Fogel-Dror",
+        "Tamir Sheafer"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          11,
+          5
+        ],
+        "published": [
+          2020,
+          11,
+          5
+        ],
+        "published-online": [
+          2020,
+          11,
+          5
+        ],
+        "published-print": [
+          2021,
+          9,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.31014/aior.1991.08.03.582",
+      "record_url": "https://doi.org/10.31014/aior.1991.08.03.582",
+      "titles": [
+        "Framing Rodrigo Duterte’s ICC arrest: Examining Coverage in Philippine News Media"
+      ],
+      "journal": [
+        "Journal of Social and Political Sciences"
+      ],
+      "author_names": [
+        "Rovil A. Espiritu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          9,
+          30
+        ],
+        "published": [
+          2025,
+          9,
+          30
+        ],
+        "published-online": [
+          2025,
+          9,
+          30
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.15581/003.33.2.155-169",
+      "record_url": "https://doi.org/10.15581/003.33.2.155-169",
+      "titles": [
+        "Election campaign audiences and urban security: Citizens and elections promises during a mediatized political campaign (Argentina 2015)"
+      ],
+      "journal": [
+        "Communication &amp; Society"
+      ],
+      "author_names": [
+        "Mercedes Calzado"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          4,
+          20
+        ],
+        "published": [
+          2020,
+          4,
+          20
+        ],
+        "published-online": [
+          2020,
+          4,
+          20
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.67107/jcmr.2020.94",
+      "record_url": "https://doi.org/10.67107/jcmr.2020.94",
+      "titles": [
+        "Factors Affecting Consequences of Political News Framing Research"
+      ],
+      "journal": [
+        "Journal of Communication and Media Research"
+      ],
+      "author_names": [
+        "OLUWAKEMI ORIOLA"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          2,
+          20
+        ],
+        "published": [
+          2020,
+          2,
+          20
+        ],
+        "published-online": [
+          2020,
+          2,
+          20
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1016/j.healthpol.2019.07.011",
+      "record_url": "https://doi.org/10.1016/j.healthpol.2019.07.011",
+      "titles": [
+        "News media’s framing of health policy and its implications for government communication: A text mining analysis of news coverage on a policy to expand health insurance coverage in South Korea"
+      ],
+      "journal": [
+        "Health Policy"
+      ],
+      "author_names": [
+        "Wonkwang Jo",
+        "Myoungsoon You"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          11
+        ],
+        "published": [
+          2019,
+          11
+        ],
+        "published-online": [],
+        "published-print": [
+          2019,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1080/10584609.2018.1483606",
+      "record_url": "https://doi.org/10.1080/10584609.2018.1483606",
+      "titles": [
+        "Media Ownership and News Coverage of International Conflict"
+      ],
+      "journal": [
+        "Political Communication"
+      ],
+      "author_names": [
+        "Matthew A. Baum",
+        "Yuri M. Zhukov"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          10,
+          26
+        ],
+        "published": [
+          2018,
+          10,
+          26
+        ],
+        "published-online": [
+          2018,
+          10,
+          26
+        ],
+        "published-print": [
+          2019,
+          1,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 715984
+}

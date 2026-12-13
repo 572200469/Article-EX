@@ -1,0 +1,721 @@
+{
+  "branch_id": "COM06",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "migration immigrants media representation framing identity comparative journal",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:04.740925+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.1177/1477370816640136",
+      "record_url": "https://doi.org/10.1177/1477370816640136",
+      "titles": [
+        "Framing migration and the process of crimmigration: A systematic analysis of the media representation of unauthorized immigrants in the Netherlands"
+      ],
+      "journal": [
+        "European Journal of Criminology"
+      ],
+      "author_names": [
+        "Jelmer Brouwer",
+        "Maartje van der Woude",
+        "Joanne van der Leun"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          1
+        ],
+        "published": [
+          2017,
+          1
+        ],
+        "published-online": [
+          2017,
+          1,
+          26
+        ],
+        "published-print": [
+          2017,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1080/1369183x.2024.2344520",
+      "record_url": "https://doi.org/10.1080/1369183x.2024.2344520",
+      "titles": [
+        "Refugee women in the media – prevalence, representation and framing in international media coverage"
+      ],
+      "journal": [
+        "Journal of Ethnic and Migration Studies"
+      ],
+      "author_names": [
+        "Liane Rothenberger",
+        "Melanie Schmitt"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          5,
+          12
+        ],
+        "published": [
+          2024,
+          5,
+          12
+        ],
+        "published-online": [
+          2024,
+          5,
+          12
+        ],
+        "published-print": [
+          2024,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.63924/joas.v2i2.241",
+      "record_url": "https://doi.org/10.63924/joas.v2i2.241",
+      "titles": [
+        "Analysis of Digital Media Framing in Aceh–North Sumatra News: Framing, Identity, and Power in the Representation of Regional Conflict"
+      ],
+      "journal": [
+        "Journal of Aceh Studies"
+      ],
+      "author_names": [
+        "Ahmad Taufiq"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          7,
+          9
+        ],
+        "published": [
+          2025,
+          7,
+          9
+        ],
+        "published-online": [
+          2025,
+          7,
+          9
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1163/15691330-12341542",
+      "record_url": "https://doi.org/10.1163/15691330-12341542",
+      "titles": [
+        "Labeling-Driven Identity Construction in Nigerian Media Framing of Farmer-Herder Conflict"
+      ],
+      "journal": [
+        "Comparative Sociology"
+      ],
+      "author_names": [
+        "Ridwan Abiola Kolawole"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          11,
+          12
+        ],
+        "published": [
+          2021,
+          11,
+          12
+        ],
+        "published-online": [],
+        "published-print": [
+          2021,
+          11,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1177/0197918318770160",
+      "record_url": "https://doi.org/10.1177/0197918318770160",
+      "titles": [
+        "Book Review: Framing Immigrants: New Coverage, Public Opinion, and Policy"
+      ],
+      "journal": [
+        "International Migration Review"
+      ],
+      "author_names": [
+        "Yamil Ricardo Velez"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          3
+        ],
+        "published": [
+          2018,
+          3
+        ],
+        "published-online": [
+          2018,
+          5,
+          2
+        ],
+        "published-print": [
+          2018,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.18502/kss.v8i12.13685",
+      "record_url": "https://doi.org/10.18502/kss.v8i12.13685",
+      "titles": [
+        "Media Framing Against Identity Political Orientation as a Representation of Political Interests Ahead of the 2024 Presidential Election"
+      ],
+      "journal": [
+        "KnE Social Sciences"
+      ],
+      "author_names": [
+        "Hendra Alfani",
+        "Agustinus Rustanta",
+        "Elsie Oktivera",
+        "Steffi Lee"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          7,
+          18
+        ],
+        "published": [
+          2023,
+          7,
+          18
+        ],
+        "published-online": [
+          2023,
+          7,
+          18
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1080/1369183x.2019.1577725",
+      "record_url": "https://doi.org/10.1080/1369183x.2019.1577725",
+      "titles": [
+        "Identity construction among twice-minority immigrants: a comparative study of Korean-Chinese and Uyghurs in the United States"
+      ],
+      "journal": [
+        "Journal of Ethnic and Migration Studies"
+      ],
+      "author_names": [
+        "Xiang Lu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          2,
+          12
+        ],
+        "published": [
+          2019,
+          2,
+          12
+        ],
+        "published-online": [
+          2019,
+          2,
+          12
+        ],
+        "published-print": [
+          2021,
+          5,
+          19
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.20879/kjjcs.2016.60.4.002",
+      "record_url": "https://doi.org/10.20879/kjjcs.2016.60.4.002",
+      "titles": [
+        "Representation of Multicultural Issues and Immigrants’ Media Use, Social Relations and Identity : Focusing on International Marriage Women’s Voice in Jeju"
+      ],
+      "journal": [
+        "Korean Journal of Journalism &amp; Communication Studies"
+      ],
+      "author_names": [
+        "정의철",
+        "정용복"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          8
+        ],
+        "published": [
+          2016,
+          8
+        ],
+        "published-online": [],
+        "published-print": [
+          2016,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1016/j.langcom.2024.10.005",
+      "record_url": "https://doi.org/10.1016/j.langcom.2024.10.005",
+      "titles": [
+        "A flood of illegal immigrants or a humanitarian crisis provoked by the government – A comparative mixed-methods analysis of framing strategies of Poland's two leading media outlets"
+      ],
+      "journal": [
+        "Language &amp; Communication"
+      ],
+      "author_names": [
+        "Marcin Kosman"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          11
+        ],
+        "published": [
+          2024,
+          11
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          11
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.70042/eroth/904213",
+      "record_url": "https://doi.org/10.70042/eroth/904213",
+      "titles": [
+        "Framing Femininity- Women, Agency, and Representation in Contemporary Digital Media"
+      ],
+      "journal": [
+        "Erothanatos"
+      ],
+      "author_names": [
+        "Anoushka Tanwar"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          12,
+          31
+        ],
+        "published": [
+          2025,
+          12,
+          31
+        ],
+        "published-online": [
+          2025,
+          12,
+          31
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1080/02619288.2015.1103059",
+      "record_url": "https://doi.org/10.1080/02619288.2015.1103059",
+      "titles": [
+        "Migration, settlement and belonging in Europe 1500–1930s: comparative perspectives"
+      ],
+      "journal": [
+        "Immigrants &amp; Minorities"
+      ],
+      "author_names": [
+        "Samantha A. Shave"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          2,
+          12
+        ],
+        "published": [
+          2016,
+          2,
+          12
+        ],
+        "published-online": [
+          2016,
+          2,
+          12
+        ],
+        "published-print": [
+          2016,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1186/s40878-019-0149-z",
+      "record_url": "https://doi.org/10.1186/s40878-019-0149-z",
+      "titles": [
+        "Citizenship acquisition of Turkish immigrants in Canada and Germany: a comparative analysis"
+      ],
+      "journal": [
+        "Comparative Migration Studies"
+      ],
+      "author_names": [
+        "Deniz Yetkin Aker"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          10,
+          28
+        ],
+        "published": [
+          2019,
+          10,
+          28
+        ],
+        "published-online": [
+          2019,
+          10,
+          28
+        ],
+        "published-print": [
+          2019,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.51353/jim.v3i1.912",
+      "record_url": "https://doi.org/10.51353/jim.v3i1.912",
+      "titles": [
+        "Visual Identity as a Visual Representation Media in Branding Bakso Atok"
+      ],
+      "journal": [
+        "IMAGIONARY"
+      ],
+      "author_names": [
+        "Grandy Indrajaya",
+        "Muhammad Justin Redintan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          10,
+          31
+        ],
+        "published": [
+          2024,
+          10,
+          31
+        ],
+        "published-online": [
+          2024,
+          10,
+          31
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1387/pceic.23404",
+      "record_url": "https://doi.org/10.1387/pceic.23404",
+      "titles": [
+        "Giving immigrants a voice: exploring migration and identity in the video series Germania"
+      ],
+      "journal": [
+        "Papeles del CEIC"
+      ],
+      "author_names": [
+        "David Coury"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          9,
+          28
+        ],
+        "published": [
+          2022,
+          9,
+          28
+        ],
+        "published-online": [
+          2022,
+          9,
+          28
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1080/02619288.2016.1267234",
+      "record_url": "https://doi.org/10.1080/02619288.2016.1267234",
+      "titles": [
+        "Insanity, Identity and Empire: Immigrants and Institutional Confinement in Australia and New Zealand, 1873–1910 and Migration, Ethnicity, and Madness: New Zealand, 1860–1910"
+      ],
+      "journal": [
+        "Immigrants &amp; Minorities"
+      ],
+      "author_names": [
+        "David Fitzpatrick"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          12,
+          23
+        ],
+        "published": [
+          2016,
+          12,
+          23
+        ],
+        "published-online": [
+          2016,
+          12,
+          23
+        ],
+        "published-print": [
+          2017,
+          1,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1016/j.dcm.2024.100772",
+      "record_url": "https://doi.org/10.1016/j.dcm.2024.100772",
+      "titles": [
+        "Discursive blame attribution strategies in migration news frames: How blame for perceived migration-related problems is mediated in journalistic framing"
+      ],
+      "journal": [
+        "Discourse, Context &amp; Media"
+      ],
+      "author_names": [
+        "Sandra Simonsen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          4
+        ],
+        "published": [
+          2024,
+          4
+        ],
+        "published-online": [],
+        "published-print": [
+          2024,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.7176/nmmc/109-03",
+      "record_url": "https://doi.org/10.7176/nmmc/109-03",
+      "titles": [
+        "Media Framing of Climate Change in Kenyan Print Media: A Comparative Analysis of Daily Nation and Standard Newspapers"
+      ],
+      "journal": [
+        "New Media and Mass Communication"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10
+        ],
+        "published": [
+          2025,
+          10
+        ],
+        "published-online": [
+          2025,
+          10
+        ],
+        "published-print": [
+          2025,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1177/09760911221086049",
+      "record_url": "https://doi.org/10.1177/09760911221086049",
+      "titles": [
+        "Framing the Representation of Refugee Children and Adolescents: A Key Informant Review of the Italian Media"
+      ],
+      "journal": [
+        "Media Watch"
+      ],
+      "author_names": [
+        "Valentina Baú"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          1
+        ],
+        "published": [
+          2022,
+          1
+        ],
+        "published-online": [
+          2022,
+          3,
+          31
+        ],
+        "published-print": [
+          2022,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1186/s40878-019-0160-4",
+      "record_url": "https://doi.org/10.1186/s40878-019-0160-4",
+      "titles": [
+        "Framing migration in the southern Mediterranean: how do civil society actors evaluate EU migration policies? The case of Tunisia"
+      ],
+      "journal": [
+        "Comparative Migration Studies"
+      ],
+      "author_names": [
+        "Ferruccio Pastore",
+        "Emanuela Roman"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          1,
+          16
+        ],
+        "published": [
+          2020,
+          1,
+          16
+        ],
+        "published-online": [
+          2020,
+          1,
+          16
+        ],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.5296/jsss.v10i2.21349",
+      "record_url": "https://doi.org/10.5296/jsss.v10i2.21349",
+      "titles": [
+        "Media Framing of Internal Immigrants: Exclusion and Sympathy towards Migrant Workers in China"
+      ],
+      "journal": [
+        "Journal of Social Science Studies"
+      ],
+      "author_names": [
+        "Mengyu Luo",
+        "Ke Tang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          12,
+          22
+        ],
+        "published": [
+          2023,
+          12,
+          22
+        ],
+        "published-online": [
+          2023,
+          12,
+          22
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 1115921
+}

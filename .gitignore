@@ -1,6 +1,7 @@
 .env
 .env.*
 code.env
+experiments/v4/local_runs/
 .venv/
 .venv-desktop/
 **/__pycache__/

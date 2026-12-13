@@ -1,0 +1,667 @@
+{
+  "branch_id": "HIS05",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "late Qing early Republic China intellectual history periodicals print culture",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:25.691615+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.23977/history.2023.050114",
+      "record_url": "https://doi.org/10.23977/history.2023.050114",
+      "titles": [
+        "Historical Lectures in the Late Qing Dynasty and the Early Republic of China and the Identity Construction of Modern China"
+      ],
+      "journal": [
+        "Lecture Notes on History"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023
+        ],
+        "published": [
+          2023
+        ],
+        "published-online": [
+          2023
+        ],
+        "published-print": [
+          2023
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1080/23801883.2020.1738652",
+      "record_url": "https://doi.org/10.1080/23801883.2020.1738652",
+      "titles": [
+        "Capitalizing on National Crises:<i>Zhengyi Tongbao</i>in Late Qing China"
+      ],
+      "journal": [
+        "Global Intellectual History"
+      ],
+      "author_names": [
+        "Tze-ki Hon"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          3,
+          9
+        ],
+        "published": [
+          2020,
+          3,
+          9
+        ],
+        "published-online": [
+          2020,
+          3,
+          9
+        ],
+        "published-print": [
+          2022,
+          3,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1177/0097700420976603",
+      "record_url": "https://doi.org/10.1177/0097700420976603",
+      "titles": [
+        "Colonial Stereotypes and Martialized Intellectual Masculinity in Late Qing and Early Republican China"
+      ],
+      "journal": [
+        "Modern China"
+      ],
+      "author_names": [
+        "Jun Lei"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12,
+          15
+        ],
+        "published": [
+          2020,
+          12,
+          15
+        ],
+        "published-online": [
+          2020,
+          12,
+          15
+        ],
+        "published-print": [
+          2022,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1353/jer.2020.0113",
+      "record_url": "https://doi.org/10.1353/jer.2020.0113",
+      "titles": [
+        "The Oxford History of Popular Print Culture, Volume 5: US Popular Print Culture to 1860 ed. by Ronald J. Zboray and Mary Saracino Zboray"
+      ],
+      "journal": [
+        "Journal of the Early Republic"
+      ],
+      "author_names": [
+        "Amy Sopcak-Joseph"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020
+        ],
+        "published": [
+          2020
+        ],
+        "published-online": [],
+        "published-print": [
+          2020
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1353/cri.2017.0000",
+      "record_url": "https://doi.org/10.1353/cri.2017.0000",
+      "titles": [
+        "Print Culture and Media in Late Imperial and Early Republican China"
+      ],
+      "journal": [
+        "China Review International"
+      ],
+      "author_names": [
+        "Yu Zhang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017
+        ],
+        "published": [
+          2017
+        ],
+        "published-online": [],
+        "published-print": [
+          2017
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.35534/wtt.0102006",
+      "record_url": "https://doi.org/10.35534/wtt.0102006",
+      "titles": [
+        "The Influence of Translation on Chinese Language and Culture in Late Qing Dynasty and Early Republic of China —A Case Study on English Poetry Translation"
+      ],
+      "journal": [
+        "Way to Translation"
+      ],
+      "author_names": [
+        "Gu Yingying"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021
+        ],
+        "published": [
+          2021
+        ],
+        "published-online": [],
+        "published-print": [
+          2021
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.53469/jssh.2023.5(06).06",
+      "record_url": "https://doi.org/10.53469/jssh.2023.5(06).06",
+      "titles": [
+        "A Study on the Interpretation of Music in the Late Qing and Early Republic of China"
+      ],
+      "journal": [
+        "Journal of Social Science and Humanities"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          6,
+          30
+        ],
+        "published": [
+          2023,
+          6,
+          30
+        ],
+        "published-online": [
+          2023,
+          6,
+          30
+        ],
+        "published-print": [
+          2023,
+          6,
+          30
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.47939/es.v3i6(01).03",
+      "record_url": "https://doi.org/10.47939/es.v3i6(01).03",
+      "titles": [
+        "Research on the Development of Preschool Physical Education in Late Qing Dynasty and Early Republic of China"
+      ],
+      "journal": [
+        "Foreign Language Science and Technology Journal Database Educational Science"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          6,
+          10
+        ],
+        "published": [
+          2022,
+          6,
+          10
+        ],
+        "published-online": [
+          2022,
+          6,
+          10
+        ],
+        "published-print": [
+          2022,
+          6,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.4337/qmjip.2019.02.01",
+      "record_url": "https://doi.org/10.4337/qmjip.2019.02.01",
+      "titles": [
+        "Legal orientalism? The poor Chinese culture and US–China intellectual property disputes since the late Qing dynasty"
+      ],
+      "journal": [
+        "Queen Mary Journal of Intellectual Property"
+      ],
+      "author_names": [
+        "Ken Shao"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          5
+        ],
+        "published": [
+          2019,
+          5
+        ],
+        "published-online": [
+          2019,
+          5
+        ],
+        "published-print": [
+          2019,
+          5
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.55463/hkjss.issn.1021-3619.63.30",
+      "record_url": "https://doi.org/10.55463/hkjss.issn.1021-3619.63.30",
+      "titles": [
+        "Development of the Transportation Industry of the Hui People during the Late Qing Dynasty and Early Republic of China"
+      ],
+      "journal": [
+        "Hong Kong Journal of Social Sciences"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024
+        ],
+        "published": [
+          2024
+        ],
+        "published-online": [
+          2024
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.47814/ijssrr.v5i6.373",
+      "record_url": "https://doi.org/10.47814/ijssrr.v5i6.373",
+      "titles": [
+        "Reconstructing Others via Translation in the Late Qing and the Early Republic of China"
+      ],
+      "journal": [
+        "International Journal of Social Science Research and Review"
+      ],
+      "author_names": [
+        "Peng Yin"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          6,
+          17
+        ],
+        "published": [
+          2022,
+          6,
+          17
+        ],
+        "published-online": [
+          2022,
+          6,
+          17
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.12677/ass.2022.114200",
+      "record_url": "https://doi.org/10.12677/ass.2022.114200",
+      "titles": [
+        "Deviations of the Data of Catalogues of Chinese Periodicals in the Late Qing Dynasty and Early Republic of China and the Causes"
+      ],
+      "journal": [
+        "Advances in Social Sciences"
+      ],
+      "author_names": [
+        "晓琳 王"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022
+        ],
+        "published": [
+          2022
+        ],
+        "published-online": [],
+        "published-print": [
+          2022
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.18622/kher.2023.09.167.83",
+      "record_url": "https://doi.org/10.18622/kher.2023.09.167.83",
+      "titles": [
+        "Introduction and Variation of the Concept of “Teaching History” in the Late Qing Dynasty and Early Republic of China: 1904-1921"
+      ],
+      "journal": [
+        "The Korean History Education Review"
+      ],
+      "author_names": [
+        "Seryeon Jeong"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          9,
+          30
+        ],
+        "published": [
+          2023,
+          9,
+          30
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          9,
+          30
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.54254/2753-7064/2025.ht26594",
+      "record_url": "https://doi.org/10.54254/2753-7064/2025.ht26594",
+      "titles": [
+        "Research Review of the Script Reform in the Late Qing Dynasty and the Early Republic of China"
+      ],
+      "journal": [
+        "Communications in Humanities Research"
+      ],
+      "author_names": [
+        "Xiaodan Liu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          9,
+          9
+        ],
+        "published": [
+          2025,
+          9,
+          9
+        ],
+        "published-online": [
+          2025,
+          9,
+          9
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.5539/ach.v8n2p148",
+      "record_url": "https://doi.org/10.5539/ach.v8n2p148",
+      "titles": [
+        "Self-Strengthening Movement of Late Qing China: an Intermediate Reform Doomed to Failure"
+      ],
+      "journal": [
+        "Asian Culture and History"
+      ],
+      "author_names": [
+        "Jason Qu"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          8,
+          25
+        ],
+        "published": [
+          2016,
+          8,
+          25
+        ],
+        "published-online": [
+          2016,
+          8,
+          25
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.12783/dtem/ahem2020/35377",
+      "record_url": "https://doi.org/10.12783/dtem/ahem2020/35377",
+      "titles": [
+        "A Research on Cross-Cultural Adaptation of Japanese Chinese Language Learners in Late Qing Dynasty and Early Republic of China"
+      ],
+      "journal": [
+        "DEStech Transactions on Economics, Business and Management"
+      ],
+      "author_names": [
+        "Yan WEI"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          2,
+          10
+        ],
+        "published": [
+          2021,
+          2,
+          10
+        ],
+        "published-online": [
+          2021,
+          2,
+          10
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.17856/jahs.2023.6.163.177",
+      "record_url": "https://doi.org/10.17856/jahs.2023.6.163.177",
+      "titles": [
+        "Visions and Prospects of understanding Hongmen History in the Late Qing Dynasty and the Early Republic of China"
+      ],
+      "journal": [
+        "JOURNAL OF ASIAN HISTORICAL STUDIES"
+      ],
+      "author_names": [
+        "Pyongsoo Lee"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          6,
+          30
+        ],
+        "published": [
+          2023,
+          6,
+          30
+        ],
+        "published-online": [],
+        "published-print": [
+          2023,
+          6,
+          30
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1097/mc9.0000000000000072",
+      "record_url": "https://doi.org/10.1097/mc9.0000000000000072",
+      "titles": [
+        "Diabetes: A Transcultural History of a Disease Concept in the Late Qing and Republican China"
+      ],
+      "journal": [
+        "Chinese Medicine and Culture"
+      ],
+      "author_names": [
+        "Peng MIAO"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          9
+        ],
+        "published": [
+          2023,
+          9
+        ],
+        "published-online": [
+          2023,
+          10,
+          24
+        ],
+        "published-print": [
+          2023,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.61173/xdybbp15",
+      "record_url": "https://doi.org/10.61173/xdybbp15",
+      "titles": [
+        "Impact and response: Debate on the necessity of female education in the late Qing Dynasty and the early Republic period"
+      ],
+      "journal": [
+        "Arts, Culture and Language"
+      ],
+      "author_names": [
+        "Tongyu Tan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          2,
+          19
+        ],
+        "published": [
+          2024,
+          2,
+          19
+        ],
+        "published-online": [
+          2024,
+          2,
+          19
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1353/late.2016.0004",
+      "record_url": "https://doi.org/10.1353/late.2016.0004",
+      "titles": [
+        "Changes over Time in Qing History: The Importance of Context"
+      ],
+      "journal": [
+        "Late Imperial China"
+      ],
+      "author_names": [
+        "Paul Cohen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016
+        ],
+        "published": [
+          2016
+        ],
+        "published-online": [],
+        "published-print": [
+          2016
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 93096
+}

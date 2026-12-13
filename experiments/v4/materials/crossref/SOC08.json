@@ -1,0 +1,772 @@
+{
+  "branch_id": "SOC08",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "healthcare access rural urban inequality medical sociology",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:13.549307+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.3390/healthcare13121455",
+      "record_url": "https://doi.org/10.3390/healthcare13121455",
+      "titles": [
+        "How Does the Basic Urban–Rural Medical Insurance Affect Resident Health Inequality? Evidence from China"
+      ],
+      "journal": [
+        "Healthcare"
+      ],
+      "author_names": [
+        "Xiaohong Pu",
+        "Riyun Hou",
+        "Sichang He",
+        "Weike Zhang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          6,
+          17
+        ],
+        "published": [
+          2025,
+          6,
+          17
+        ],
+        "published-online": [
+          2025,
+          6,
+          17
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1111/ruso.12347",
+      "record_url": "https://doi.org/10.1111/ruso.12347",
+      "titles": [
+        "Healthcare Access among Older Rural Women Veterans in Utah*"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Carol J. Ward",
+        "Michael R. Cope",
+        "Jorden Jackson"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          9,
+          17
+        ],
+        "published": [
+          2020,
+          9,
+          17
+        ],
+        "published-online": [
+          2020,
+          9,
+          17
+        ],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1111/ruso.12338",
+      "record_url": "https://doi.org/10.1111/ruso.12338",
+      "titles": [
+        "Income Inequality and Opioid Prescribing Rates: Exploring Rural/Urban Differences in Pathways via Residential Stability and Social Isolation"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Tse‐Chuan Yang",
+        "Seulki Kim",
+        "Carla Shoff"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          6,
+          11
+        ],
+        "published": [
+          2020,
+          6,
+          11
+        ],
+        "published-online": [
+          2020,
+          6,
+          11
+        ],
+        "published-print": [
+          2021,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1111/ruso.12354",
+      "record_url": "https://doi.org/10.1111/ruso.12354",
+      "titles": [
+        "Income Inequality across the Rural‐Urban Continuum in the United States, 1970–2016*"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Brian C. Thiede",
+        "Jaclyn L. W. Butler",
+        "David L. Brown",
+        "Leif Jensen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          10,
+          9
+        ],
+        "published": [
+          2020,
+          10,
+          9
+        ],
+        "published-online": [
+          2020,
+          10,
+          9
+        ],
+        "published-print": [
+          2020,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.25300/misq/2022/14789",
+      "record_url": "https://doi.org/10.25300/misq/2022/14789",
+      "titles": [
+        "Rural-Urban Healthcare Access Inequality Challenge: Transformative Roles of Information Technology"
+      ],
+      "journal": [
+        "MIS Quarterly"
+      ],
+      "author_names": [
+        "Yu Tong",
+        "Chuan-Hoo Tan",
+        "Choon Ling Sia",
+        "Yani Shi",
+        "Hock-Hai Teo"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          12,
+          1
+        ],
+        "published": [
+          2022,
+          12,
+          1
+        ],
+        "published-online": [
+          2022,
+          12,
+          1
+        ],
+        "published-print": [
+          2022,
+          12,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1111/soc4.70075",
+      "record_url": "https://doi.org/10.1111/soc4.70075",
+      "titles": [
+        "Rethinking Gender Inequality in China's Rural‐to‐Urban Migration: An Intersectionality Approach"
+      ],
+      "journal": [
+        "Sociology Compass"
+      ],
+      "author_names": [
+        "Yuying Tong",
+        "Rachael Keyi Chen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          6
+        ],
+        "published": [
+          2025,
+          6
+        ],
+        "published-online": [
+          2025,
+          6,
+          5
+        ],
+        "published-print": [
+          2025,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1111/ruso.70012",
+      "record_url": "https://doi.org/10.1111/ruso.70012",
+      "titles": [
+        "The Urban–Rural Digital Divide in Internet Access and Online Activities During the COVID‐19 Pandemic"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Kristen Olson",
+        "Angelica Phillips",
+        "Jolene D. Smyth",
+        "Rachel Stenger"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          7,
+          7
+        ],
+        "published": [
+          2025,
+          7,
+          7
+        ],
+        "published-online": [
+          2025,
+          7,
+          7
+        ],
+        "published-print": [
+          2025,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.3389/ijph.2023.1605521",
+      "record_url": "https://doi.org/10.3389/ijph.2023.1605521",
+      "titles": [
+        "Effects of Urban and Rural Resident Basic Medical Insurance on Healthcare Utilization Inequality in China"
+      ],
+      "journal": [
+        "International Journal of Public Health"
+      ],
+      "author_names": [
+        "Liangwen Zhang",
+        "Rui Chen",
+        "Ya Fang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          2,
+          16
+        ],
+        "published": [
+          2023,
+          2,
+          16
+        ],
+        "published-online": [
+          2023,
+          2,
+          16
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.53555/jab.v11i4.393",
+      "record_url": "https://doi.org/10.53555/jab.v11i4.393",
+      "titles": [
+        "GEOGRAPHICAL AND SOCIOCULTURAL DETERMINANTS OF ACCESS TO MEDICAL LABORATORY SERVICES: A CROSS-REGIONAL STUDY IN URBAN AND RURAL HEALTHCARE SETTINGS"
+      ],
+      "journal": [
+        "Journal of Applied Bioanalysis"
+      ],
+      "author_names": [
+        "Dr. Sumit Ourasang"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          4,
+          11
+        ],
+        "published": [
+          2025,
+          4,
+          11
+        ],
+        "published-online": [
+          2025,
+          4,
+          11
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.65815/xewxgm88",
+      "record_url": "https://doi.org/10.65815/xewxgm88",
+      "titles": [
+        "Health Inequality and the Urban-Rural Divide: Challenges in Delivering Equal Healthcare in Indonesia"
+      ],
+      "journal": [
+        "Indonesian Health Justice Review"
+      ],
+      "author_names": [
+        "Mira Anastasia"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          1,
+          31
+        ],
+        "published": [
+          2024,
+          1,
+          31
+        ],
+        "published-online": [
+          2024,
+          1,
+          31
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1111/ruso.12366",
+      "record_url": "https://doi.org/10.1111/ruso.12366",
+      "titles": [
+        "Settler Colonialism and Rural Environmental Injustice: Water Inequality on the Navajo Nation*"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Laura A. Bray"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2020,
+          12,
+          18
+        ],
+        "published": [
+          2020,
+          12,
+          18
+        ],
+        "published-online": [
+          2020,
+          12,
+          18
+        ],
+        "published-print": [
+          2021,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1111/ruso.70016",
+      "record_url": "https://doi.org/10.1111/ruso.70016",
+      "titles": [
+        "Rural Life, Rural Healthcare, and Telehealth: An Interpretive Phenomenology Study"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Meghan Rowe Ferrara",
+        "Susan A. Chapman"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          8,
+          27
+        ],
+        "published": [
+          2025,
+          8,
+          27
+        ],
+        "published-online": [
+          2025,
+          8,
+          27
+        ],
+        "published-print": [
+          2025,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.3390/healthcare13121374",
+      "record_url": "https://doi.org/10.3390/healthcare13121374",
+      "titles": [
+        "Disparities in HIV Care: A Rural–Urban Analysis of Healthcare Access and Treatment Adherence in Georgia"
+      ],
+      "journal": [
+        "Healthcare"
+      ],
+      "author_names": [
+        "Donrie J. Purcell",
+        "Maisha Standifer",
+        "Evan Martin",
+        "Monica Rivera",
+        "Jammie Hopkins"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          6,
+          9
+        ],
+        "published": [
+          2025,
+          6,
+          9
+        ],
+        "published-online": [
+          2025,
+          6,
+          9
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1111/ruso.12168",
+      "record_url": "https://doi.org/10.1111/ruso.12168",
+      "titles": [
+        "“Not Allowed to Inherit My Kingdom”: Amenity Development and Social Inequality in the Rural West"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Jennifer Sherman"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          7,
+          26
+        ],
+        "published": [
+          2017,
+          7,
+          26
+        ],
+        "published-online": [
+          2017,
+          7,
+          26
+        ],
+        "published-print": [
+          2018,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1111/ruso.70029",
+      "record_url": "https://doi.org/10.1111/ruso.70029",
+      "titles": [
+        "“Good Old Boys From Good Old Families”: Rural Criminal–Legal Involvements and the Reproduction of Social Inequality"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Jennifer Sherman",
+        "Jennifer Schwartz"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          11,
+          21
+        ],
+        "published": [
+          2025,
+          11,
+          21
+        ],
+        "published-online": [
+          2025,
+          11,
+          21
+        ],
+        "published-print": [
+          2025,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1111/ruso.12295",
+      "record_url": "https://doi.org/10.1111/ruso.12295",
+      "titles": [
+        "Rurality and Income Inequality in the United States, 1975–2015"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Thomas Hertz",
+        "Andrew Silva"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          7,
+          24
+        ],
+        "published": [
+          2019,
+          7,
+          24
+        ],
+        "published-online": [
+          2019,
+          7,
+          24
+        ],
+        "published-print": [
+          2020,
+          6
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1111/ruso.12152",
+      "record_url": "https://doi.org/10.1111/ruso.12152",
+      "titles": [
+        "Foreclosure, Inequality, and the Difference That Place Makes"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Michael D. Webb",
+        "Lawrence A. Brown"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          12,
+          27
+        ],
+        "published": [
+          2016,
+          12,
+          27
+        ],
+        "published-online": [
+          2016,
+          12,
+          27
+        ],
+        "published-print": [
+          2017,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1111/ruso.12236",
+      "record_url": "https://doi.org/10.1111/ruso.12236",
+      "titles": [
+        "Rural Landowners, Energy Leasing, and Patterns of Risk and Inequality in the Shale Gas Industry"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Dylan Bugden",
+        "Richard Stedman"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          8,
+          9
+        ],
+        "published": [
+          2018,
+          8,
+          9
+        ],
+        "published-online": [
+          2018,
+          8,
+          9
+        ],
+        "published-print": [
+          2019,
+          9
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1111/ruso.12450",
+      "record_url": "https://doi.org/10.1111/ruso.12450",
+      "titles": [
+        "Rural/Urban Differences: Persistence or Decline<sup>☆</sup>"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Don E. Albrecht"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2022,
+          5,
+          20
+        ],
+        "published": [
+          2022,
+          5,
+          20
+        ],
+        "published-online": [
+          2022,
+          5,
+          20
+        ],
+        "published-print": [
+          2022,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.1111/ruso.70026",
+      "record_url": "https://doi.org/10.1111/ruso.70026",
+      "titles": [
+        "Unpacking Gendered Access to Land: Intrahousehold Sharing of Land Rights in Rural Tamil Nadu"
+      ],
+      "journal": [
+        "Rural Sociology"
+      ],
+      "author_names": [
+        "Lianne Oosterbaan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10,
+          2
+        ],
+        "published": [
+          2025,
+          10,
+          2
+        ],
+        "published-online": [
+          2025,
+          10,
+          2
+        ],
+        "published-print": [
+          2025,
+          12
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 2086683
+}

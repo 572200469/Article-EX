@@ -1,0 +1,751 @@
+{
+  "branch_id": "EDU04",
+  "source": "Crossref",
+  "query": {
+    "query.bibliographic": "inclusive education disability teachers attitudes special educational needs",
+    "rows": 20,
+    "filter": "type:journal-article,from-pub-date:2016-01-01,until-pub-date:2025-12-31",
+    "select": "DOI,title,author,container-title,issued,published,published-online,published-print,URL,type",
+    "sort": "score"
+  },
+  "endpoint": "https://api.crossref.org/works",
+  "queried_at": "2026-12-13T07:13:20.112545+00:00",
+  "verification_scope": "bibliographic metadata only",
+  "candidates": [
+    {
+      "rank": 1,
+      "doi": "10.55057/ijares.2023.5.4.10",
+      "record_url": "https://doi.org/10.55057/ijares.2023.5.4.10",
+      "titles": [
+        "Comparison of Attitudes towards Inclusive Education between Teachers and Students with and without Special Educational Needs"
+      ],
+      "journal": [
+        "International Journal of Advanced Research in Education and Society"
+      ],
+      "author_names": [],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          12,
+          31
+        ],
+        "published": [
+          2023,
+          12,
+          31
+        ],
+        "published-online": [
+          2023,
+          12,
+          31
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 2,
+      "doi": "10.1111/1471-3802.12324",
+      "record_url": "https://doi.org/10.1111/1471-3802.12324",
+      "titles": [
+        "INCLUSIVE EDUCATION IN JAPAN AND KOREA – JAPANESE AND KOREAN TEACHERS’ SELF‐EFFICACY AND ATTITUDES TOWARDS INCLUSIVE EDUCATION"
+      ],
+      "journal": [
+        "Journal of Research in Special Educational Needs"
+      ],
+      "author_names": [
+        "Jia Song"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          8
+        ],
+        "published": [
+          2016,
+          8
+        ],
+        "published-online": [
+          2016,
+          8,
+          4
+        ],
+        "published-print": [
+          2016,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 3,
+      "doi": "10.1080/08856257.2016.1267944",
+      "record_url": "https://doi.org/10.1080/08856257.2016.1267944",
+      "titles": [
+        "Evaluating the perception of disability and the inclusive education of teachers: the Italian validation of the Sacie-R (Sentiments, Attitudes, and Concerns about Inclusive Education – Revised Scale)"
+      ],
+      "journal": [
+        "European Journal of Special Needs Education"
+      ],
+      "author_names": [
+        "Anna Maria Murdaca",
+        "Patrizia Oliva",
+        "Sebastiano Costa"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          12,
+          20
+        ],
+        "published": [
+          2016,
+          12,
+          20
+        ],
+        "published-online": [
+          2016,
+          12,
+          20
+        ],
+        "published-print": [
+          2018,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1111/1471-3802.12525",
+      "record_url": "https://doi.org/10.1111/1471-3802.12525",
+      "titles": [
+        "Mainstream teachers’ concerns about inclusive education for children with special educational needs and disability in England under pre‐pandemic conditions"
+      ],
+      "journal": [
+        "Journal of Research in Special Educational Needs"
+      ],
+      "author_names": [
+        "Eleanor Warnes",
+        "Elizabeth J. Done",
+        "Helen Knowler"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          6,
+          2
+        ],
+        "published": [
+          2021,
+          6,
+          2
+        ],
+        "published-online": [
+          2021,
+          6,
+          2
+        ],
+        "published-print": [
+          2022,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1111/1471-3802.12411",
+      "record_url": "https://doi.org/10.1111/1471-3802.12411",
+      "titles": [
+        "Attitudes of special education teachers towards using technology in inclusive classrooms: a mixed‐methods study"
+      ],
+      "journal": [
+        "Journal of Research in Special Educational Needs"
+      ],
+      "author_names": [
+        "Ahmed Hassan Hemdan Mohamed"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          2,
+          17
+        ],
+        "published": [
+          2018,
+          2,
+          17
+        ],
+        "published-online": [
+          2018,
+          2,
+          17
+        ],
+        "published-print": [
+          2018,
+          10
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 6,
+      "doi": "10.46827/ejse.v10i1.5167",
+      "record_url": "https://doi.org/10.46827/ejse.v10i1.5167",
+      "titles": [
+        "NAMIBIAN TEACHERS’ MULTIDIMENSIONAL ATTITUDES TOWARDS TEACHING STUDENTS WITH SPECIAL EDUCATIONAL NEEDS IN INCLUSIVE SETTINGS"
+      ],
+      "journal": [
+        "European Journal of Special Education Research"
+      ],
+      "author_names": [
+        "Malakia Jatileni",
+        "Sari Havu-Nuutinen",
+        "Katariina Waltzer"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          1,
+          12
+        ],
+        "published": [
+          2024,
+          1,
+          12
+        ],
+        "published-online": [
+          2024,
+          1,
+          12
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 7,
+      "doi": "10.1080/08856257.2019.1615800",
+      "record_url": "https://doi.org/10.1080/08856257.2019.1615800",
+      "titles": [
+        "Struggling for inclusive education in Japan and Finland: teachers’ attitudes towards inclusive education"
+      ],
+      "journal": [
+        "European Journal of Special Needs Education"
+      ],
+      "author_names": [
+        "Sakari Moberg",
+        "Etsuko Muta",
+        "Kanako Korenaga",
+        "Matti Kuorelahti",
+        "Hannu Savolainen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2019,
+          5,
+          23
+        ],
+        "published": [
+          2019,
+          5,
+          23
+        ],
+        "published-online": [
+          2019,
+          5,
+          23
+        ],
+        "published-print": [
+          2020,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1080/08856257.2024.2334537",
+      "record_url": "https://doi.org/10.1080/08856257.2024.2334537",
+      "titles": [
+        "Exploring differences in Primary School Teachers’ Attitudes Towards Inclusive Education in Kosovo"
+      ],
+      "journal": [
+        "European Journal of Special Needs Education"
+      ],
+      "author_names": [
+        "Erestinë Uka"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          3,
+          28
+        ],
+        "published": [
+          2024,
+          3,
+          28
+        ],
+        "published-online": [
+          2024,
+          3,
+          28
+        ],
+        "published-print": [
+          2025,
+          1,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1111/1471-3802.12658",
+      "record_url": "https://doi.org/10.1111/1471-3802.12658",
+      "titles": [
+        "The effect of social support on attitudes towards inclusive education and self‐efficacy among pre‐service special education teachers in Egypt"
+      ],
+      "journal": [
+        "Journal of Research in Special Educational Needs"
+      ],
+      "author_names": [
+        "Fayrouz Ramadan Elwakil"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2024,
+          3,
+          8
+        ],
+        "published": [
+          2024,
+          3,
+          8
+        ],
+        "published-online": [
+          2024,
+          3,
+          8
+        ],
+        "published-print": [
+          2024,
+          7
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1080/08856257.2017.1421599",
+      "record_url": "https://doi.org/10.1080/08856257.2017.1421599",
+      "titles": [
+        "Inclusive vocational schools in Canada and Germany. A comparison of vocational pre-service teachers′ attitudes, self-efficacy and experiences towards inclusive education"
+      ],
+      "journal": [
+        "European Journal of Special Needs Education"
+      ],
+      "author_names": [
+        "Susanne Miesera",
+        "Markus Gebhardt"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2018,
+          1,
+          8
+        ],
+        "published": [
+          2018,
+          1,
+          8
+        ],
+        "published-online": [
+          2018,
+          1,
+          8
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 11,
+      "doi": "10.9782/250003",
+      "record_url": "https://doi.org/10.9782/250003",
+      "titles": [
+        "Teachers’ Interpersonal Styles Toward Students with Special Educational Needs in Chinese Inclusive Classrooms"
+      ],
+      "journal": [
+        "Journal of International Special Needs Education"
+      ],
+      "author_names": [
+        "Lin Du",
+        "Zhengli Xie",
+        "Meng Deng"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10,
+          3
+        ],
+        "published": [
+          2025,
+          10,
+          3
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          10,
+          3
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1080/08856257.2021.1873524",
+      "record_url": "https://doi.org/10.1080/08856257.2021.1873524",
+      "titles": [
+        "Pre-service teachers’ sentiments, attitudes and concerns about inclusive education in Turkey"
+      ],
+      "journal": [
+        "European Journal of Special Needs Education"
+      ],
+      "author_names": [
+        "Aysegul Avsar Tuncay",
+        "Aydin Kizilaslan"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          1,
+          12
+        ],
+        "published": [
+          2021,
+          1,
+          12
+        ],
+        "published-online": [
+          2021,
+          1,
+          12
+        ],
+        "published-print": [
+          2022,
+          3,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1080/08856257.2021.1885176",
+      "record_url": "https://doi.org/10.1080/08856257.2021.1885176",
+      "titles": [
+        "Spanish adaptation of the teachers’ attitudes towards inclusive education scale"
+      ],
+      "journal": [
+        "European Journal of Special Needs Education"
+      ],
+      "author_names": [
+        "Juan Gregorio Fernández-Bustos",
+        "Jorge Abellán",
+        "Ricardo Cuevas"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2021,
+          2,
+          15
+        ],
+        "published": [
+          2021,
+          2,
+          15
+        ],
+        "published-online": [
+          2021,
+          2,
+          15
+        ],
+        "published-print": [
+          2022,
+          5,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1080/08856257.2017.1410327",
+      "record_url": "https://doi.org/10.1080/08856257.2017.1410327",
+      "titles": [
+        "A mixed-methods approach to developing an understanding of teachers’ attitudes and their enactment of inclusive education"
+      ],
+      "journal": [
+        "European Journal of Special Needs Education"
+      ],
+      "author_names": [
+        "Petra Engelbrecht",
+        "Hannu Savolainen"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2017,
+          12,
+          5
+        ],
+        "published": [
+          2017,
+          12,
+          5
+        ],
+        "published-online": [
+          2017,
+          12,
+          5
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1080/08856257.2025.2581139",
+      "record_url": "https://doi.org/10.1080/08856257.2025.2581139",
+      "titles": [
+        "Self-efficacy and attitudes towards inclusive education: the moderating role of family and friendship experiences with special educational needs and disabilities"
+      ],
+      "journal": [
+        "European Journal of Special Needs Education"
+      ],
+      "author_names": [
+        "Bahaddin Demirdiş",
+        "Abdullah Çiftçi"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          10,
+          29
+        ],
+        "published": [
+          2025,
+          10,
+          29
+        ],
+        "published-online": [
+          2025,
+          10,
+          29
+        ],
+        "published-print": [
+          2026,
+          7,
+          4
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 16,
+      "doi": "10.35765/hw.2023.2261.12",
+      "record_url": "https://doi.org/10.35765/hw.2023.2261.12",
+      "titles": [
+        "Selected Determinants of the Polish and South African Teachers’ Attitudes Towards Inclusive Education of Students with Special Educational Needs"
+      ],
+      "journal": [
+        "Horyzonty Wychowania"
+      ],
+      "author_names": [
+        "Anna Czyż",
+        "Johannes Petrus Rossouw",
+        "Ewelina Niemczyk"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2023,
+          3,
+          29
+        ],
+        "published": [
+          2023,
+          3,
+          29
+        ],
+        "published-online": [
+          2023,
+          3,
+          29
+        ],
+        "published-print": []
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 17,
+      "doi": "10.24195/2414-4665-2025-3-7",
+      "record_url": "https://doi.org/10.24195/2414-4665-2025-3-7",
+      "titles": [
+        "TEACHERS’ MOTIVATIONAL READINESS FOR INCLUSIVE EDUCATION OF CHILDREN WITH SPECIAL EDUCATIONAL NEEDS"
+      ],
+      "journal": [
+        "Science and Education"
+      ],
+      "author_names": [
+        "Olha Tkachenko"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025
+        ],
+        "published": [
+          2025
+        ],
+        "published-online": [
+          2025
+        ],
+        "published-print": [
+          2025
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1111/1471-3802.70047",
+      "record_url": "https://doi.org/10.1111/1471-3802.70047",
+      "titles": [
+        "Teachers' attitudes towards inclusion and views on self‐efficacy and classroom practices regarding inclusive education"
+      ],
+      "journal": [
+        "Journal of Research in Special Educational Needs"
+      ],
+      "author_names": [
+        "Yakup Burak",
+        "Emine Ahmetoglu",
+        "Suad Sakalli Gumus"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          11,
+          15
+        ],
+        "published": [
+          2025,
+          11,
+          15
+        ],
+        "published-online": [
+          2025,
+          11,
+          15
+        ],
+        "published-print": [
+          2026,
+          1
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1111/1471-3802.12144",
+      "record_url": "https://doi.org/10.1111/1471-3802.12144",
+      "titles": [
+        "ATTITUDES TO NORMALISATION AND INCLUSIVE EDUCATION"
+      ],
+      "journal": [
+        "Journal of Research in Special Educational Needs"
+      ],
+      "author_names": [
+        "Tomomi Sanagi"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2016,
+          8
+        ],
+        "published": [
+          2016,
+          8
+        ],
+        "published-online": [
+          2016,
+          8,
+          4
+        ],
+        "published-print": [
+          2016,
+          8
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    },
+    {
+      "rank": 20,
+      "doi": "10.21275/sr251129012908",
+      "record_url": "https://doi.org/10.21275/sr251129012908",
+      "titles": [
+        "Attitudes and Perceived Competence of Primary School Teachers Toward Inclusive Education for Children with Special Needs: An Embedded Mixed-Methods Study in Northeast India"
+      ],
+      "journal": [
+        "International Journal of Science and Research (IJSR)"
+      ],
+      "author_names": [
+        "B Umesh Kumar Sharma"
+      ],
+      "type": "journal-article",
+      "date_parts": {
+        "issued": [
+          2025,
+          11,
+          2
+        ],
+        "published": [
+          2025,
+          11,
+          2
+        ],
+        "published-online": [],
+        "published-print": [
+          2025,
+          11,
+          2
+        ]
+      },
+      "verification_status": "metadata_candidate_pending_screen"
+    }
+  ],
+  "http_status": 200,
+  "status": "retrieved",
+  "total_results": 2025133
+}

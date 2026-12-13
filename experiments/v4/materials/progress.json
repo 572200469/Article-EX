@@ -1,0 +1,36 @@
+{
+  "crossref_retrieved_branches": 20,
+  "candidate_positions": 400,
+  "unique_registered_dois": 399,
+  "chinese_public_lead_queries": 7,
+  "source_checked_publication_records": 15,
+  "branches_with_source_review": 8,
+  "provisional_pairs": 2,
+  "approved_pairs": 0,
+  "content_cards": [
+    {
+      "content_id": "ECO-P04-A",
+      "character_count": 177,
+      "sha256": "1278d3bbcb4dcb699766c81ee569d4526b464475f2de608aeff77d039edaa514",
+      "status": "draft_not_approved"
+    },
+    {
+      "content_id": "ECO-P04-B",
+      "character_count": 189,
+      "sha256": "5fa61f0fcbea9ae284edd644a65e990bed8a2254a75a44b844f45f4e079311b4",
+      "status": "draft_not_approved"
+    },
+    {
+      "content_id": "EDU-P02-A",
+      "character_count": 172,
+      "sha256": "e5bff27c7c12235098d5c388717087565fe66b6a0f376bc6c07497ffd14095bb",
+      "status": "draft_not_approved"
+    },
+    {
+      "content_id": "EDU-P02-B",
+      "character_count": 169,
+      "sha256": "435a7ce922a4360d13c507b59145438ad2f362f1b0f9d7e265c78c6b91a53418",
+      "status": "draft_not_approved"
+    }
+  ]
+}
