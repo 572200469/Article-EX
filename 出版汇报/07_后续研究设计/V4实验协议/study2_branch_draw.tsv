@@ -1,0 +1,41 @@
+discipline_id	discipline_zh	draw_rank	branch_id	branch_zh	selection_status	pair_id	review_status
+COM	新闻传播学	1	COM07	媒介产业、经济与管理	primary_proposed	COM-P01	pending_branch_frame_review
+COM	新闻传播学	2	COM05	政治传播、公共传播与国际传播	primary_proposed	COM-P02	pending_branch_frame_review
+COM	新闻传播学	3	COM04	人际、组织与战略传播	primary_proposed	COM-P03	pending_branch_frame_review
+COM	新闻传播学	4	COM06	媒介文化、身份与跨文化传播	primary_proposed	COM-P04	pending_branch_frame_review
+COM	新闻传播学	5	COM03	媒介技术与数字传播	reserve_proposed		pending_branch_frame_review
+COM	新闻传播学	6	COM08	健康、科学、环境与其他专业传播	reserve_proposed		pending_branch_frame_review
+COM	新闻传播学	7	COM02	新闻研究与大众传播	reserve_proposed		pending_branch_frame_review
+COM	新闻传播学	8	COM01	传播理论、传播史与研究方法	reserve_proposed		pending_branch_frame_review
+ECO	经济学	1	ECO06	劳动、人口与福利经济学	primary_proposed	ECO-P01	pending_branch_frame_review
+ECO	经济学	2	ECO04	国际经济学	primary_proposed	ECO-P02	pending_branch_frame_review
+ECO	经济学	3	ECO02	微观经济学与产业组织	primary_proposed	ECO-P03	pending_branch_frame_review
+ECO	经济学	4	ECO09	资源环境、区域与部门经济学	primary_proposed	ECO-P04	pending_branch_frame_review
+ECO	经济学	5	ECO07	发展经济学、增长与政治经济学	reserve_proposed		pending_branch_frame_review
+ECO	经济学	6	ECO05	公共经济学与法律经济学	reserve_proposed		pending_branch_frame_review
+ECO	经济学	7	ECO03	宏观经济学、货币与金融	reserve_proposed		pending_branch_frame_review
+ECO	经济学	8	ECO01	经济理论、经济思想与研究方法	reserve_proposed		pending_branch_frame_review
+ECO	经济学	9	ECO08	经济史	reserve_proposed		pending_branch_frame_review
+SOC	社会学	1	SOC01	社会学理论、思想史与方法	primary_proposed	SOC-P01	pending_branch_frame_review
+SOC	社会学	2	SOC05	政治、法律、社会运动与社会冲突	primary_proposed	SOC-P02	pending_branch_frame_review
+SOC	社会学	3	SOC08	教育、健康与社会福利	primary_proposed	SOC-P03	pending_branch_frame_review
+SOC	社会学	4	SOC02	社会分层、不平等与身份	primary_proposed	SOC-P04	pending_branch_frame_review
+SOC	社会学	5	SOC03	家庭、人口与生命历程	reserve_proposed		pending_branch_frame_review
+SOC	社会学	6	SOC04	经济、劳动、组织与发展	reserve_proposed		pending_branch_frame_review
+SOC	社会学	7	SOC07	社区、城乡、科技与环境	reserve_proposed		pending_branch_frame_review
+SOC	社会学	8	SOC06	文化、社会心理与社会互动	reserve_proposed		pending_branch_frame_review
+EDU	教育学	1	EDU02	课程、教学与教育技术	primary_proposed	EDU-P01	pending_branch_frame_review
+EDU	教育学	2	EDU08	教育阶段与终身学习	primary_proposed	EDU-P02	pending_branch_frame_review
+EDU	教育学	3	EDU04	教育心理、发展与特殊教育	primary_proposed	EDU-P03	pending_branch_frame_review
+EDU	教育学	4	EDU03	教育测量、评价与研究方法	primary_proposed	EDU-P04	pending_branch_frame_review
+EDU	教育学	5	EDU05	教育社会学、教育公平与社会情境	reserve_proposed		pending_branch_frame_review
+EDU	教育学	6	EDU01	教育原理、教育史与比较教育	reserve_proposed		pending_branch_frame_review
+EDU	教育学	7	EDU06	教育政策、治理与管理	reserve_proposed		pending_branch_frame_review
+EDU	教育学	8	EDU07	教师教育与专业教育	reserve_proposed		pending_branch_frame_review
+HIS	历史学	1	HIS02	政治史、制度史与国际关系史	primary_proposed	HIS-P01	pending_branch_frame_review
+HIS	历史学	2	HIS04	社会史、人口史与日常生活史	primary_proposed	HIS-P02	pending_branch_frame_review
+HIS	历史学	3	HIS05	思想史、文化史与宗教史	primary_proposed	HIS-P03	pending_branch_frame_review
+HIS	历史学	4	HIS01	史学理论、史学史与历史研究方法	primary_proposed	HIS-P04	pending_branch_frame_review
+HIS	历史学	5	HIS06	科学技术史、医学史与物质文化史	reserve_proposed		pending_branch_frame_review
+HIS	历史学	6	HIS07	通史、比较史与全球史	reserve_proposed		pending_branch_frame_review
+HIS	历史学	7	HIS03	经济史、劳动史与环境史	reserve_proposed		pending_branch_frame_review

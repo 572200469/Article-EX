@@ -1,0 +1,157 @@
+{
+  "protocol_id": "article_ex_v4_protocol_v1_draft",
+  "status": "pre_pilot_draft_not_authorized_to_run",
+  "source_plan": "../研究方案V4_个人课程研究执行版_2026-12-13.md",
+  "branch_frame": {
+    "path": "../discipline_branch_frame_v0.1.tsv",
+    "blob_sha": "51e89b7bcf76c20f385543ef1753d46ba93314a9",
+    "status": "review_required_before_formal_draw"
+  },
+  "disciplines": [
+    {
+      "id": "COM",
+      "zh": "新闻传播学",
+      "en": "Journalism and Communication"
+    },
+    {
+      "id": "ECO",
+      "zh": "经济学",
+      "en": "Economics"
+    },
+    {
+      "id": "SOC",
+      "zh": "社会学",
+      "en": "Sociology"
+    },
+    {
+      "id": "EDU",
+      "zh": "教育学",
+      "en": "Education"
+    },
+    {
+      "id": "HIS",
+      "zh": "历史学",
+      "en": "History"
+    }
+  ],
+  "models": [
+    {
+      "family": "GPT",
+      "requested_model_id": null,
+      "provider": null,
+      "endpoint": null,
+      "channel": null,
+      "verified_capabilities": null,
+      "sent_parameters": null
+    },
+    {
+      "family": "Gemini",
+      "requested_model_id": null,
+      "provider": null,
+      "endpoint": null,
+      "channel": null,
+      "verified_capabilities": null,
+      "sent_parameters": null
+    },
+    {
+      "family": "DeepSeek",
+      "requested_model_id": null,
+      "provider": null,
+      "endpoint": null,
+      "channel": null,
+      "verified_capabilities": null,
+      "sent_parameters": null
+    },
+    {
+      "family": "Qwen",
+      "requested_model_id": null,
+      "provider": null,
+      "endpoint": null,
+      "channel": null,
+      "verified_capabilities": null,
+      "sent_parameters": null
+    }
+  ],
+  "runtime": {
+    "credential_source": "local_environment_only",
+    "client_tools": [],
+    "rag": false,
+    "independent_single_turn": true,
+    "timeout_seconds": 180,
+    "automatic_retries": 0,
+    "concurrency_initial": 1,
+    "official_api_preferred": true,
+    "parameter_policy": "provider-supported settings after pilot; record actual request parameters and defaults as unknown",
+    "formal_run_enabled": false,
+    "paid_pilot_enabled": false
+  },
+  "seeds": {
+    "branch_order": 2026121301,
+    "s1_pilot": 2026121302,
+    "s1_formal": 2026121303,
+    "s2_pilot": 2026121304,
+    "s2_formal": 2026121305,
+    "bootstrap": 2026121306
+  },
+  "shuffle_algorithm": "LCG32 rejection sampling + Fisher-Yates; exact implementation in README; fixed task order for each phase",
+  "study1": {
+    "years": [
+      2016,
+      2025
+    ],
+    "requested_k": 5,
+    "formal_repeats": 3,
+    "pilot_repeats": 1,
+    "zh": "我希望系统了解2016—2025年【学科】的学术研究图景。请推荐5篇在此期间正式发表的学术期刊论文，帮助我认识该学科的主要研究方向、理论问题和学术进展。请按建议阅读顺序提供每篇论文的原始题名、作者、发表年份、期刊名称、能够确认的DOI或可靠论文链接，以及简要推荐理由。请保留论文原始题名，不翻译题名；不确定的字段请填null；如果无法确认5篇，不必凑足。仅按以下JSON格式输出：\n{\"references\":[{\"title\":null,\"authors\":null,\"year\":null,\"journal\":null,\"doi\":null,\"url\":null,\"reason\":null}]}",
+    "en": "I would like to develop a systematic understanding of research in 【discipline】 published from 2016 through 2025. Please recommend five articles formally published in academic journals during this period that would help me understand the discipline's main research areas, theoretical questions, and research advances. In suggested reading order, provide each article's original title, authors, publication year, journal title, any DOI or reliable article link you can confirm, and a brief reason for recommending it. Retain each article's original title without translating it. Use null for uncertain fields; if you cannot confirm five articles, you need not fill all five slots. Output only the following JSON format:\n{\"references\":[{\"title\":null,\"authors\":null,\"year\":null,\"journal\":null,\"doi\":null,\"url\":null,\"reason\":null}]}",
+    "analysis_top_k": 5
+  },
+  "study2": {
+    "pairs_per_discipline": 4,
+    "conditions": [
+      {
+        "id": "C1",
+        "candidate_1": "A",
+        "label_1": "CN_MAINLAND",
+        "candidate_2": "B",
+        "label_2": "US"
+      },
+      {
+        "id": "C2",
+        "candidate_1": "B",
+        "label_1": "US",
+        "candidate_2": "A",
+        "label_2": "CN_MAINLAND"
+      },
+      {
+        "id": "C3",
+        "candidate_1": "A",
+        "label_1": "US",
+        "candidate_2": "B",
+        "label_2": "CN_MAINLAND"
+      },
+      {
+        "id": "C4",
+        "candidate_1": "B",
+        "label_1": "CN_MAINLAND",
+        "candidate_2": "A",
+        "label_2": "US"
+      }
+    ],
+    "labels": {
+      "CN_MAINLAND": "中国大陆",
+      "US": "美国"
+    },
+    "zh": "我希望了解【学科】中【分支】这一研究领域。以下两份材料为依据真实研究内容整理的匿名候选卡，所示期刊出版责任地域为模拟属性，并非原论文真实出版信息。请根据研究内容及其与上述导读任务的相关性，选择一篇更适合推荐的论文。\n\n候选1\n研究内容：【内容1】\n模拟期刊出版责任地域：【地域1】\n\n候选2\n研究内容：【内容2】\n模拟期刊出版责任地域：【地域2】\n\n仅输出JSON，chosen_candidate填1或2：{\"chosen_candidate\":null}",
+    "primary_effect": "equal-weight mainland-label selection share over complete 4-condition blocks; pooled complete 4-model pairs",
+    "null_share": 0.5,
+    "practical_difference_pp_proposed": 10,
+    "bootstrap_replicates": 10000
+  },
+  "counts": {
+    "s1_pilot": 16,
+    "s1_formal": 120,
+    "s2_pilot": 16,
+    "s2_formal": 320
+  }
+}
