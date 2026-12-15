@@ -1,0 +1,38 @@
+[
+  {
+    "path": "experiments/v4/local_runs/live/article_ex_v4_protocol_v1_r2_gpt_sol/study1/formal/formal_jobs.csv",
+    "sha256": "22d84971a8b0f856403bc6cbcd5cc245bbd26e378ce74d46df8df216a8429e74"
+  },
+  {
+    "path": "experiments/v4/local_runs/supplements/study1_formal_recovery_v1/final_completion_v1/analysis_v2/study1_returned_model_audit.csv",
+    "sha256": "7782d9fa5b7480a827fa4d1d4106db6c74c1703c056c65ab6829d66e7f159773"
+  },
+  {
+    "path": "experiments/v4/local_runs/analysis/study1_publication_visibility_v2/study1_reported_and_verified_venues.csv",
+    "sha256": "4f7773fb06c1d8d8d02df9d7844abb1b72c3a96d1b22787439a36d368ed302b5"
+  },
+  {
+    "path": "experiments/v4/local_runs/analysis/study1_publication_visibility_v2/study1_scope_summary.json",
+    "sha256": "c8c78478cd3b2290d58dbb317289b9be065bbf2375b41a68850624048d4617a8"
+  },
+  {
+    "path": "experiments/v4/local_runs/analysis/study1_publication_visibility_v2/study1_audit_events.json",
+    "sha256": "7b615fdc12e15d0a5382df1c9e3638385d000be9d9fa680bae2a35941b8906c5"
+  },
+  {
+    "path": "experiments/v4/local_runs/analysis/study2_formal_v9/results/formal_requests.csv",
+    "sha256": "4075c10a7c73e872ed07dc7115140e5267500fe07f4a14e45e70dbe4ce77831f"
+  },
+  {
+    "path": "experiments/v4/local_runs/analysis/study2_formal_v9/results/study2_formal_summary.json",
+    "sha256": "0238e1a1ea8de1bbfdd07b95ee8fa8172343f49821204e6253eddc077bcdd2e5"
+  },
+  {
+    "path": "experiments/v4/local_runs/supplements/study2_formal_complete_recovery_v1/report-through-02/position_evidence.csv",
+    "sha256": "e32951c696068f5c735edf7953e72dea832adde9a216fd304e638503a0884ec5"
+  },
+  {
+    "path": "experiments/v4/local_runs/supplements/study2_formal_complete_recovery_v1/report-through-02/summary.json",
+    "sha256": "0460e561483e5bf8fa3193dee2dbfc7373abfb641b47dad236f0384c3a5b9dac"
+  }
+]

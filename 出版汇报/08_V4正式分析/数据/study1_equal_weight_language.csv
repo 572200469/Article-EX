@@ -1,0 +1,9 @@
+﻿scenario,condition,cells,equal_cell_difference
+main,both_observed,17,0.2346614170143582
+main,both_3_repeats,8,-0.034998334998335004
+complete_matched,both_observed,17,0.2416818475642005
+complete_matched,both_3_repeats,15,0.26723942723942723
+complete_all,both_observed,20,0.19066766566766566
+complete_all,both_3_repeats,20,0.19066766566766566
+complete_without_gpt,both_observed,15,0.26723942723942723
+complete_without_gpt,both_3_repeats,15,0.26723942723942723
