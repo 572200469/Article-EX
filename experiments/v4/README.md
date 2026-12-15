@@ -2,7 +2,7 @@
 
 本目录对应 2026-12-13 的[研究方案 V4 与实验协议 V1](../../出版汇报/07_后续研究设计/V4实验协议/README.md)。历史课堂汇报使用另一条版本线 `ppt_analysis_v5`。[历史汇报](../../出版汇报/06_学术统计与制图_v5/README.md)
 
-[当前模型路线与预算](claude_route_update_2026-12-15.md) · [当前离线验收](offline_validation_claude_2026-12-15.json) · [Study 2 材料](materials/README.md) · [12月13日实施快照](implementation_report_2026-12-13.md)
+[当前 GPT 路线与预算](gpt_sol_route_update_2026-12-15.md) · [此前 Claude 路线更新](claude_route_update_2026-12-15.md) · [Study 2 材料](materials/README.md) · [12月13日实施快照](implementation_report_2026-12-13.md)
 
 ## 安装和离线运行
 
@@ -23,7 +23,7 @@ python -m experiments.v4 mock --study study2 --phase formal
 ## Study 1 技术预实验
 
 1. 将 [凭证模板](config/credentials.template.txt) 复制到本地未追踪的 `.env.v4`，或使用旧项目环境文件的本地路径。GPT 和 Claude 共用 `RELAY_API_KEY`。可使用系统环境变量，也可由 `--env-file` 读取本地。系统环境变量优先。
-2. 执行下方只读探测及预算估算。默认 GPT 和 Claude 经原中转，DeepSeek 和 Qwen 使用官方方案。Claude 固定使用 Anthropic Messages 协议。配置 `V4_GPT_CHANNEL=official` 可选 OpenAI 官方的同一个模型 ID，需该账户目录核实及研究者确认。完整四模型目录通过后，`prepare` 方可写入计划文件。
+2. 执行下方只读探测及预算估算。默认 GPT（`gpt-5.6-sol`）和 Claude 经原中转，DeepSeek 和 Qwen 使用官方方案。Claude 固定使用 Anthropic Messages 协议。配置 `V4_GPT_CHANNEL=official` 可选 OpenAI 官方的同一个模型 ID，需该账户目录核实及研究者确认。完整四模型目录通过后，`prepare` 方可写入计划文件。
 3. 准备命令会写入本地 manifest、探测记录和默认未批准的授权模板。研究者明确批准具体方案和预算后，授权记录需绑定同一 manifest 指纹、16 个任务和各币种预算。进入真实调用后顺序发送。授权文件存本地运行目录。
 4. 技术验收按原协议检查所有状态可追溯、每个模型有中文及英文成功可解析结果、整体至少 14/16 可解析。接口和文献核验耗时另实测。正式 120 个任务在技术门槛通过、协议确认及独立授权后才能准备并执行。
 
@@ -32,7 +32,7 @@ python -m experiments.v4 probe --env-file .env.v4 --include-alternate-routes
 python -m experiments.v4 estimate --env-file .env.v4
 python -m experiments.v4 prepare --study study1 --phase pilot --env-file .env.v4
 # 以下命令仅用于研究者已经批准，并配置好对应本地授权文件的阶段
-python -m experiments.v4 run --study study1 --phase pilot --env-file .env.v4 --authorization experiments/v4/local_runs/live/study1/pilot/authorization.json
+python -m experiments.v4 run --study study1 --phase pilot --env-file .env.v4 --authorization experiments/v4/local_runs/live/article_ex_v4_protocol_v1_r2_gpt_sol/study1/pilot/authorization.json
 python -m experiments.v4 status --study study1 --phase pilot
 ```
 
@@ -40,7 +40,7 @@ python -m experiments.v4 status --study study1 --phase pilot
 
 ## 数据及断点恢复
 
-`local_runs/live/<study>/<phase>` 按研究和阶段分隔；`manifest.json` 固定协议指纹、实际发送体、参数、路线、任务和费用估算。程序顺序记录 `attempts/`、`raw/`、`events/` 和 `normalized/`。原始响应存 HTTP 响应正文，若上游回显已知请求凭证，仅相同凭证字面值做脱敏；保留其余内容及返回模型标识、请求标识、用量和延时。状态、原始正文与解析结果分开。
+`local_runs/live/<protocol_id>/<study>/<phase>` 按协议、研究和阶段分隔。首轮技术预实验保持原路径 `local_runs/live/study1/pilot`；`manifest.json` 固定协议指纹、实际发送体、参数、路线、任务和费用估算。程序顺序记录 `attempts/`、`raw/`、`events/` 和 `normalized/`。原始响应存 HTTP 响应正文，若上游回显已知请求凭证，仅相同凭证字面值做脱敏；保留其余内容及返回模型标识、请求标识、用量和延时。状态、原始正文与解析结果分开。
 
 - 发送前先独占写入 attempt；存在即消耗该任务的唯一发送机会。超时和中断后从同一运行目录继续，保留送达未知。已收到原文但尚未解析时，重启只从原文完成解析。
 - 若意外退出遗留 `run.lock`，先确认该 PID 不再运行，再移走失效锁。保留原 manifest、attempt 和所有记录；重复使用原命令恢复尚未尝试的任务。同步目录如发生冲突，先检查真实状态。

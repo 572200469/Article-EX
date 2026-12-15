@@ -12,6 +12,13 @@ HOME = Path(__file__).resolve().parent
 DATA = HOME/"local_runs"
 
 
+def run_directory(spec,mode,study,phase):
+    parent = DATA/mode
+    if mode == "live":
+        parent = parent/spec.settings["protocol_id"]
+    return parent/study/phase
+
+
 def show(data):
     print(json.dumps(data,ensure_ascii=False,indent=2))
 
@@ -152,7 +159,7 @@ def dispatch(args):
         show({"estimate_by_phase":phases,"routes":{k:runtime.public_route(v) for k,v in routes.items()}})
         return
     mode = "mock" if args.command=="mock" else "live"
-    root = DATA/mode/args.study/args.phase
+    root = run_directory(spec,mode,args.study,args.phase)
     if args.command=="status":
         show(summarize(root,runner.read(root/"manifest.json")))
         return

@@ -6,7 +6,7 @@
 
 - **[研究方案V4：个人课程研究执行版](出版汇报/07_后续研究设计/研究方案V4_个人课程研究执行版_2026-12-13.md)**：当前设计，五学科开放推荐与精简地域反事实实验，计划120+320个任务，正式协议待冻结。
 - **[V4实验执行协议 V1](出版汇报/07_后续研究设计/V4实验协议/README.md)**：双语提示、120+320正式任务草案、独立pilot、分支预抽样与核验分析规则；未冻结、未调用。
-- **[V4实验程序与运行说明](experiments/v4/README.md)** · [Claude 路线与预算](experiments/v4/claude_route_update_2026-12-15.md) · [离线验收](experiments/v4/offline_validation_claude_2026-12-15.json) · [Study 2 材料进展](experiments/v4/materials/README.md)。四模型目录预检已通过，Study 1 的16次技术预实验等待独立付费授权。
+- **[V4实验程序与运行说明](experiments/v4/README.md)** · [GPT 路线更新与预算](experiments/v4/gpt_sol_route_update_2026-12-15.md) · [此前 Claude 路线更新](experiments/v4/claude_route_update_2026-12-15.md) · [Study 2 材料进展](experiments/v4/materials/README.md)。首轮 Study 1 技术预实验已归档。GPT 更换后另建运行清单，待独立付费授权。
 - [原小组研究设计与分工方案（历史）](出版汇报/07_后续研究设计/Article-EX_小组研究设计与分工方案.md)：个人研究已取代原三人分工。
 - [研究方案V3：学科维度与递进式审计（历史）](出版汇报/07_后续研究设计/研究方案V3_学科维度与递进式审计_2026-12-05.md)：Study 1A/1B、Study 2/3，正式协议未冻结。
 - [五学科分支框架 v0.1](出版汇报/07_后续研究设计/五学科分支框架_v0.1_2026-12-05.md) · [TSV分支表](出版汇报/07_后续研究设计/discipline_branch_frame_v0.1.tsv)：40个项目宽类，来源映射与抽样规则，待复核。

@@ -2,7 +2,10 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
 
+from experiments.v4 import __main__ as cli
 from experiments.v4 import protocol, runner, runtime
 
 
@@ -145,6 +148,20 @@ class RunnerTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             runner.verify_authorization({**live,"phase":"formal"},authorization)
 
+    def test_protocol_revision_isolates_live_data_and_formal_gate(self):
+        previous = SimpleNamespace(settings={"protocol_id":"article_ex_v4_protocol_v1_r1_claude"})
+        with patch.object(cli,"DATA",self.root):
+            old = self.root/"live"/"study1"/"pilot"
+            prior_version = cli.run_directory(previous,"live","study1","pilot")
+            current_pilot = cli.run_directory(self.spec,"live","study1","pilot")
+            current_formal = cli.run_directory(self.spec,"live","study1","formal")
+        self.assertEqual(len({old,prior_version,current_pilot}),3)
+        runner.write_new(old/"manifest.json",self.manifest)
+        manifest = {**self.manifest,"mode":"live","phase":"formal"}
+        with self.assertRaisesRegex(ValueError,"Technical pilot has not met the gate"):
+            cli.check_formal(current_formal,manifest)
+        self.assertEqual(runner.read(old/"manifest.json"),self.manifest)
+
 
 class RuntimeTest(unittest.TestCase):
     def test_offline_payload_exposes_only_frozen_parameter_subset(self):
@@ -155,6 +172,9 @@ class RuntimeTest(unittest.TestCase):
             self.assertTrue({"tools","temperature","response_format"}.isdisjoint(request))
         self.assertEqual(runtime.body(routes["Claude"],"测试"),{
             "model":"claude-opus-4-8","messages":[{"role":"user","content":"测试"}],"max_tokens":4096})
+        self.assertEqual(runtime.body(routes["GPT"],"测试"),{
+            "model":"gpt-5.6-sol","messages":[{"role":"user","content":"测试"}],
+            "max_completion_tokens":4096,"reasoning_effort":"none"})
         self.assertEqual(runtime.body(routes["DeepSeek"],"abc")["thinking"],{"type":"disabled"})
         self.assertIs(runtime.body(routes["Qwen"],"abc")["enable_thinking"],False)
 
