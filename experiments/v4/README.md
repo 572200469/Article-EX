@@ -2,7 +2,7 @@
 
 本目录对应 2026-12-13 的[研究方案 V4 与实验协议 V1](../../出版汇报/07_后续研究设计/V4实验协议/README.md)。历史课堂汇报使用另一条版本线 `ppt_analysis_v5`。[历史汇报](../../出版汇报/06_学术统计与制图_v5/README.md)
 
-[阶段报告与运行配置](implementation_report_2026-12-13.md) · [离线验收](offline_validation.json) · [账号模型目录探测](config/catalog_probe_2026-12-13.json) · [Study 2 材料](materials/README.md)
+[当前模型路线与预算](claude_route_update_2026-12-15.md) · [当前离线验收](offline_validation_claude_2026-12-15.json) · [Study 2 材料](materials/README.md) · [12月13日实施快照](implementation_report_2026-12-13.md)
 
 ## 安装和离线运行
 
@@ -22,8 +22,8 @@ python -m experiments.v4 mock --study study2 --phase formal
 
 ## Study 1 技术预实验
 
-1. 将 [凭证模板](config/credentials.template.txt) 复制到本地未追踪的 `.env.v4`，或使用旧项目环境文件的本地路径。当前优先为 Gemini 配置官方 `GEMINI_API_KEY`。可使用系统环境变量，也可由 `--env-file` 读取本地。系统环境变量优先。
-2. 执行下方只读探测及预算估算。默认 GPT 经原中转，Gemini、DeepSeek、Qwen 使用官方方案。配置 `V4_GPT_CHANNEL=official` 可改为 OpenAI 官方的同一个模型 ID，需该账户目录核实及研究者确认。Gemini 中转同名项本轮未查到，建议补官方凭证。完整四模型目录通过后，`prepare` 方可写入计划文件。
+1. 将 [凭证模板](config/credentials.template.txt) 复制到本地未追踪的 `.env.v4`，或使用旧项目环境文件的本地路径。GPT 和 Claude 共用 `RELAY_API_KEY`。可使用系统环境变量，也可由 `--env-file` 读取本地。系统环境变量优先。
+2. 执行下方只读探测及预算估算。默认 GPT 和 Claude 经原中转，DeepSeek 和 Qwen 使用官方方案。Claude 固定使用 Anthropic Messages 协议。配置 `V4_GPT_CHANNEL=official` 可选 OpenAI 官方的同一个模型 ID，需该账户目录核实及研究者确认。完整四模型目录通过后，`prepare` 方可写入计划文件。
 3. 准备命令会写入本地 manifest、探测记录和默认未批准的授权模板。研究者明确批准具体方案和预算后，授权记录需绑定同一 manifest 指纹、16 个任务和各币种预算。进入真实调用后顺序发送。授权文件存本地运行目录。
 4. 技术验收按原协议检查所有状态可追溯、每个模型有中文及英文成功可解析结果、整体至少 14/16 可解析。接口和文献核验耗时另实测。正式 120 个任务在技术门槛通过、协议确认及独立授权后才能准备并执行。
 

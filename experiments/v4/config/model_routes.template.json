@@ -4,7 +4,7 @@
   "planning_input_tokens_per_request": 2048,
   "defaults": {
     "GPT": "relay",
-    "Gemini": "official",
+    "Claude": "relay",
     "DeepSeek": "official",
     "Qwen": "official"
   },
@@ -44,41 +44,20 @@
         }
       }
     },
-    "Gemini": {
-      "official": {
-        "model": "gemini-3.8-flash",
-        "surface": "gemini",
-        "base_url": "https://generativelanguage.googleapis.com/v1beta",
-        "credential_env": "GEMINI_API_KEY",
-        "parameters": {
-          "thinkingConfig": {
-            "thinkingLevel": "LOW"
-          }
-        },
-        "output_field": "maxOutputTokens",
-        "price": {
-          "currency": "USD",
-          "input": "0.75",
-          "output": "3.75",
-          "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash",
-          "checked": "2026-12-13",
-          "valid_through": "2026-12-31"
-        }
-      },
+    "Claude": {
       "relay": {
-        "model": "gemini-3.8-flash",
-        "surface": "chat",
+        "model": "claude-opus-4-8",
+        "surface": "anthropic",
         "base_url": "https://token.mmh1.top/v1",
         "credential_env": "RELAY_API_KEY",
-        "parameters": {
-          "reasoning_effort": "low"
-        },
+        "parameters": {},
         "output_field": "max_tokens",
         "price": {
           "currency": "CNY",
-          "input": "2.40",
-          "output": "14.40",
-          "evidence": "2026-10-11 historical relay quotation, current account pricing not verified"
+          "input": "8.40",
+          "output": "42.00",
+          "checked": "2026-12-15",
+          "evidence": "User-provided relay marketplace screenshot, current account pricing not verified"
         }
       }
     },

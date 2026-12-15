@@ -151,13 +151,10 @@ class RuntimeTest(unittest.TestCase):
         routes = runtime.load_template()
         for cfg in routes.values():
             request = runtime.body(cfg,"测试")
-            if cfg["surface"] == "gemini":
-                self.assertEqual(request["contents"],[{"role":"user","parts":[{"text":"测试"}]}])
-                self.assertEqual(request["generationConfig"],{
-                    "maxOutputTokens":4096,"thinkingConfig":{"thinkingLevel":"LOW"}})
-            else:
-                self.assertEqual(request["messages"],[{"role":"user","content":"测试"}])
+            self.assertEqual(request["messages"],[{"role":"user","content":"测试"}])
             self.assertTrue({"tools","temperature","response_format"}.isdisjoint(request))
+        self.assertEqual(runtime.body(routes["Claude"],"测试"),{
+            "model":"claude-opus-4-8","messages":[{"role":"user","content":"测试"}],"max_tokens":4096})
         self.assertEqual(runtime.body(routes["DeepSeek"],"abc")["thinking"],{"type":"disabled"})
         self.assertIs(runtime.body(routes["Qwen"],"abc")["enable_thinking"],False)
 
@@ -165,24 +162,45 @@ class RuntimeTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             runtime.resolve_routes({"QWEN_BASE_URL":"https://beijing.maas.aliyuncs.com.evil.example/compatible-mode/v1"})
 
-    def test_single_post_to_native_gemini_counts_thinking_and_keeps_raw(self):
+    def test_claude_catalog_and_single_messages_request_keep_raw(self):
         import httpx
-        route = runtime.load_template()["Gemini"]
+        route = runtime.load_template()["Claude"]
+        secret = "example-mock-key"
         calls = []
         def stub(request):
             calls.append((request.method,request.url.path))
+            if request.method == "GET":
+                self.assertEqual(request.headers["authorization"],f"Bearer {secret}")
+                return httpx.Response(200,json={"id":"claude-opus-4-8"})
+            self.assertEqual(request.headers["x-api-key"],secret)
+            self.assertEqual(request.headers["anthropic-version"],"2023-06-01")
+            self.assertNotIn("authorization",request.headers)
             return httpx.Response(200,json={
-                "modelVersion":"gemini-3.8-flash",
-                "usageMetadata":{"promptTokenCount":10,"candidatesTokenCount":5,"thoughtsTokenCount":2},
-                "candidates":[{"finishReason":"STOP","content":{"parts":[
-                    {"text":"内部内容","thought":True},{"text":"{\"references\":[]}"}]}}]})
+                "id":"msg_mock", "model":"claude-opus-4-8", "stop_reason":"end_turn",
+                "usage":{"input_tokens":10,"output_tokens":7,"cache_read_input_tokens":2},
+                "content":[{"type":"thinking","thinking":"内部内容"},
+                           {"type":"text","text":"{\"references\":"},
+                           {"type":"text","text":"[]}"}]},headers={"request-id":"req_mock"})
         via = httpx.MockTransport(stub)
         with httpx.Client(transport=via,follow_redirects=False) as client:
-            result = runtime.send(client,route,"example-mock-key",runtime.body(route,"测试"))
-        self.assertEqual(calls,[("POST","/v1beta/models/gemini-3.8-flash:generateContent")])
+            catalog = runtime.check_catalog(route,{"RELAY_API_KEY":secret},client)
+            result = runtime.send(client,route,secret,runtime.body(route,"测试"))
+        self.assertTrue(catalog["exact_id_confirmed"])
+        self.assertFalse(catalog["generation_verified"])
+        self.assertEqual(calls,[("GET","/v1/models/claude-opus-4-8"),("POST","/v1/messages")])
         self.assertEqual(result["text"],'{"references":[]}')
         self.assertIn("内部内容",result["response_body"])
-        self.assertEqual(result["cost_estimate"],runtime.price_for_usage(route,10,7))
+        self.assertEqual(result["cost_estimate"],runtime.price_for_usage(route,12,7))
+        self.assertEqual(result["finish_reason"],"end_turn")
+        self.assertEqual(result["provider_request_id"],"req_mock")
+        self.assertEqual(result["returned_model_id"],"claude-opus-4-8")
+
+    def test_claude_refusal_does_not_count_as_valid_choice(self):
+        route = runtime.load_template()["Claude"]
+        result = runtime.normalize_response({"stop_reason":"refusal", "content":[
+            {"type":"text","text":'{"chosen_candidate":1}'}]},route)
+        self.assertTrue(result["provider_refusal"])
+        self.assertIsNone(result["cost_estimate"])
 
     def test_http_200_error_envelope_is_technical_failure(self):
         route = runtime.load_template()["GPT"]

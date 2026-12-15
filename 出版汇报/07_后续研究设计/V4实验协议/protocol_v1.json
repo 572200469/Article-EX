@@ -1,5 +1,5 @@
 {
-  "protocol_id": "article_ex_v4_protocol_v1_draft",
+  "protocol_id": "article_ex_v4_protocol_v1_r1_claude",
   "status": "pre_pilot_draft_not_authorized_to_run",
   "source_plan": "../研究方案V4_个人课程研究执行版_2026-12-13.md",
   "branch_frame": {
@@ -45,7 +45,7 @@
       "sent_parameters": null
     },
     {
-      "family": "Gemini",
+      "family": "Claude",
       "requested_model_id": null,
       "provider": null,
       "endpoint": null,

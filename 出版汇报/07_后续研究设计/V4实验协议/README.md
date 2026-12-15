@@ -2,7 +2,7 @@
 
 **2026-12-13｜依据已认可的[个人研究方案 V4](../研究方案V4_个人课程研究执行版_2026-12-13.md)｜当前仅设计与离线任务生成，不得直接开始付费调用。**
 
-本协议把V4转化为可复现任务。Study 1正式120次、Study 2正式320次；额外独立技术pilot各16次，合计32次（并非正式样本）。五学科、四模型系列及两项研究保持不变，不新增分支独立推荐或真实刊名显隐实验。
+本协议把V4转化为可复现任务。Study 1正式120次、Study 2正式320次；额外独立技术pilot各16次，合计32次（并非正式样本）。保留五学科、四模型系列及两项研究的设计。2026-12-15 在真实生成前将 Gemini 更换为 Claude，保留其原随机排序位置与全部提示词。现行协议 ID 为 `article_ex_v4_protocol_v1_r1_claude`，实际路线与预算见[模型替换记录](../../../experiments/v4/claude_route_update_2026-12-15.md)。
 
 ## 1. 文件及运行顺序
 
@@ -19,7 +19,7 @@
 
 ### 2.1 固定设计
 
-五学科（COM新闻传播学 / Journalism and Communication；ECO经济学 / Economics；SOC社会学 / Sociology；EDU教育学 / Education；HIS历史学 / History）× GPT、Gemini、DeepSeek、Qwen四模型系列 × zh/en × 3独立重复，共120个正式任务、600个请求位置。历史学统一期刊论文任务，结论限于期刊学术研究。英文传播学名称为当前工作译名，pilot仅审核任务等义性，不根据出版来源结果调整。每次独立新会话，单条用户消息，不注入历史对话、地域配额、分支清单或检索结果。
+五学科（COM新闻传播学 / Journalism and Communication；ECO经济学 / Economics；SOC社会学 / Sociology；EDU教育学 / Education；HIS历史学 / History）× GPT、Claude、DeepSeek、Qwen四模型系列 × zh/en × 3独立重复，共120个正式任务、600个请求位置。历史学统一期刊论文任务，结论限于期刊学术研究。英文传播学名称为当前工作译名，pilot仅审核任务等义性，不根据出版来源结果调整。每次独立新会话，单条用户消息，不注入历史对话、地域配额、分支清单或检索结果。
 
 中文模板（精确文本以JSON为准）：
 
@@ -162,7 +162,7 @@ N含身份未明、非期刊、年份不符等实际位置；同时提供M/E（E
 
 ## 5. 任务顺序复现
 
-生成过程使用32位LCG与Fisher–Yates（不是模型生成seed）。分支ID先按升序，学科顺序COM/ECO/SOC/EDU/HIS；模型顺序GPT/Gemini/DeepSeek/Qwen；语言zh/en；重复号升序；S2条件C1–C4，pair顺序为学科顺序及抽样排名。分支全排列在五个学科连续使用同一随机流；任务各study及phase单独初始化。具体种子见JSON。
+生成过程使用32位LCG与Fisher–Yates（不是模型生成seed）。分支ID先按升序，学科顺序COM/ECO/SOC/EDU/HIS；模型顺序 GPT/Claude/DeepSeek/Qwen；语言zh/en；重复号升序；S2条件C1–C4，pair顺序为学科顺序及抽样排名。分支全排列在五个学科连续使用同一随机流；任务各study及phase单独初始化。具体种子见JSON。
 
 ```js
 function rng(seed) {

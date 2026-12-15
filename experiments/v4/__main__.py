@@ -141,10 +141,9 @@ def dispatch(args):
     if args.command == "probe":
         report = {"selected":runtime.probe(env,routes)}
         if args.include_alternate_routes:
-            variants = {**env,"V4_GPT_CHANNEL":"official","V4_GEMINI_CHANNEL":"relay"}
-            alternate = {k:v for k,v in runtime.resolve_routes(variants).items()
-                         if k in ("GPT","Gemini") and v["channel"] != routes[k]["channel"]}
-            report["alternatives"] = runtime.probe(env,alternate) if alternate else {}
+            channel = "official" if routes["GPT"]["channel"] == "relay" else "relay"
+            alternate = runtime.resolve_routes({**env,"V4_GPT_CHANNEL":channel})["GPT"]
+            report["alternatives"] = runtime.probe(env,{"GPT":alternate})
         show(report)
         return
     if args.command == "estimate":

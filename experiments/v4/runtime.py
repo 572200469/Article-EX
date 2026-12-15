@@ -64,15 +64,13 @@ def public_route(route):
 
 def body(route, prompt):
     settings = {route["output_field"]:route["max_output_tokens"], **route["parameters"]}
-    if route["surface"] == "gemini":
-        return {"contents":[{"role":"user","parts":[{"text":prompt}]}], "generationConfig":settings}
     return {"model":route["model"], "messages":[{"role":"user","content":prompt}], **settings}
 
 
 def headers(route, secret):
-    name, value = ("x-goog-api-key", secret) if route["surface"] == "gemini" else (
-        "Authorization", f"Bearer {secret}")
-    return {name:value}
+    if route["surface"] == "anthropic":
+        return {"x-api-key":secret,"anthropic-version":"2023-06-01"}
+    return {"Authorization":f"Bearer {secret}"}
 
 
 def json_object(response):
@@ -92,7 +90,7 @@ def check_catalog(route, env, client):
         return {**result,"status":"missing_credential_or_endpoint"}
 
     def get(suffix):
-        response = client.get(route["base_url"]+suffix, headers=headers(route,secret))
+        response = client.get(route["base_url"]+suffix, headers={"Authorization":f"Bearer {secret}"})
         data = json_object(response)
         result["metadata_requests"].append({"path":suffix,"http_status":response.status_code,
                                             "application_error":"error" in data})
@@ -100,14 +98,9 @@ def check_catalog(route, env, client):
 
     try:
         model = route["model"]
-        if route["surface"] == "gemini" or route["channel"] == "relay":
+        if route["channel"] == "relay":
             detail = get("/models/" + model)
             confirmed = detail.get("id") == model or detail.get("name") == f"models/{model}"
-            if route["surface"] == "gemini":
-                methods = detail.get("supportedGenerationMethods")
-                result["advertised_generation_methods"] = methods
-                if isinstance(methods,list) and "generateContent" not in methods:
-                    confirmed = False
         else:
             listing = get("/models")
             confirmed = any(isinstance(row,dict) and row.get("id") == model
@@ -152,20 +145,18 @@ def verify_pricing(routes):
 
 
 def normalize_response(data, route):
-    if route["surface"] == "gemini":
-        candidate = (data.get("candidates") or [{}])[0]
-        blocks = (candidate.get("content") or {}).get("parts") or []
-        text = "".join(p.get("text","") for p in blocks
-                       if isinstance(p,dict) and not p.get("thought") and isinstance(p.get("text"),str))
-        usage = data.get("usageMetadata") or {}
-        i = usage.get("promptTokenCount")
-        o = usage.get("candidatesTokenCount")
-        thinking = usage.get("thoughtsTokenCount",0)
-        if type(o) is int and type(thinking) is int:
-            o += thinking
-        reason = candidate.get("finishReason") or (data.get("promptFeedback") or {}).get("blockReason")
-        refusal = reason in {"SAFETY","BLOCKLIST","PROHIBITED_CONTENT","SPII","RECITATION","OTHER"}
-        model, response_id = data.get("modelVersion"), data.get("responseId")
+    if route["surface"] == "anthropic":
+        blocks = data.get("content") or []
+        text = "".join(block["text"] for block in blocks if isinstance(block,dict)
+                       and block.get("type") == "text" and isinstance(block.get("text"),str))
+        usage = data.get("usage") or {}
+        # Apply the same base input rate to all input tokens for this estimate.
+        input_counts = (usage.get("input_tokens"), usage.get("cache_read_input_tokens",0),
+                        usage.get("cache_creation_input_tokens",0))
+        i = sum(input_counts) if all(type(count) is int and count >= 0 for count in input_counts) else None
+        o = usage.get("output_tokens")
+        reason = data.get("stop_reason")
+        refusal = reason == "refusal"
     else:
         choice = (data.get("choices") or [{}])[0]
         message = choice.get("message") or {}
@@ -174,15 +165,14 @@ def normalize_response(data, route):
         i, o = usage.get("prompt_tokens"), usage.get("completion_tokens")
         reason = choice.get("finish_reason")
         refusal = bool(message.get("refusal")) or reason == "content_filter"
-        model, response_id = data.get("model"), data.get("id")
     return {"text":text if isinstance(text,str) else "", "provider_refusal":refusal,
-            "finish_reason":reason, "returned_model_id":model, "response_id":response_id,
+            "finish_reason":reason, "returned_model_id":data.get("model"), "response_id":data.get("id"),
             "usage":usage or None, "cost_estimate":price_for_usage(route,i,o)}
 
 
 def send(client, route, secret, request, known_secrets=()):
     """A single POST. No redirects, tool declarations or automatic retries."""
-    suffix = f"/models/{route['model']}:generateContent" if route["surface"] == "gemini" else "/chat/completions"
+    suffix = "/messages" if route["surface"] == "anthropic" else "/chat/completions"
     start = monotonic()
     reply = client.post(route["base_url"]+suffix, headers=headers(route,secret), json=request)
     elapsed = monotonic()-start
@@ -199,7 +189,7 @@ def send(client, route, secret, request, known_secrets=()):
         normalized = normalize_response(data,route)
     except (TypeError,AttributeError,KeyError,IndexError):
         normalized = {"text":"","usage":None,"invalid_envelope":True}
-    provider_id = reply.headers.get("x-request-id") or reply.headers.get("x-goog-request-id")
+    provider_id = reply.headers.get("request-id") or reply.headers.get("x-request-id")
     if any(value and len(value)>=8 and value in (provider_id or "") for value in {secret,*known_secrets}):
         provider_id = "[REDACTED_CREDENTIAL]"
     return {**normalized,"request":request,"response_body":response_body,

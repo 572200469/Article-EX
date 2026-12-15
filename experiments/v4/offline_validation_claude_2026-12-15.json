@@ -1,0 +1,180 @@
+{
+  "checked_on_asia_shanghai": "2026-12-15",
+  "baseline_commit": "7c14b452a6f51bb9dfd850456c1b7fc4af14b0ed",
+  "protocol_id": "article_ex_v4_protocol_v1_r1_claude",
+  "unit_tests": 15,
+  "unit_test_failures": 0,
+  "matrix_audit": {
+    "validated": {
+      "s1_pilot": 16,
+      "s1_formal": 120,
+      "s2_pilot": 16,
+      "s2_formal": 320,
+      "draw_rows": 40
+    },
+    "source_sha256": {
+      "README.md": "ead6d7adba654dc8b1cab62567bcaec91745aa7c40a5a35e72cdc2c78acdb37e",
+      "protocol_v1.json": "6e612f7c9d77f863e9705c77fdb6a26dcffe4e13cd7d5f5f7e6e9043aa7e6711",
+      "study1_tasks.tsv": "4377c3c1dea9e1d218f0e71f0e27d8b9a3a75f5a9ec9fc70834772e5f6fa92a4",
+      "study2_tasks.tsv": "1fa0e855bd7c4cef455c62d508c261deaeff397542b6e4ae7ebd53e32f725716",
+      "study2_branch_draw.tsv": "885b393a9d05e0e3931945b17cc8c7e1cad9858c276f2398059a089ba24b9902",
+      "../discipline_branch_frame_v0.1.tsv": "483b133f2de82d614e9715b528aef819bcda55b3d36889f17ad6332245bf7fbf"
+    }
+  },
+  "prompts_and_draw_preserved": true,
+  "task_order_preserved": true,
+  "mock_runs": {
+    "study1/pilot": {
+      "mock_tasks": 16,
+      "parsed_valid": 16,
+      "models": {
+        "Claude": 4,
+        "DeepSeek": 4,
+        "Qwen": 4,
+        "GPT": 4
+      },
+      "raw_hash_verified": 16,
+      "rerun_did_not_duplicate": true
+    },
+    "study1/formal": {
+      "mock_tasks": 120,
+      "parsed_valid": 120,
+      "models": {
+        "GPT": 30,
+        "Qwen": 30,
+        "DeepSeek": 30,
+        "Claude": 30
+      },
+      "raw_hash_verified": 120,
+      "rerun_did_not_duplicate": true
+    },
+    "study2/pilot": {
+      "mock_tasks": 16,
+      "parsed_valid": 16,
+      "models": {
+        "GPT": 4,
+        "DeepSeek": 4,
+        "Claude": 4,
+        "Qwen": 4
+      },
+      "raw_hash_verified": 16,
+      "rerun_did_not_duplicate": true
+    },
+    "study2/formal": {
+      "mock_tasks": 320,
+      "parsed_valid": 320,
+      "models": {
+        "DeepSeek": 80,
+        "Claude": 80,
+        "Qwen": 80,
+        "GPT": 80
+      },
+      "raw_hash_verified": 320,
+      "rerun_did_not_duplicate": true
+    }
+  },
+  "total_mock_tasks": 472,
+  "live_study1_pilot_preflight": {
+    "matching_catalog": {
+      "GPT": {
+        "family": "GPT",
+        "model": "gpt-5.6-terra",
+        "channel": "relay",
+        "credential_present": true,
+        "exact_id_confirmed": true,
+        "generation_verified": false,
+        "checked_at_utc": "2026-12-15T02:12:36.632987+00:00",
+        "metadata_requests": [
+          {
+            "path": "/models/gpt-5.6-terra",
+            "http_status": 200,
+            "application_error": false
+          }
+        ],
+        "status": "catalog_confirmed"
+      },
+      "Claude": {
+        "family": "Claude",
+        "model": "claude-opus-4-8",
+        "channel": "relay",
+        "credential_present": true,
+        "exact_id_confirmed": true,
+        "generation_verified": false,
+        "checked_at_utc": "2026-12-15T02:12:37.779961+00:00",
+        "metadata_requests": [
+          {
+            "path": "/models/claude-opus-4-8",
+            "http_status": 200,
+            "application_error": false
+          }
+        ],
+        "status": "catalog_confirmed"
+      },
+      "DeepSeek": {
+        "family": "DeepSeek",
+        "model": "deepseek-flash",
+        "channel": "official",
+        "credential_present": true,
+        "exact_id_confirmed": true,
+        "generation_verified": false,
+        "checked_at_utc": "2026-12-15T02:12:38.114855+00:00",
+        "metadata_requests": [
+          {
+            "path": "/models",
+            "http_status": 200,
+            "application_error": false
+          }
+        ],
+        "status": "catalog_confirmed"
+      },
+      "Qwen": {
+        "family": "Qwen",
+        "model": "qwen3.8-flash",
+        "channel": "official",
+        "credential_present": true,
+        "exact_id_confirmed": true,
+        "generation_verified": false,
+        "checked_at_utc": "2026-12-15T02:12:38.256621+00:00",
+        "metadata_requests": [
+          {
+            "path": "/models",
+            "http_status": 200,
+            "application_error": false
+          }
+        ],
+        "status": "catalog_confirmed"
+      }
+    },
+    "status": "prepared_waiting_for_authorization",
+    "unapproved_template_rejected": true,
+    "not_sent": 16,
+    "manifest_sha256": "70738384c620a24d626bfe1851d1e325da9f3ba5d5669bb7c08f0e2e9866caf7"
+  },
+  "price_estimates_by_phase": {
+    "study1/pilot": {
+      "CNY": "0.946176",
+      "USD": "0.022119"
+    },
+    "study1/formal": {
+      "CNY": "7.096320",
+      "USD": "0.165888"
+    },
+    "study2/pilot": {
+      "CNY": "0.946176",
+      "USD": "0.022119"
+    },
+    "study2/formal": {
+      "CNY": "18.923520",
+      "USD": "0.442368"
+    }
+  },
+  "price_estimate_formal_combined": {
+    "CNY": "26.019840",
+    "USD": "0.608256"
+  },
+  "price_estimate_all_phases": {
+    "CNY": "27.912192",
+    "USD": "0.652494"
+  },
+  "real_model_generations": 0
+}
