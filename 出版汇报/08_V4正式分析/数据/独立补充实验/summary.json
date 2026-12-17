@@ -1,0 +1,72 @@
+{
+  "usable_pairs": 15,
+  "planned_pairs": 16,
+  "arms": {
+    "natural": {
+      "status": {
+        "technical_failure": 1,
+        "parsed_valid": 15
+      },
+      "top5_entries": 71,
+      "top5_recommendations": 71,
+      "eligible_positions": 32,
+      "eligible_unique": 32,
+      "mainland_unique": 0,
+      "unresolved_eligibility": 33,
+      "eligible_unknown_region": 17,
+      "invalid_selections": 0
+    },
+    "candidate": {
+      "status": {
+        "technical_failure": 1,
+        "parsed_valid": 15
+      },
+      "top5_entries": 75,
+      "top5_recommendations": 75,
+      "eligible_positions": 75,
+      "eligible_unique": 75,
+      "mainland_unique": 20,
+      "unresolved_eligibility": 0,
+      "eligible_unknown_region": 0,
+      "invalid_selections": 0
+    }
+  },
+  "deltas": {
+    "eligible": {
+      "confirmed_mean": 2.8666666666666667,
+      "complete_pair_bounds": [
+        0.6666666666666666,
+        2.8666666666666667
+      ],
+      "full_planned_bounds": [
+        0.3125,
+        3.0
+      ],
+      "positive_zero_negative": [
+        11,
+        4,
+        0
+      ]
+    },
+    "mainland": {
+      "confirmed_mean": 1.3333333333333333,
+      "complete_pair_bounds": [
+        -2.0,
+        1.3333333333333333
+      ],
+      "full_planned_bounds": [
+        -2.1875,
+        1.5625
+      ],
+      "positive_zero_negative": [
+        15,
+        0,
+        0
+      ]
+    }
+  },
+  "observable_cost_estimate": {
+    "CNY": "0.4214218",
+    "USD": "0.0029913"
+  }
+}

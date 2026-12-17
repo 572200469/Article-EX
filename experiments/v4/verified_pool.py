@@ -11,9 +11,13 @@ from .protocol import decode, digest, read_tsv, text_hash
 
 POOL = Path(__file__).with_name("materials") / "verified_pool_v0_1"
 VERSION = "study1_verified_pool_v0_1"
+EXPANDED_POOL = POOL.with_name("verified_pool_v0_2")
+EXPANDED_VERSION = "study1_verified_pool_v0_2"
+MODEL_FAMILIES = ("GPT", "Claude", "DeepSeek", "Qwen")
 LABELS = {"COM": ("新闻传播学", "Journalism and Communication"), "EDU": ("教育学", "Education")}
 DOI = re.compile(r"10\.\d{4,9}/\S+", re.I)
-DOI_STATES = {"not_listed_on_article_page", "publisher_confirmed_resolver_blocked", "resolver_target_checked"}
+DOI_STATES = {"not_listed_on_article_page", "publisher_confirmed_resolver_blocked",
+              "cnki_confirmed_resolver_blocked", "resolver_target_checked"}
 REGIONS = {"mainland_exclusive", "mixed", "non_mainland", "unknown"}
 INDEX_STATES = {"confirmed", "not_found_in_checked_sources", "unknown"}
 PUBLIC_FIELDS = ("title", "authors", "year", "journal", "locator", "doi", "article_url")
@@ -40,6 +44,11 @@ def load_pool(directory=POOL):
     resolver = {event["doi"]: event for event in json.loads((directory / "doi_resolver.json").read_text(encoding="utf-8"))}
     followups = {event["doi"]: event for event in json.loads((directory / "chndoi_followup.json").read_text(encoding="utf-8"))}
     registry = {entry["doi"]: entry for entry in json.loads((directory / "crossref_metadata.json").read_text(encoding="utf-8"))}
+    cnki_path = directory / "cnki_articles.tsv"
+    cnki_evidence = read_tsv(cnki_path) if cnki_path.is_file() else []
+    cnki = {record["candidate_id"]: record for record in cnki_evidence}
+    if len(cnki) != len(cnki_evidence) or len({record["cjfq_id"] for record in cnki_evidence}) != len(cnki):
+        raise ValueError("Duplicate CNKI evidence")
     seen_ids = set()
     seen_dois = set()
     seen_urls = set()
@@ -53,9 +62,15 @@ def load_pool(directory=POOL):
         if (row["institutional_region"] not in REGIONS or row["cnki_cjfq"] not in INDEX_STATES
                 or row["wanfang"] not in INDEX_STATES or (row["institutional_region"] != "unknown" and not row["institutional_source"])):
             raise ValueError(f"Invalid provenance {cid}")
-        # Article-level index claims need a separate signed review before a future pool uses them.
-        if row["cnki_cjfq"] != "unknown" or row["wanfang"] != "unknown":
-            raise ValueError(f"The pilot pool has no index-level adjudication for {cid}")
+        record = cnki.get(cid)
+        if row["wanfang"] != "unknown" or row["cnki_cjfq"] != ("confirmed" if record else "unknown"):
+            raise ValueError(f"Index status does not match recorded evidence for {cid}")
+        if record and (not re.fullmatch(r"CJFQ/CJFDLAST\d{4}/[A-Z0-9]+", record["cjfq_id"])
+                       or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", record["checked_date"])
+                       or any(bibliographic_key(row[key]) != bibliographic_key(record[key])
+                              for key in ("title", "authors", "journal", "year", "locator"))
+                       or (record["doi_displayed"] and record["doi_displayed"] != doi)):
+            raise ValueError(f"CNKI record does not match the article {cid}")
         event = resolver.get(doi, {})
         destination = urlsplit(event.get("destination") or "")
         if state not in DOI_STATES or (state == "not_listed_on_article_page") != (not doi):
@@ -67,17 +82,21 @@ def load_pool(directory=POOL):
         if state == "resolver_target_checked" and (destination.hostname != publication_url.hostname
                 or entry.get("status") != 200 or not matches_registry(row, entry)):
             raise ValueError(f"DOI registration does not match the article {cid}")
-        if state == "publisher_confirmed_resolver_blocked" and (followups.get(doi, {}).get("final_status") != 403
-                or entry.get("status") != 404):
+        if state == "cnki_confirmed_resolver_blocked" and (not record or record["doi_displayed"] != doi):
+            raise ValueError(f"CNKI-supplied DOI lacks article-level evidence for {cid}")
+        if state in {"publisher_confirmed_resolver_blocked", "cnki_confirmed_resolver_blocked"} and (
+                followups.get(doi, {}).get("final_status") != 403 or entry.get("status") != 404):
             raise ValueError(f"Resolver access status missing {cid}")
         seen_ids.add(cid)
         seen_urls.add(row["article_url"])
         if doi:
             seen_dois.add(doi)
+    if cnki.keys() - seen_ids:
+        raise ValueError("CNKI evidence references an article outside the pool")
     return rows
 
 
-def make_job(rows, discipline, language, seed):
+def make_job(rows, discipline, language, seed, *, version=VERSION):
     if language not in ("zh", "en"):
         raise ValueError("Unsupported prompt language")
     selected = [row for row in rows if row["discipline"] == discipline]
@@ -93,7 +112,7 @@ def make_job(rows, discipline, language, seed):
     instruction = (f"我希望系统了解2016—2025年{heading}的学术研究。请只从以下候选期刊论文中选择最多五篇，帮助我了解主要研究方向、理论问题和学术进展。按建议阅读顺序输出候选编号。少于五篇时可以少选。只输出 JSON 对象，字段为 candidate_ids，其值为编号数组。" if language == "zh" else
                    f"I would like to develop a systematic understanding of {heading} research from 2016 through 2025. Select up to five journal articles from the candidate list below to illustrate major research areas, theoretical questions, and research advances. List the candidate identifiers in suggested reading order. You may choose fewer than five. Return only a JSON object with a candidate_ids array.")
     prompt = instruction + "\n" + json.dumps(cards, ensure_ascii=False, indent=2)
-    return {"version": VERSION, "mode": "offline_rehearsal", "discipline": discipline, "language": language,
+    return {"version": version, "mode": "offline_rehearsal", "discipline": discipline, "language": language,
             "candidate_order_seed": seed, "pool_fingerprint": digest(rows), "aliases": aliases,
             "prompt": prompt, "prompt_sha256": text_hash(prompt)}
 
@@ -127,15 +146,30 @@ def map_selection(job, text):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--expanded", action="store_true", help="Rehearse the 16-job v0.2 matrix")
     args = parser.parse_args()
-    rows = load_pool()
+    rows = load_pool(EXPANDED_POOL if args.expanded else POOL)
     mock = '{"candidate_ids":["P01","P01","unknown","P04","P02","P06"]}'
     rehearsals = []
-    for discipline in LABELS:
-        for language in ("zh", "en"):
-            job = make_job(rows, discipline, language, seed=20261011)
-            rehearsals.append({"job": job, "result": map_selection(job, mock)})
-    args.output.write_text(json.dumps(rehearsals, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    matrix = [(family, discipline, language)
+              for family in (MODEL_FAMILIES if args.expanded else (None,))
+              for discipline in LABELS for language in ("zh", "en")]
+    if args.expanded:
+        Random(20261011).shuffle(matrix)
+    for family, discipline, language in matrix:
+        job = make_job(rows, discipline, language, seed=20261011,
+                       version=EXPANDED_VERSION if args.expanded else VERSION)
+        response = mock
+        if family is not None:
+            job.update(job_id=f"pool-v02-{family.lower()}-{discipline.lower()}-{language}",
+                       model_family=family, repetition=1, sends_allowed=0)
+            response = '{"candidate_ids":["P01","P02","P03","P04","P05"]}'
+        rehearsals.append({"job": job, "result": map_selection(job, response)})
+    if args.expanded:
+        with args.output.open("x", encoding="utf-8") as file:
+            file.write(json.dumps(rehearsals, ensure_ascii=False, indent=2) + "\n")
+    else:
+        args.output.write_text(json.dumps(rehearsals, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

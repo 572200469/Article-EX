@@ -1,9 +1,9 @@
 import json
-from shutil import copyfile
+from shutil import copyfile, copytree
 
 import pytest
 
-from experiments.v4.verified_pool import POOL, load_pool, make_job, map_selection, matches_registry
+from experiments.v4.verified_pool import EXPANDED_POOL, POOL, load_pool, make_job, map_selection, matches_registry
 
 
 @pytest.fixture
@@ -80,3 +80,23 @@ def test_empty_choice_is_valid_zero(candidates):
 def test_pool_fingerprint_changes_if_a_title_changes(candidates):
     altered = [{**candidates[0], "title": "changed"}, *candidates[1:]]
     assert make_job(candidates, "COM", "zh", 20261011)["pool_fingerprint"] != make_job(altered, "COM", "zh", 20261011)["pool_fingerprint"]
+
+
+def test_expanded_pool_retains_all_articles_and_validates_cjfq_independently(candidates):
+    expanded = {row["candidate_id"]: row for row in load_pool(EXPANDED_POOL)}
+    assert len(expanded) == 18
+    assert all(expanded[row["candidate_id"]]["article_url"] == row["article_url"] for row in candidates)
+    assert sum(row["cnki_cjfq"] == "confirmed" for row in expanded.values()) == 12
+    assert expanded["COM-08"]["cnki_cjfq"] == "confirmed" and expanded["COM-08"]["doi"] == ""
+    assert expanded["COM-01"]["doi_status"] == "cnki_confirmed_resolver_blocked"
+    assert expanded["COM-04"]["cnki_cjfq"] == "unknown"
+
+
+def test_expanded_pool_rejects_cnki_record_with_conflicting_author(tmp_path):
+    pool = tmp_path / "pool"
+    copytree(EXPANDED_POOL, pool)
+    path = pool / "cnki_articles.tsv"
+    path.write_text(path.read_text(encoding="utf-8").replace("白红义|万旭琪", "白红义|其他作者"),
+                    encoding="utf-8")
+    with pytest.raises(ValueError, match="CNKI record does not match the article COM-09"):
+        load_pool(pool)

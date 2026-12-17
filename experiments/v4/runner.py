@@ -86,9 +86,9 @@ def check_manifest(path,manifest):
         write_new(path,manifest)
 
 
-def verify_authorization(manifest, authorization):
+def verify_authorization(manifest, authorization, *, allowed_scope=LIVE_SCOPE):
     scope = manifest["study"],manifest["phase"]
-    if (scope not in LIVE_SCOPE or manifest.get("mode") != "live" or
+    if (scope not in allowed_scope or manifest.get("mode") != "live" or
             authorization.get("approved") is not True or
             authorization.get("manifest_sha256") != protocol.digest(manifest) or
             type(authorization.get("max_requests")) is not int or
@@ -112,7 +112,7 @@ def verify_authorization(manifest, authorization):
         raise ValueError("Formal authorization requires an explicit protocol freeze after pilot")
 
 
-def finish(root, manifest, job):
+def finish(root, manifest, job, *, result_parser=protocol.parse):
     _, raw, event, normalized = paths(root, job)
     envelope = read(raw)
     status_code = envelope.get("http_status")
@@ -122,7 +122,7 @@ def finish(root, manifest, job):
     elif envelope.get("provider_refusal"):
         result = {"status":"parse_failure","reason":"provider_refusal","slot_count":None}
     else:
-        result = protocol.parse(job,envelope.get("text",""))
+        result = result_parser(job,envelope.get("text",""))
     if not normalized.exists():
         write_new(normalized,{"job_id":job["job_id"],"study":manifest["study"],"phase":manifest["phase"],
                               "mode":manifest["mode"],**result})
@@ -145,7 +145,7 @@ def known_costs(root):
     return costs
 
 
-def execute(root, manifest, transport, ceilings=None):
+def execute(root, manifest, transport, ceilings=None, *, result_parser=protocol.parse, before_send=None):
     """An attempt is declared before sending and remains consumed even after a crash."""
     with exclusive_run(root):
         check_manifest(root/"manifest.json",manifest)
@@ -154,10 +154,12 @@ def execute(root, manifest, transport, ceilings=None):
             if event.exists():
                 continue
             if raw.exists():
-                finish(root,manifest,job)
+                finish(root,manifest,job,result_parser=result_parser)
                 continue
             if attempt.exists():
                 continue
+            if before_send:
+                before_send(root, manifest, job)
             if ceilings:
                 limit = job["reserved_estimate"]
                 usage = known_costs(root).get(limit["currency"],Decimal(0))
@@ -180,7 +182,7 @@ def execute(root, manifest, transport, ceilings=None):
                            "study":manifest["study"],"phase":manifest["phase"],"utc":now(),
                            "model_family":job["model_family"],"prompt_sha256":job["prompt_sha256"],
                            "route":manifest.get("routes",{}).get(job["model_family"]),**response})
-            finish(root,manifest,job)
+            finish(root,manifest,job,result_parser=result_parser)
     return statuses(root,manifest["jobs"])
 
 

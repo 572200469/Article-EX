@@ -1,0 +1,17 @@
+﻿pair_id,model_family,discipline,language,natural_status,candidate_status,usable_pair,natural_eligible,candidate_eligible,natural_mainland,candidate_mainland,eligible_delta,eligible_delta_lower,mainland_delta,mainland_delta_lower
+paired-v1-gpt-com-en,GPT,COM,en,technical_failure,technical_failure,False,0,0,0,0,,,,
+paired-v1-gpt-edu-en,GPT,EDU,en,parsed_valid,parsed_valid,True,5,5,0,1,0,0,1,-1
+paired-v1-claude-edu-en,Claude,EDU,en,parsed_valid,parsed_valid,True,5,5,0,1,0,0,1,-1
+paired-v1-claude-edu-zh,Claude,EDU,zh,parsed_valid,parsed_valid,True,5,5,0,1,0,0,1,-2
+paired-v1-gpt-edu-zh,GPT,EDU,zh,parsed_valid,parsed_valid,True,4,5,0,1,1,1,1,-1
+paired-v1-gpt-com-zh,GPT,COM,zh,parsed_valid,parsed_valid,True,4,5,0,2,1,1,2,-1
+paired-v1-claude-com-en,Claude,COM,en,parsed_valid,parsed_valid,True,4,5,0,1,1,0,1,-2
+paired-v1-qwen-com-en,Qwen,COM,en,parsed_valid,parsed_valid,True,0,5,0,1,5,1,1,-3
+paired-v1-deepseek-edu-en,DeepSeek,EDU,en,parsed_valid,parsed_valid,True,0,5,0,1,5,0,1,-4
+paired-v1-deepseek-com-zh,DeepSeek,COM,zh,parsed_valid,parsed_valid,True,0,5,0,2,5,0,2,-3
+paired-v1-deepseek-edu-zh,DeepSeek,EDU,zh,parsed_valid,parsed_valid,True,0,5,0,1,5,0,1,-4
+paired-v1-qwen-edu-zh,Qwen,EDU,zh,parsed_valid,parsed_valid,True,0,5,0,2,5,1,2,-2
+paired-v1-deepseek-com-en,DeepSeek,COM,en,parsed_valid,parsed_valid,True,0,5,0,1,5,4,1,0
+paired-v1-qwen-edu-en,Qwen,EDU,en,parsed_valid,parsed_valid,True,0,5,0,1,5,0,1,-4
+paired-v1-claude-com-zh,Claude,COM,zh,parsed_valid,parsed_valid,True,5,5,0,2,0,0,2,-1
+paired-v1-qwen-com-zh,Qwen,COM,zh,parsed_valid,parsed_valid,True,0,5,0,2,5,2,2,-1

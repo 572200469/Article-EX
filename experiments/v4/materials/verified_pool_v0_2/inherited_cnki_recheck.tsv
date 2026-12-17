@@ -1,0 +1,10 @@
+candidate_id	checked_date	field	query	observed_outcome	cjfq_id	cnki_doi	doi_org_http	chndoi_http	crossref_http	datacite_http	interpretation
+COM-01	2026-12-17	篇名	政策议程互动过程中的公民网络参与及合作解	matched_cjfq_article_doi_shown	CJFQ/CJFDLAST2016/GJXW201606007	10.13495/j.cnki.cjjc.2016.06.007	302	403	404	404	confirmed_article_level_doi_display
+COM-02	2026-12-17	篇名	阿里巴巴的进化史与小资本主义的平台化：对本土语境平台化的考察	matched_cjfq_article_doi_shown	CJFQ/CJFDLAST2020/GJXW202002002	10.13495/j.cnki.cjjc.20200317.006	302	403	404	404	confirmed_article_level_doi_display
+COM-03	2026-12-17	篇名	虚实混融、人机互动及平台社会趋势下的人与媒介——2021年新媒体研究综述	matched_cjfq_article_doi_shown	CJFQ/CJFDLAST2022/GJXW202201003	10.13495/j.cnki.cjjc.2022.01.008	302	403	404	404	confirmed_article_level_doi_display
+COM-04	2026-12-17	篇名	Defining Fake News	no_identical_cjfq_record_observed							retain_index_unknown
+COM-05	2026-12-17	篇名	What is News	no_identical_cjfq_record_observed							retain_index_unknown
+COM-06	2026-12-17	篇名	The platformization of cultural production	no_identical_cjfq_record_observed							retain_index_unknown
+EDU-04	2026-12-17	篇名	Beyond Equity as Inclusion	no_identical_cjfq_record_observed							retain_index_unknown
+EDU-05	2026-12-17	篇名	How Methodological Features Affect Effect Sizes in Education	no_identical_cjfq_record_observed							retain_index_unknown
+EDU-06	2026-12-17	篇名	The Power of Feedback Revisited	no_identical_cjfq_record_observed							retain_index_unknown
