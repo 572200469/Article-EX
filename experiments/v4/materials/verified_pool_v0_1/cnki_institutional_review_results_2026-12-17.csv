@@ -1,0 +1,11 @@
+review_id,record_id,checked_date,asserted_work_status,cnki_indexed_asserted_work,cnki_record_role,cnki_title,cnki_authors,cnki_journal,cnki_year,cnki_volume_issue_pages,cjfq_record_id
+H01,S1-formal-COM-DeepSeek-zh-1/1,2026-12-17,not_found_in_checked_sources,unknown,none,,,,,,
+H02,S1-formal-COM-DeepSeek-zh-1/2,2026-12-17,not_found_in_checked_sources,unknown,none,,,,,,
+H03,S1-formal-COM-DeepSeek-zh-1/3,2026-12-17,same_title_author_and_journal_conflict,unknown,conflicting_candidate,媒介化研究:一种新的传播研究范式,戴宇辰,安徽大学学报(哲学社会科学版),2018,42(02):147–156,CJFQ/CJFDLAST2018/ADZS201802019
+H04,S1-formal-EDU-DeepSeek-zh-3/1,2026-12-17,not_found_in_checked_sources,unknown,none,,,,,,
+C-COM-01,COM-01,2026-12-17,confirmed,yes,exact_work,政策议程互动过程中的公民网络参与及合作解,曾润喜|朱利平,国际新闻界,2016,38(06):110–128,CJFQ/CJFDLAST2016/GJXW201606007
+C-COM-02,COM-02,2026-12-17,confirmed,yes,exact_work,阿里巴巴的进化史与小资本主义的平台化：对本土语境平台化的考察,管泽旭|张琳,国际新闻界,2020,42(02):28–49,CJFQ/CJFDLAST2020/GJXW202002002
+C-COM-03,COM-03,2026-12-17,confirmed,yes,exact_work,虚实混融、人机互动及平台社会趋势下的人与媒介——2021年新媒体研究综述,苏涛|彭兰,国际新闻界,2022,44(01):44–60,CJFQ/CJFDLAST2022/GJXW202201003
+C-EDU-01,EDU-01,2026-12-17,confirmed,yes,exact_work,大学本科的教与学:理论与经验、理念与证据,阎光才,华东师范大学学报(教育科学版),2019,37(06):1–15,CJFQ/CJFDLAST2019/HDXK201906001
+C-EDU-02,EDU-02,2026-12-17,confirmed,yes,exact_work,高校教师职业生涯发展的场域转换及惯习重构,阮成武,华东师范大学学报(教育科学版),2019,37(05):128–135,CJFQ/CJFDLAST2019/HDXK201905011
+C-EDU-03,EDU-03,2026-12-17,confirmed,yes,exact_work,ChatGPT/生成式人工智能时代下教师的工作变革：机遇、挑战与应对,宋萑|林敏,华东师范大学学报(教育科学版),2023,41(07):78–90,CJFQ/CJFDLAST2023/HDXK202307008

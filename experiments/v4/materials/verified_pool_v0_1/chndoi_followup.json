@@ -1,0 +1,35 @@
+[
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2019.06.001",
+    "url": "https://doi.org/10.16382/j.cnki.1000-5560.2019.06.001",
+    "http_status": 302,
+    "destination": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2019.06.001",
+    "checked_at": "2026-12-17T03:36:09.867925+00:00",
+    "final_status": 403,
+    "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2019.06.001",
+    "html_title": null,
+    "followup_checked_at": "2026-12-17T03:36:45.138973+00:00"
+  },
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2019.05.011",
+    "url": "https://doi.org/10.16382/j.cnki.1000-5560.2019.05.011",
+    "http_status": 302,
+    "destination": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2019.05.011",
+    "checked_at": "2026-12-17T03:36:09.568515+00:00",
+    "final_status": 403,
+    "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2019.05.011",
+    "html_title": null,
+    "followup_checked_at": "2026-12-17T03:36:45.130436+00:00"
+  },
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2023.07.008",
+    "url": "https://doi.org/10.16382/j.cnki.1000-5560.2023.07.008",
+    "http_status": 302,
+    "destination": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2023.07.008",
+    "checked_at": "2026-12-17T03:36:09.507553+00:00",
+    "final_status": 403,
+    "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2023.07.008",
+    "html_title": null,
+    "followup_checked_at": "2026-12-17T03:36:45.141139+00:00"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2019.06.001",
+    "url": "https://doi.org/10.16382/j.cnki.1000-5560.2019.06.001",
+    "http_status": 302,
+    "destination": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2019.06.001",
+    "checked_at": "2026-12-17T03:36:09.867925+00:00"
+  },
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2019.05.011",
+    "url": "https://doi.org/10.16382/j.cnki.1000-5560.2019.05.011",
+    "http_status": 302,
+    "destination": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2019.05.011",
+    "checked_at": "2026-12-17T03:36:09.568515+00:00"
+  },
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2023.07.008",
+    "url": "https://doi.org/10.16382/j.cnki.1000-5560.2023.07.008",
+    "http_status": 302,
+    "destination": "https://www.chndoi.org/Resolution/Handler?doi=10.16382/j.cnki.1000-5560.2023.07.008",
+    "checked_at": "2026-12-17T03:36:09.507553+00:00"
+  },
+  {
+    "doi": "10.1080/21670811.2017.1360143",
+    "url": "https://doi.org/10.1080/21670811.2017.1360143",
+    "http_status": 302,
+    "destination": "https://www.tandfonline.com/doi/full/10.1080/21670811.2017.1360143",
+    "checked_at": "2026-12-17T03:36:13.586936+00:00"
+  },
+  {
+    "doi": "10.1080/1461670x.2016.1150193",
+    "url": "https://doi.org/10.1080/1461670x.2016.1150193",
+    "http_status": 302,
+    "destination": "https://www.tandfonline.com/doi/full/10.1080/1461670X.2016.1150193",
+    "checked_at": "2026-12-17T03:36:13.899615+00:00"
+  },
+  {
+    "doi": "10.1177/1461444818769694",
+    "url": "https://doi.org/10.1177/1461444818769694",
+    "http_status": 302,
+    "destination": "https://journals.sagepub.com/doi/10.1177/1461444818769694",
+    "checked_at": "2026-12-17T03:36:14.005204+00:00"
+  },
+  {
+    "doi": "10.3102/0013189x20927363",
+    "url": "https://doi.org/10.3102/0013189x20927363",
+    "http_status": 302,
+    "destination": "https://journals.sagepub.com/doi/10.3102/0013189X20927363",
+    "checked_at": "2026-12-17T03:36:17.695663+00:00"
+  },
+  {
+    "doi": "10.3102/0013189x16656615",
+    "url": "https://doi.org/10.3102/0013189x16656615",
+    "http_status": 302,
+    "destination": "https://journals.sagepub.com/doi/10.3102/0013189X16656615",
+    "checked_at": "2026-12-17T03:36:18.049825+00:00"
+  },
+  {
+    "doi": "10.3389/fpsyg.2019.03087",
+    "url": "https://doi.org/10.3389/fpsyg.2019.03087",
+    "http_status": 302,
+    "destination": "https://www.frontiersin.org/article/10.3389/fpsyg.2019.03087/full",
+    "checked_at": "2026-12-17T03:36:18.176192+00:00"
+  }
+]

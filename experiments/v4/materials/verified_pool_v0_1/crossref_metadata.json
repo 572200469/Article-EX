@@ -1,0 +1,141 @@
+[
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2019.06.001",
+    "url": "https://api.crossref.org/works/10.16382/j.cnki.1000-5560.2019.06.001",
+    "checked_at": "2026-12-17T03:38:50.900460+00:00",
+    "status": 404
+  },
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2019.05.011",
+    "url": "https://api.crossref.org/works/10.16382/j.cnki.1000-5560.2019.05.011",
+    "checked_at": "2026-12-17T03:38:51.736514+00:00",
+    "status": 404
+  },
+  {
+    "doi": "10.16382/j.cnki.1000-5560.2023.07.008",
+    "url": "https://api.crossref.org/works/10.16382/j.cnki.1000-5560.2023.07.008",
+    "checked_at": "2026-12-17T03:38:52.233885+00:00",
+    "status": 404
+  },
+  {
+    "doi": "10.1080/21670811.2017.1360143",
+    "url": "https://api.crossref.org/works/10.1080/21670811.2017.1360143",
+    "checked_at": "2026-12-17T03:38:52.727664+00:00",
+    "status": 200,
+    "title": "Defining “Fake News”",
+    "subtitle": "A typology of scholarly definitions",
+    "authors": [
+      "Edson C. Tandoc Jr.",
+      "Zheng Wei Lim",
+      "Richard Ling"
+    ],
+    "journal": "Digital Journalism",
+    "years": {
+      "published": 2017,
+      "published-online": 2017,
+      "published-print": 2018,
+      "issued": 2017
+    },
+    "type": "journal-article"
+  },
+  {
+    "doi": "10.1080/1461670x.2016.1150193",
+    "url": "https://api.crossref.org/works/10.1080/1461670x.2016.1150193",
+    "checked_at": "2026-12-17T03:38:53.240019+00:00",
+    "status": 200,
+    "title": "What is News?",
+    "subtitle": "News values revisited (again)",
+    "authors": [
+      "Tony Harcup",
+      "Deirdre O’Neill"
+    ],
+    "journal": "Journalism Studies",
+    "years": {
+      "published": 2016,
+      "published-online": 2016,
+      "published-print": 2017,
+      "issued": 2016
+    },
+    "type": "journal-article"
+  },
+  {
+    "doi": "10.1177/1461444818769694",
+    "url": "https://api.crossref.org/works/10.1177/1461444818769694",
+    "checked_at": "2026-12-17T03:38:53.740401+00:00",
+    "status": 200,
+    "title": "The platformization of cultural production: Theorizing the contingent cultural commodity",
+    "subtitle": "",
+    "authors": [
+      "David B Nieborg",
+      "Thomas Poell"
+    ],
+    "journal": "New Media &amp; Society",
+    "years": {
+      "published": 2018,
+      "published-online": 2018,
+      "published-print": 2018,
+      "issued": 2018
+    },
+    "type": "journal-article"
+  },
+  {
+    "doi": "10.3102/0013189x20927363",
+    "url": "https://api.crossref.org/works/10.3102/0013189x20927363",
+    "checked_at": "2026-12-17T03:38:54.242996+00:00",
+    "status": 200,
+    "title": "Beyond Equity as Inclusion: A Framework of “Rightful Presence” for Guiding Justice-Oriented Studies in Teaching and Learning",
+    "subtitle": "",
+    "authors": [
+      "Angela Calabrese Barton",
+      "Edna Tan"
+    ],
+    "journal": "Educational Researcher",
+    "years": {
+      "published": 2020,
+      "published-online": 2020,
+      "published-print": 2020,
+      "issued": 2020
+    },
+    "type": "journal-article"
+  },
+  {
+    "doi": "10.3102/0013189x16656615",
+    "url": "https://api.crossref.org/works/10.3102/0013189x16656615",
+    "checked_at": "2026-12-17T03:38:54.743759+00:00",
+    "status": 200,
+    "title": "How Methodological Features Affect Effect Sizes in Education",
+    "subtitle": "",
+    "authors": [
+      "Alan C. K. Cheung",
+      "Robert E. Slavin"
+    ],
+    "journal": "Educational Researcher",
+    "years": {
+      "published": 2016,
+      "published-online": 2016,
+      "published-print": 2016,
+      "issued": 2016
+    },
+    "type": "journal-article"
+  },
+  {
+    "doi": "10.3389/fpsyg.2019.03087",
+    "url": "https://api.crossref.org/works/10.3389/fpsyg.2019.03087",
+    "checked_at": "2026-12-17T03:38:55.281017+00:00",
+    "status": 200,
+    "title": "The Power of Feedback Revisited: A Meta-Analysis of Educational Feedback Research",
+    "subtitle": "",
+    "authors": [
+      "Benedikt Wisniewski",
+      "Klaus Zierer",
+      "John Hattie"
+    ],
+    "journal": "Frontiers in Psychology",
+    "years": {
+      "published": 2020,
+      "published-online": 2020,
+      "issued": 2020
+    },
+    "type": "journal-article"
+  }
+]

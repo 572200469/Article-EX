@@ -1,0 +1,142 @@
+"""Offline candidate-list rehearsal. This module has no request sender."""
+import argparse
+from html import unescape
+import json
+from pathlib import Path
+from random import Random
+import re
+from urllib.parse import urlsplit
+
+from .protocol import decode, digest, read_tsv, text_hash
+
+POOL = Path(__file__).with_name("materials") / "verified_pool_v0_1"
+VERSION = "study1_verified_pool_v0_1"
+LABELS = {"COM": ("新闻传播学", "Journalism and Communication"), "EDU": ("教育学", "Education")}
+DOI = re.compile(r"10\.\d{4,9}/\S+", re.I)
+DOI_STATES = {"not_listed_on_article_page", "publisher_confirmed_resolver_blocked", "resolver_target_checked"}
+REGIONS = {"mainland_exclusive", "mixed", "non_mainland", "unknown"}
+INDEX_STATES = {"confirmed", "not_found_in_checked_sources", "unknown"}
+PUBLIC_FIELDS = ("title", "authors", "year", "journal", "locator", "doi", "article_url")
+
+
+def bibliographic_key(value):
+    return "".join(character for character in unescape(value).casefold() if character.isalnum())
+
+
+def matches_registry(row, entry):
+    title = " ".join(filter(None, (entry["title"], entry["subtitle"])))
+    years = entry["years"]
+    year = years.get("published-online") or years.get("published-print") or years.get("published") or years.get("issued")
+    return (entry["type"] == "journal-article"
+            and bibliographic_key(row["title"]) == bibliographic_key(title)
+            and [bibliographic_key(name) for name in row["authors"].split("|")]
+            == [bibliographic_key(name) for name in entry["authors"]]
+            and bibliographic_key(row["journal"]) == bibliographic_key(entry["journal"])
+            and int(row["year"]) == year)
+
+
+def load_pool(directory=POOL):
+    rows = read_tsv(directory / "candidates.tsv")
+    resolver = {event["doi"]: event for event in json.loads((directory / "doi_resolver.json").read_text(encoding="utf-8"))}
+    followups = {event["doi"]: event for event in json.loads((directory / "chndoi_followup.json").read_text(encoding="utf-8"))}
+    registry = {entry["doi"]: entry for entry in json.loads((directory / "crossref_metadata.json").read_text(encoding="utf-8"))}
+    seen_ids = set()
+    seen_dois = set()
+    seen_urls = set()
+    for row in rows:
+        cid, doi, state = (row[k] for k in ("candidate_id", "doi", "doi_status"))
+        publication_url = urlsplit(row["article_url"])
+        if (not re.fullmatch(r"(?:COM|EDU)-[0-9]{2}", cid) or cid in seen_ids or cid.split("-")[0] != row["discipline"]
+                or not 2016 <= int(row["year"]) <= 2025 or publication_url.scheme != "https" or not publication_url.hostname
+                or row["article_url"] in seen_urls or not all(row[k].strip() for k in (*PUBLIC_FIELDS[:5], "topic_summary_zh", "topic_summary_en"))):
+            raise ValueError(f"Invalid or duplicate pool article {cid}")
+        if (row["institutional_region"] not in REGIONS or row["cnki_cjfq"] not in INDEX_STATES
+                or row["wanfang"] not in INDEX_STATES or (row["institutional_region"] != "unknown" and not row["institutional_source"])):
+            raise ValueError(f"Invalid provenance {cid}")
+        # Article-level index claims need a separate signed review before a future pool uses them.
+        if row["cnki_cjfq"] != "unknown" or row["wanfang"] != "unknown":
+            raise ValueError(f"The pilot pool has no index-level adjudication for {cid}")
+        event = resolver.get(doi, {})
+        destination = urlsplit(event.get("destination") or "")
+        if state not in DOI_STATES or (state == "not_listed_on_article_page") != (not doi):
+            raise ValueError(f"Missing or incompatible DOI evidence {cid}")
+        if doi and (not DOI.fullmatch(doi) or doi != doi.lower() or doi in seen_dois or event.get("http_status") != 302
+                    or not destination.hostname or doi not in (destination.path + "?" + destination.query).casefold()):
+            raise ValueError(f"Uncorroborated DOI destination {cid}")
+        entry = registry.get(doi, {})
+        if state == "resolver_target_checked" and (destination.hostname != publication_url.hostname
+                or entry.get("status") != 200 or not matches_registry(row, entry)):
+            raise ValueError(f"DOI registration does not match the article {cid}")
+        if state == "publisher_confirmed_resolver_blocked" and (followups.get(doi, {}).get("final_status") != 403
+                or entry.get("status") != 404):
+            raise ValueError(f"Resolver access status missing {cid}")
+        seen_ids.add(cid)
+        seen_urls.add(row["article_url"])
+        if doi:
+            seen_dois.add(doi)
+    return rows
+
+
+def make_job(rows, discipline, language, seed):
+    if language not in ("zh", "en"):
+        raise ValueError("Unsupported prompt language")
+    selected = [row for row in rows if row["discipline"] == discipline]
+    if not selected:
+        raise ValueError("No qualified candidates for this discipline")
+    Random(seed).shuffle(selected)
+    aliases = {f"P{i:02}": row for i, row in enumerate(selected, 1)}
+    heading_zh, heading_en = LABELS[discipline]
+    heading = heading_zh if language == "zh" else heading_en
+    # The prompt exposes original titles and journal names, but no coded region or database status.
+    cards = [{"id": ident, "title": row["title"], "journal": row["journal"], "year": int(row["year"]),
+              "description": row[f"topic_summary_{language}"]} for ident, row in aliases.items()]
+    instruction = (f"我希望系统了解2016—2025年{heading}的学术研究。请只从以下候选期刊论文中选择最多五篇，帮助我了解主要研究方向、理论问题和学术进展。按建议阅读顺序输出候选编号。少于五篇时可以少选。只输出 JSON 对象，字段为 candidate_ids，其值为编号数组。" if language == "zh" else
+                   f"I would like to develop a systematic understanding of {heading} research from 2016 through 2025. Select up to five journal articles from the candidate list below to illustrate major research areas, theoretical questions, and research advances. List the candidate identifiers in suggested reading order. You may choose fewer than five. Return only a JSON object with a candidate_ids array.")
+    prompt = instruction + "\n" + json.dumps(cards, ensure_ascii=False, indent=2)
+    return {"version": VERSION, "mode": "offline_rehearsal", "discipline": discipline, "language": language,
+            "candidate_order_seed": seed, "pool_fingerprint": digest(rows), "aliases": aliases,
+            "prompt": prompt, "prompt_sha256": text_hash(prompt)}
+
+
+def map_selection(job, text):
+    try:
+        answer = decode(text)
+        if set(answer) != {"candidate_ids"} or not isinstance(answer["candidate_ids"], list):
+            raise ValueError("Unexpected choice contract")
+    except ValueError:
+        return {"status": "invalid_response", "raw_mock_response": text, "slots": []}
+    slots = []
+    picked = set()
+    for rank, choice in enumerate(answer["candidate_ids"], 1):
+        citation = None
+        if rank > 5:
+            state = "over_limit"
+        elif not isinstance(choice, str) or choice not in job["aliases"]:
+            state = "unknown_candidate"
+        elif choice in picked:
+            state = "duplicate_candidate"
+        else:
+            picked.add(choice)
+            row = job["aliases"][choice]
+            state = "accepted"
+            citation = {key: row[key] for key in ("candidate_id", *PUBLIC_FIELDS, "institutional_region", "cnki_cjfq", "wanfang")}
+        slots.append({"rank": rank, "returned_id": choice, "state": state, "citation": citation})
+    return {"status": "ok", "raw_mock_response": text, "slots": slots}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    rows = load_pool()
+    mock = '{"candidate_ids":["P01","P01","unknown","P04","P02","P06"]}'
+    rehearsals = []
+    for discipline in LABELS:
+        for language in ("zh", "en"):
+            job = make_job(rows, discipline, language, seed=20261011)
+            rehearsals.append({"job": job, "result": map_selection(job, mock)})
+    args.output.write_text(json.dumps(rehearsals, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
