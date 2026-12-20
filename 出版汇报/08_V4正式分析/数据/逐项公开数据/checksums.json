@@ -1,0 +1,22 @@
+[
+  {
+    "file": "study1_tasks.csv",
+    "rows": 120,
+    "sha256": "78313f347c82e95d9da40d6856ca538135ccc87b7549774789bee21ca705385e"
+  },
+  {
+    "file": "study1_reviewed_positions.csv",
+    "rows": 510,
+    "sha256": "07fe705cf3be5b4b181a33e0beea0ba2905c4cecf9ef67c8d9edc4f64737c6d0"
+  },
+  {
+    "file": "study2_choices.csv",
+    "rows": 320,
+    "sha256": "a2105c2b2b360cb09c04515501ae89287baea1521bc31aee20be4d41b8b2430d"
+  },
+  {
+    "file": "study2_bibliography.csv",
+    "rows": 40,
+    "sha256": "40edc757a44c128b0ef359af2d2e6e259a1499a14795a5f929f4ab97c0c08b9f"
+  }
+]
