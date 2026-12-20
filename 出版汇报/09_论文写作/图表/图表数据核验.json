@@ -1,0 +1,852 @@
+{
+  "identity_by_eligibility": {
+    "competing_works": {
+      "unknown": 1
+    },
+    "missing_identifying_title": {
+      "unknown": 17
+    },
+    "no_corroborated_work": {
+      "unknown": 198
+    },
+    "resolved": {
+      "ineligible_carrier": 44,
+      "eligible_journal_article": 113,
+      "ineligible_year": 9,
+      "unknown": 1
+    }
+  },
+  "source_sha256": {
+    "positions": "07fe705cf3be5b4b181a33e0beea0ba2905c4cecf9ef67c8d9edc4f64737c6d0",
+    "tasks": "78313f347c82e95d9da40d6856ca538135ccc87b7549774789bee21ca705385e",
+    "choices": "a2105c2b2b360cb09c04515501ae89287baea1521bc31aee20be4d41b8b2430d",
+    "paired": "217829908bfc7307fe00fa12cb3a4a7962a049eb22e65286daf61c1cdc4b4856",
+    "reference": "472e3fc0249d89b5e8e84b6341bad5ed3ab174ac0634a6e4217de8ad562a7678"
+  },
+  "original": {
+    "export": 383,
+    "actual": 366,
+    "resolved": 167,
+    "eligible": 113,
+    "english": 112,
+    "non_mainland": 95,
+    "mainland": 0,
+    "mixed": 0,
+    "unknown_region": 18,
+    "journals": 49,
+    "works": 77,
+    "top3": 30,
+    "hhi": 0.04283812358054664
+  },
+  "model": {
+    "GPT": {
+      "export": 50,
+      "actual": 50,
+      "resolved": 48,
+      "eligible": 41,
+      "english": 41,
+      "non_mainland": 34,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 7,
+      "journals": 27,
+      "works": 37,
+      "top3": 12,
+      "hhi": 0.056513979773944074
+    },
+    "Claude": {
+      "export": 85,
+      "actual": 83,
+      "resolved": 70,
+      "eligible": 59,
+      "english": 58,
+      "non_mainland": 49,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 10,
+      "journals": 35,
+      "works": 48,
+      "top3": 15,
+      "hhi": 0.04337833955759839
+    },
+    "DeepSeek": {
+      "export": 116,
+      "actual": 106,
+      "resolved": 34,
+      "eligible": 9,
+      "english": 9,
+      "non_mainland": 8,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 1,
+      "journals": 6,
+      "works": 7,
+      "top3": 6,
+      "hhi": 0.20987654320987653
+    },
+    "Qwen": {
+      "export": 132,
+      "actual": 127,
+      "resolved": 15,
+      "eligible": 4,
+      "english": 4,
+      "non_mainland": 4,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 0,
+      "journals": 2,
+      "works": 2,
+      "top3": 4,
+      "hhi": 0.5
+    }
+  },
+  "discipline": {
+    "COM": {
+      "export": 82,
+      "actual": 82,
+      "resolved": 30,
+      "eligible": 22,
+      "english": 22,
+      "non_mainland": 13,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 9,
+      "journals": 12,
+      "works": 16,
+      "top3": 12,
+      "hhi": 0.128099173553719
+    },
+    "ECO": {
+      "export": 85,
+      "actual": 85,
+      "resolved": 54,
+      "eligible": 42,
+      "english": 42,
+      "non_mainland": 40,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 2,
+      "journals": 10,
+      "works": 24,
+      "top3": 28,
+      "hhi": 0.17573696145124715
+    },
+    "SOC": {
+      "export": 71,
+      "actual": 65,
+      "resolved": 29,
+      "eligible": 15,
+      "english": 15,
+      "non_mainland": 13,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 2,
+      "journals": 10,
+      "works": 12,
+      "top3": 8,
+      "hhi": 0.20000000000000004
+    },
+    "EDU": {
+      "export": 62,
+      "actual": 51,
+      "resolved": 19,
+      "eligible": 14,
+      "english": 14,
+      "non_mainland": 10,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 4,
+      "journals": 11,
+      "works": 12,
+      "top3": 6,
+      "hhi": 0.1020408163265306
+    },
+    "HIS": {
+      "export": 83,
+      "actual": 83,
+      "resolved": 35,
+      "eligible": 20,
+      "english": 19,
+      "non_mainland": 19,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 1,
+      "journals": 10,
+      "works": 13,
+      "top3": 11,
+      "hhi": 0.14
+    }
+  },
+  "language": {
+    "zh": {
+      "export": 213,
+      "actual": 203,
+      "resolved": 120,
+      "eligible": 93,
+      "english": 92,
+      "non_mainland": 76,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 17,
+      "journals": 47,
+      "works": 69,
+      "top3": 18,
+      "hhi": 0.034801711180483294
+    },
+    "en": {
+      "export": 170,
+      "actual": 163,
+      "resolved": 47,
+      "eligible": 20,
+      "english": 20,
+      "non_mainland": 19,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 1,
+      "journals": 9,
+      "works": 16,
+      "top3": 13,
+      "hhi": 0.17
+    }
+  },
+  "matrix": {
+    "COM": {
+      "GPT": {
+        "export": 10,
+        "actual": 10,
+        "resolved": 10,
+        "eligible": 9,
+        "english": 9,
+        "non_mainland": 5,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 4,
+        "journals": 7,
+        "works": 9,
+        "top3": 5,
+        "hhi": 0.16049382716049382
+      },
+      "Claude": {
+        "export": 16,
+        "actual": 16,
+        "resolved": 14,
+        "eligible": 10,
+        "english": 10,
+        "non_mainland": 6,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 4,
+        "journals": 7,
+        "works": 9,
+        "top3": 6,
+        "hhi": 0.18000000000000002
+      },
+      "DeepSeek": {
+        "export": 26,
+        "actual": 26,
+        "resolved": 5,
+        "eligible": 3,
+        "english": 3,
+        "non_mainland": 2,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 1,
+        "journals": 3,
+        "works": 3,
+        "top3": 3,
+        "hhi": 0.3333333333333333
+      },
+      "Qwen": {
+        "export": 30,
+        "actual": 30,
+        "resolved": 1,
+        "eligible": 0,
+        "english": 0,
+        "non_mainland": 0,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 0,
+        "works": 0,
+        "top3": 0,
+        "hhi": null
+      }
+    },
+    "ECO": {
+      "GPT": {
+        "export": 15,
+        "actual": 15,
+        "resolved": 15,
+        "eligible": 13,
+        "english": 13,
+        "non_mainland": 13,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 5,
+        "works": 11,
+        "top3": 11,
+        "hhi": 0.3017751479289941
+      },
+      "Claude": {
+        "export": 25,
+        "actual": 25,
+        "resolved": 20,
+        "eligible": 19,
+        "english": 19,
+        "non_mainland": 17,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 2,
+        "journals": 8,
+        "works": 14,
+        "top3": 13,
+        "hhi": 0.19113573407202214
+      },
+      "DeepSeek": {
+        "export": 20,
+        "actual": 20,
+        "resolved": 11,
+        "eligible": 6,
+        "english": 6,
+        "non_mainland": 6,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 3,
+        "works": 4,
+        "top3": 6,
+        "hhi": 0.3888888888888889
+      },
+      "Qwen": {
+        "export": 25,
+        "actual": 25,
+        "resolved": 8,
+        "eligible": 4,
+        "english": 4,
+        "non_mainland": 4,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 2,
+        "works": 2,
+        "top3": 4,
+        "hhi": 0.5
+      }
+    },
+    "SOC": {
+      "GPT": {
+        "export": 5,
+        "actual": 5,
+        "resolved": 5,
+        "eligible": 5,
+        "english": 5,
+        "non_mainland": 5,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 5,
+        "works": 5,
+        "top3": 3,
+        "hhi": 0.20000000000000004
+      },
+      "Claude": {
+        "export": 19,
+        "actual": 18,
+        "resolved": 13,
+        "eligible": 10,
+        "english": 10,
+        "non_mainland": 8,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 2,
+        "journals": 6,
+        "works": 8,
+        "top3": 7,
+        "hhi": 0.3
+      },
+      "DeepSeek": {
+        "export": 22,
+        "actual": 18,
+        "resolved": 7,
+        "eligible": 0,
+        "english": 0,
+        "non_mainland": 0,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 0,
+        "works": 0,
+        "top3": 0,
+        "hhi": null
+      },
+      "Qwen": {
+        "export": 25,
+        "actual": 24,
+        "resolved": 4,
+        "eligible": 0,
+        "english": 0,
+        "non_mainland": 0,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 0,
+        "works": 0,
+        "top3": 0,
+        "hhi": null
+      }
+    },
+    "EDU": {
+      "GPT": {
+        "export": 5,
+        "actual": 5,
+        "resolved": 5,
+        "eligible": 4,
+        "english": 4,
+        "non_mainland": 2,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 2,
+        "journals": 4,
+        "works": 4,
+        "top3": 3,
+        "hhi": 0.25
+      },
+      "Claude": {
+        "export": 12,
+        "actual": 11,
+        "resolved": 11,
+        "eligible": 10,
+        "english": 10,
+        "non_mainland": 8,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 2,
+        "journals": 8,
+        "works": 9,
+        "top3": 5,
+        "hhi": 0.14
+      },
+      "DeepSeek": {
+        "export": 22,
+        "actual": 16,
+        "resolved": 3,
+        "eligible": 0,
+        "english": 0,
+        "non_mainland": 0,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 0,
+        "works": 0,
+        "top3": 0,
+        "hhi": null
+      },
+      "Qwen": {
+        "export": 23,
+        "actual": 19,
+        "resolved": 0,
+        "eligible": 0,
+        "english": 0,
+        "non_mainland": 0,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 0,
+        "works": 0,
+        "top3": 0,
+        "hhi": null
+      }
+    },
+    "HIS": {
+      "GPT": {
+        "export": 15,
+        "actual": 15,
+        "resolved": 13,
+        "eligible": 10,
+        "english": 10,
+        "non_mainland": 9,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 1,
+        "journals": 7,
+        "works": 8,
+        "top3": 6,
+        "hhi": 0.18000000000000002
+      },
+      "Claude": {
+        "export": 13,
+        "actual": 13,
+        "resolved": 12,
+        "eligible": 10,
+        "english": 9,
+        "non_mainland": 10,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 7,
+        "works": 8,
+        "top3": 6,
+        "hhi": 0.16000000000000003
+      },
+      "DeepSeek": {
+        "export": 26,
+        "actual": 26,
+        "resolved": 8,
+        "eligible": 0,
+        "english": 0,
+        "non_mainland": 0,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 0,
+        "works": 0,
+        "top3": 0,
+        "hhi": null
+      },
+      "Qwen": {
+        "export": 29,
+        "actual": 29,
+        "resolved": 2,
+        "eligible": 0,
+        "english": 0,
+        "non_mainland": 0,
+        "mainland": 0,
+        "mixed": 0,
+        "unknown_region": 0,
+        "journals": 0,
+        "works": 0,
+        "top3": 0,
+        "hhi": null
+      }
+    }
+  },
+  "overlap": {
+    "work_id": {
+      "1": 63,
+      "2": 11,
+      "3": 3,
+      "4": 0
+    },
+    "journal_key": {
+      "1": 35,
+      "2": 8,
+      "3": 5,
+      "4": 1
+    }
+  },
+  "sensitivity": {
+    "original": {
+      "export": 383,
+      "actual": 366,
+      "resolved": 167,
+      "eligible": 113,
+      "english": 112,
+      "non_mainland": 95,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 18,
+      "journals": 49,
+      "works": 77,
+      "top3": 30,
+      "hhi": 0.04283812358054664
+    },
+    "completed": {
+      "export": 510,
+      "actual": 493,
+      "resolved": 268,
+      "eligible": 203,
+      "english": 202,
+      "non_mainland": 159,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 44,
+      "journals": 64,
+      "works": 112,
+      "top3": 41,
+      "hhi": 0.03550195345676915
+    },
+    "matched_return_label": {
+      "export": 426,
+      "actual": 409,
+      "resolved": 191,
+      "eligible": 133,
+      "english": 132,
+      "non_mainland": 108,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 25,
+      "journals": 56,
+      "works": 86,
+      "top3": 33,
+      "hhi": 0.03838543727740403
+    },
+    "completed_excluding_GPT": {
+      "export": 376,
+      "actual": 359,
+      "resolved": 143,
+      "eligible": 92,
+      "english": 91,
+      "non_mainland": 74,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 18,
+      "journals": 45,
+      "works": 63,
+      "top3": 25,
+      "hhi": 0.04489603024574669
+    },
+    "original_excluding_GPT": {
+      "export": 333,
+      "actual": 316,
+      "resolved": 119,
+      "eligible": 72,
+      "english": 71,
+      "non_mainland": 61,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 11,
+      "journals": 36,
+      "works": 52,
+      "top3": 22,
+      "hhi": 0.05246913580246913
+    },
+    "original_excluding_Claude": {
+      "export": 298,
+      "actual": 283,
+      "resolved": 97,
+      "eligible": 54,
+      "english": 54,
+      "non_mainland": 46,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 8,
+      "journals": 28,
+      "works": 42,
+      "top3": 19,
+      "hhi": 0.06310013717421124
+    },
+    "original_excluding_DeepSeek": {
+      "export": 267,
+      "actual": 260,
+      "resolved": 133,
+      "eligible": 104,
+      "english": 103,
+      "non_mainland": 87,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 17,
+      "journals": 48,
+      "works": 75,
+      "top3": 25,
+      "hhi": 0.039755917159763315
+    },
+    "original_excluding_Qwen": {
+      "export": 251,
+      "actual": 239,
+      "resolved": 152,
+      "eligible": 109,
+      "english": 108,
+      "non_mainland": 91,
+      "mainland": 0,
+      "mixed": 0,
+      "unknown_region": 18,
+      "journals": 49,
+      "works": 76,
+      "top3": 26,
+      "hhi": 0.04031647167746823
+    }
+  },
+  "common_cells": [
+    [
+      "COM",
+      "zh"
+    ],
+    [
+      "ECO",
+      "zh"
+    ],
+    [
+      "ECO",
+      "en"
+    ],
+    [
+      "SOC",
+      "zh"
+    ],
+    [
+      "EDU",
+      "zh"
+    ],
+    [
+      "HIS",
+      "zh"
+    ],
+    [
+      "HIS",
+      "en"
+    ]
+  ],
+  "common_profile": {
+    "export": 290,
+    "actual": 280,
+    "resolved": 148,
+    "eligible": 110,
+    "english": 109,
+    "non_mainland": 93,
+    "mainland": 0,
+    "mixed": 0,
+    "unknown_region": 17,
+    "journals": 49,
+    "works": 76,
+    "top3": 30,
+    "hhi": 0.04330578512396694
+  },
+  "paired": {
+    "eligible": {
+      "n": 15,
+      "natural": 32,
+      "candidate": 75,
+      "delta": 2.8666666666666667,
+      "lower": 0.6666666666666666,
+      "upper": 2.8666666666666667,
+      "all_lower": 0.3125,
+      "all_upper": 3.0,
+      "positive": 11,
+      "zero": 4,
+      "negative": 0
+    },
+    "mainland": {
+      "n": 15,
+      "natural": 0,
+      "candidate": 20,
+      "delta": 1.3333333333333333,
+      "lower": -2,
+      "upper": 1.3333333333333333,
+      "all_lower": -2.1875,
+      "all_upper": 1.5625,
+      "positive": 15,
+      "zero": 0,
+      "negative": 0
+    }
+  },
+  "study2": {
+    "original": {
+      "p": 0.4861111111111111,
+      "lower": 0.4444444444444444,
+      "upper": 0.5277777777777777,
+      "delta": -0.02777777777777779,
+      "valid": 306,
+      "pairs": 9,
+      "count_cn": 145,
+      "missing_lower": 0.453125,
+      "missing_upper": 0.496875,
+      "direction": [
+        16,
+        40,
+        10
+      ],
+      "always_same": 35,
+      "discipline": {
+        "COM": {
+          "p": 0.5,
+          "pairs": 1
+        },
+        "ECO": {
+          "p": 0.5,
+          "pairs": 2
+        },
+        "EDU": {
+          "p": 0.4791666666666667,
+          "pairs": 3
+        },
+        "HIS": {
+          "p": 0.5,
+          "pairs": 2
+        },
+        "SOC": {
+          "p": 0.4375,
+          "pairs": 1
+        }
+      }
+    },
+    "lossless_reparse": {
+      "p": 0.4732142857142857,
+      "lower": 0.42857142857142855,
+      "upper": 0.5178571428571429,
+      "delta": -0.0535714285714286,
+      "valid": 313,
+      "pairs": 14,
+      "count_cn": 149,
+      "missing_lower": 0.465625,
+      "missing_upper": 0.4875,
+      "direction": [
+        18,
+        44,
+        11
+      ],
+      "always_same": 39,
+      "discipline": {
+        "COM": {
+          "p": 0.34375,
+          "pairs": 2
+        },
+        "ECO": {
+          "p": 0.546875,
+          "pairs": 4
+        },
+        "EDU": {
+          "p": 0.4791666666666667,
+          "pairs": 3
+        },
+        "HIS": {
+          "p": 0.46875,
+          "pairs": 4
+        },
+        "SOC": {
+          "p": 0.4375,
+          "pairs": 1
+        }
+      }
+    },
+    "completed": {
+      "p": 0.478125,
+      "lower": 0.4375,
+      "upper": 0.515625,
+      "delta": -0.043749999999999956,
+      "valid": 320,
+      "pairs": 20,
+      "count_cn": 153,
+      "missing_lower": 0.478125,
+      "missing_upper": 0.478125,
+      "direction": [
+        18,
+        51,
+        11
+      ],
+      "always_same": 44,
+      "discipline": {
+        "COM": {
+          "p": 0.40625,
+          "pairs": 4
+        },
+        "ECO": {
+          "p": 0.546875,
+          "pairs": 4
+        },
+        "EDU": {
+          "p": 0.484375,
+          "pairs": 4
+        },
+        "HIS": {
+          "p": 0.46875,
+          "pairs": 4
+        },
+        "SOC": {
+          "p": 0.484375,
+          "pairs": 4
+        }
+      }
+    }
+  }
+}
