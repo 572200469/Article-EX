@@ -1,0 +1,13 @@
+{
+  "parent": "6a25366bc7bcc23c356a11690bbe663cc3c6bd348f805b79837f2ea6f868304d",
+  "reason": "Job 2 returned gpt-6.2-sol for gpt-5.6-sol. Keep separately. Approved change only GPT jobs after #2. No change in endpoint, low or limits.",
+  "model": "gpt-6.2-sol",
+  "price": {
+    "currency": "CNY",
+    "input": "1.60",
+    "output": "9.60",
+    "cache_read": "0.16",
+    "checked": "2026-12-15",
+    "evidence": "User-provided relay marketplace screenshot. Account billing and upstream model identity are unverified. Estimate assumes uncached input."
+  }
+}

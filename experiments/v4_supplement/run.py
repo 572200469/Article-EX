@@ -49,9 +49,30 @@ def main():
     m=design(routes)
     u.check_manifest(freeze,m)
     print(p.digest(m),m['budget_estimate'],flush=True)
-    if '--run' not in sys.argv:return
+    if '--run' not in sys.argv and '--resume62' not in sys.argv:return
+    if '--run' in sys.argv:raise ValueError("Original configuration retired")
     auth=u.read(root/'authorization.json')
     u.verify_authorization(m,auth,allowed_scope={('study1','supplement1b')})
+    u.check_manifest(root/'manifest.json',m)
+    for j in m['jobs'][:2]:
+        a,raw,e,_=u.paths(root,j)
+        assert u.read(a)['request_parameters']==j['request_body'] and u.read(e)['raw_sha256']==p.text_hash(raw.read_bytes().decode())
+        assert u.read(e)['returned_model_id']==('gpt-6.2-sol' if j['run_order']==2 else 'qwen3.8-flash')
+    amendment=u.read(base/'amendment.json')
+    assert amendment['parent']==p.digest(m)
+    routes['GPT'].update(model=amendment['model'],price=amendment['price'])
+    jobs=m['jobs'][2:]
+    m=dict(m,jobs=jobs,parent=amendment['parent'],budget_estimate=r.totals(jobs,routes))
+    m['routes']['GPT']=r.public_route(routes['GPT'])
+    for j in jobs:
+        if j['model_family']=='GPT':
+            j['request_body']['model']=routes['GPT']['model']
+            j['reserved_estimate']=r.price_for_usage(routes['GPT'],2048,4096)
+    assert len(jobs)==302 and sum(j['model_family']=='GPT' for j in jobs)==75
+    print('amendment',p.digest(m),m['budget_estimate'],flush=True)
+    if '--dry' in sys.argv:return
+    rev=u.read(root/'authorization62.json')
+    u.verify_authorization(m,rev,allowed_scope={('study1','supplement1b')})
     def worker(j,ready):
         f=j['model_family']
         v=routes[f]
@@ -68,7 +89,7 @@ def main():
                 u.finish(root,m,j)
         finally: ready.set()
     with u.exclusive_run(root),ThreadPoolExecutor(8) as pool:
-        u.check_manifest(root/'manifest.json',m)
+        u.check_manifest(root/'manifest62.json',m)
         live={}
         seen=set()
         def check(j):
