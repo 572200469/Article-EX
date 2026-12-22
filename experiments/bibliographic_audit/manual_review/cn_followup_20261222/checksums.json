@@ -1,0 +1,27 @@
+{
+  "text_line_endings": "LF",
+  "files": {
+    "doi_conflict_evidence.csv": {
+      "sha256": "7ffdb08d9ab37ff7c4697774119c98e59aff6e0f79255a5f32665c1209ea47df",
+      "records": 479
+    },
+    "doi_conflict_review.csv": {
+      "sha256": "05f485b1ad1f627012a80fbea6bb2e857597ccd6f18e8206333a07e4e082f91e",
+      "records": 163
+    },
+    "public_title_search.ndjson": {
+      "sha256": "6506565a3bb44012f17417828b474145b9807ffa1450024da8cc07e2b4d5fa52",
+      "records": 158
+    },
+    "README.md": {
+      "sha256": "64d30a76d1639e1ff252b84aecc998e72ff33d847c60e20dfcbd5236a1f84afa"
+    },
+    "zh_position_review.csv": {
+      "sha256": "92a9dd11b60fc23108d72440ccf819fde55d116cbfa8f81c7c4f8fad106a0708",
+      "records": 162
+    },
+    "阶段收尾.md": {
+      "sha256": "caf96810d9765315c14f198f2a22fe733f4f93a508bd84fa9162a7d8dc603a5a"
+    }
+  }
+}
