@@ -1,0 +1,5 @@
+﻿model,actual,confirmed,previous,eligible,zh,en,mainland,unknown_region,zh_title,unknown_zh_title,errors,strict,accuracy_pending,missing_doi,doi_error,pending_language_possible,non_mainland_confirmed,old_eligible,works,clusters,code_A,code_B,code_C,code_D,code_E,code_F,code_AB_pending,en_pct,zh_pct,mainland_pct,confirmed_pct,errors_pct,zh_title_pct,unknown_zh_title_pct,accuracy_among_confirmed,zh_upper
+Claude,452,399,394,377,48,267,55,170,102,13,9,211,179,126,3,115,152,372,266,342,211,9,0,0,53,0,179,59.070796,10.619469,12.168142,88.274336,1.9911504,22.566372,2.8761062,52.882206,36.061947
+DeepSeek,417,78,78,30,1,27,1,7,96,95,25,18,35,306,7,342,22,30,56,411,18,25,0,0,339,0,35,6.4748201,0.23980815,0.23980815,18.705036,5.9952038,23.021583,22.781775,23.076923,82.254197
+GPT,261,218,210,194,0,185,1,69,2,1,27,138,53,43,12,53,124,191,115,175,138,27,0,0,43,0,53,70.881226,0,0.38314176,83.524904,10.344828,0.76628352,0.38314176,63.302752,20.306513
+Qwen,415,26,25,9,0,9,0,0,53,53,11,0,15,178,6,390,9,8,17,414,0,11,0,0,389,0,15,2.1686747,0,0,6.2650602,2.6506024,12.771084,12.771084,0,93.975904

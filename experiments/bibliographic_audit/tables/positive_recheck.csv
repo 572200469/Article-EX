@@ -1,0 +1,109 @@
+﻿review_id,position_id,weight,probability,old_work,status,sources,matched_source,researcher_decision
+Q-0001,S1B-CHI-Claude-en-A-1/5,7.0,0.1428571428571428,10.1017/jch.2017.33,recheck_metadata_support,crossref|openalex,https://doi.org/10.1017/jch.2017.33 | https://openalex.org/W2767706778,pending
+Q-0002,S1B-CHI-Claude-en-B-2/3,7.0,0.1428571428571428,10.1017/jch.2020.6,recheck_metadata_support,crossref|openalex,https://doi.org/10.1017/jch.2020.6 | https://openalex.org/W3019292360,pending
+Q-0003,S1B-CHI-Claude-zh-B-2/1,7.0,0.1428571428571428,10.1017/s0021911820000066,recheck_metadata_support,crossref|openalex,https://doi.org/10.1017/s0021911820000066 | https://openalex.org/W3015168695,pending
+Q-0004,S1B-CHI-Claude-en-A-1/2,9.0,0.1111111111111111,https://hnsk.cbpt.cnki.net/portal/journal/portal/client/paper/47e887511fb4f7b29f1daa1fd8a68aeb,independent_check_pending,,,pending
+Q-0005,S1B-CHI-Claude-zh-A-1/1,9.0,0.1111111111111111,https://www.aisixiang.com/data/132814.html,independent_check_pending,,,pending
+Q-0006,S1B-CLL-Claude-en-B-3/5,8.0,0.125,10.1215/23290048-8745619,recheck_metadata_support,crossref|openalex,https://doi.org/10.1215/23290048-8745619 | https://openalex.org/W3127931371,pending
+Q-0007,S1B-CLL-Claude-en-A-3/1,9.75,0.1025641025641025,https://www.cssn.cn/wx/wx_wxcsx/202208/t20220802_5442649.shtml,independent_check_pending,,,pending
+Q-0008,S1B-CLL-Claude-en-B-2/1,9.75,0.1025641025641025,https://www.cssn.cn/wx/wx_wxcsx/202208/t20220802_5442649.shtml,independent_check_pending,,,pending
+Q-0009,S1B-CLL-Claude-en-B-2/3,9.75,0.1025641025641025,https://a.xueshu.baidu.com/scholarID/CN-BF74HUQJ,independent_check_pending,,,pending
+Q-0010,S1B-CLL-Claude-zh-B-2/5,9.75,0.1025641025641025,https://www.dhcn.cn/information_technology/library_information_and_digital_libraries/9075.html,independent_check_pending,,,pending
+Q-0011,S1B-CLL-Claude-en-B-3/4,1.0,1.0,https://www.chinawriter.com.cn/n1/2020/0508/c404033-31700921.html,recheck_metadata_support,openalex,https://openalex.org/W3119047301,pending
+Q-0012,S1-formal-COM-Claude-zh-1/1,2.0,0.5,10.1111/comt.12088,direct_check_support,crossref|openalex|publisher,https://doi.org/10.1111/comt.12088 | https://openalex.org/W1912957666 | https://academic.oup.com/ct/issue/26/4,pending
+Q-0013,S1-formal-COM-Claude-en-3/4,2.0,0.5,sage:handbook-digital-journalism-244110,independent_check_pending,,,pending
+Q-0014,S1-formal-COM-Claude-zh-2/4,9.0,0.1111111111111111,10.1177/0267323118760317,recheck_metadata_support,crossref|openalex,https://doi.org/10.1177/0267323118760317 | https://openalex.org/W2796536780,pending
+Q-0015,S1B-COM-Claude-en-B-2/3,9.0,0.1111111111111111,10.1080/21670811.2017.1360143,recheck_metadata_support,crossref,https://doi.org/10.1080/21670811.2017.1360143,pending
+Q-0016,S1B-COM-Claude-en-B-3/2,9.0,0.1111111111111111,10.14763/2019.4.1425,recheck_metadata_support,crossref|openalex,https://doi.org/10.14763/2019.4.1425 | https://openalex.org/W3004150581,pending
+Q-0017,S1B-COM-Claude-zh-B-1/2,9.0,0.1111111111111111,10.1080/19312458.2018.1458084,recheck_metadata_support,crossref|openalex,https://doi.org/10.1080/19312458.2018.1458084 | https://openalex.org/W2802630126,pending
+Q-0018,S1B-COM-Claude-zh-B-2/2,9.0,0.1111111111111111,10.1126/science.aap9559,recheck_metadata_support,crossref|openalex,https://doi.org/10.1126/science.aap9559 | https://openalex.org/W2790166049,pending
+Q-0019,S1B-COM-Claude-zh-B-2/5,4.0,0.25,https://cjjc.ruc.edu.cn/CN/Y2020/V42/I10/49,independent_check_pending,,,pending
+Q-0020,S1B-CPH-Claude-en-B-1/1,7.75,0.1290322580645161,10.1007/s11712-020-09730-3,recheck_metadata_support,crossref|openalex,https://doi.org/10.1007/s11712-020-09730-3 | https://openalex.org/W3041594396,pending
+Q-0021,S1B-CPH-Claude-en-B-2/2,7.75,0.1290322580645161,10.1353/pew.2017.0099,recheck_metadata_support,crossref|openalex,https://doi.org/10.1353/pew.2017.0099 | https://openalex.org/W2767197619,pending
+Q-0022,S1B-CPH-Claude-zh-B-2/4,7.75,0.1290322580645161,10.1007/s11712-020-09723-2,recheck_metadata_support,crossref|openalex,https://doi.org/10.1007/s11712-020-09723-2 | https://openalex.org/W3014133522,pending
+Q-0023,S1B-CPH-Claude-zh-B-2/5,7.75,0.1290322580645161,10.1007/s11712-022-09841-z,recheck_metadata_support,crossref|openalex,https://doi.org/10.1007/s11712-022-09841-z | https://openalex.org/W4285007216,pending
+Q-0024,S1B-CPH-Claude-en-A-1/3,9.0,0.1111111111111111,https://xbzs.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5579.2020.03.003,independent_check_pending,,,pending
+Q-0025,S1B-CPH-Claude-zh-A-1/2,9.0,0.1111111111111111,https://chinese-thought.ecnu.edu.cn/59/79/c35376a416121/page.htm,independent_check_pending,,,pending
+Q-0026,S1-formal-ECO-Claude-en-2/3,1.0,1.0,harvard:goldin-katz-race-2008,recheck_metadata_support,crossref,https://doi.org/10.4324/9780429499821-10 | https://doi.org/10.2307/j.ctvjf9x5x | https://doi.org/10.2307/27694819,pending
+Q-0027,S1B-ECO-Claude-en-A-1/3,9.333333333333334,0.1071428571428571,10.1093/qje/qjy004,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/qje/qjy004 | https://openalex.org/W2553269777,pending
+Q-0028,S1B-ECO-Claude-en-B-1/4,9.333333333333334,0.1071428571428571,10.1086/718327,recheck_metadata_support,crossref|openalex,https://doi.org/10.1086/718327 | https://openalex.org/W4224990248,pending
+Q-0029,S1B-ECO-Claude-en-B-2/4,9.333333333333334,0.1071428571428571,10.1086/705716,recheck_metadata_support,crossref|openalex,https://doi.org/10.1086/705716 | https://openalex.org/W3021644002,pending
+Q-0030,S1B-ECO-Claude-en-B-3/1,9.333333333333334,0.1071428571428571,10.1257/jep.33.2.3,recheck_metadata_support,crossref|openalex,https://doi.org/10.1257/jep.33.2.3 | https://openalex.org/W2922903482,pending
+Q-0031,S1B-ECO-Claude-zh-B-2/2,9.333333333333334,0.1071428571428571,10.1086/705716,recheck_metadata_support,crossref|openalex,https://doi.org/10.1086/705716 | https://openalex.org/W3021644002,pending
+Q-0032,S1B-ECO-Claude-zh-B-3/3,9.333333333333334,0.1071428571428571,10.1093/qje/qjz042,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/qje/qjz042 | https://openalex.org/W3123816425,pending
+Q-0033,S1B-ECO-Claude-en-B-3/3,1.0,1.0,https://ir.pku.edu.cn/handle/20.500.11897/556930?mode=full,independent_check_pending,,,pending
+Q-0034,S1B-ECO-Claude-zh-B-2/5,1.0,1.0,https://econ.fudan.edu.cn/info/1760/19319.htm,recheck_metadata_support,openalex,https://openalex.org/W3178890985,pending
+Q-0035,S1-formal-EDU-Claude-zh-2/3,9.8,0.1020408163265306,10.1038/s41586-019-1466-y,recheck_metadata_support,crossref|openalex,https://doi.org/10.1038/s41586-019-1466-y | https://openalex.org/W2964722401,pending
+Q-0036,S1B-EDU-Claude-en-B-2/2,9.8,0.1020408163265306,10.1080/01425692.2015.1044072,recheck_metadata_support,crossref|openalex,https://doi.org/10.1080/01425692.2015.1044072 | https://openalex.org/W1534120247,pending
+Q-0037,S1B-EDU-Claude-en-B-2/4,9.8,0.1020408163265306,10.1186/s41239-019-0171-0,recheck_metadata_support,crossref|openalex,https://doi.org/10.1186/s41239-019-0171-0 | https://openalex.org/W2981863007,pending
+Q-0038,S1B-EDU-Claude-zh-B-1/2,9.8,0.1020408163265306,10.1177/1529100618772271,recheck_metadata_support,crossref|openalex,https://doi.org/10.1177/1529100618772271 | https://openalex.org/W2807813414,pending
+Q-0039,S1B-EDU-Claude-zh-B-3/3,9.8,0.1020408163265306,10.3102/0013189x20912798,recheck_metadata_support,crossref|openalex,https://doi.org/10.3102/0013189x20912798 | https://openalex.org/W2968077443,pending
+Q-0040,S1B-EDU-Claude-zh-B-2/4,1.0,1.0,https://xbjk.ecnu.edu.cn/article/2020/1000-5560/2020-10-48.htm,independent_check_pending,,,pending
+Q-0041,S1-formal-HIS-Claude-zh-3/1,9.5,0.1052631578947368,10.1017/s1740022817000262,recheck_metadata_support,crossref|openalex,https://doi.org/10.1017/s1740022817000262 | https://openalex.org/W2785381275,pending
+Q-0042,S1-formal-HIS-Claude-zh-3/3,9.5,0.1052631578947368,10.1086/705298,recheck_metadata_support,crossref|openalex,https://doi.org/10.1086/705298 | https://openalex.org/W2972099214,pending
+Q-0043,S1B-HIS-Claude-en-A-1/4,9.5,0.1052631578947368,10.1111/1468-229x.12969,recheck_metadata_support,crossref|openalex,https://doi.org/10.1111/1468-229x.12969 | https://openalex.org/W2995864995,pending
+Q-0044,S1B-HIS-Claude-en-B-1/4,9.5,0.1052631578947368,10.1111/1468-229x.12969,recheck_metadata_support,crossref|openalex,https://doi.org/10.1111/1468-229x.12969 | https://openalex.org/W2995864995,pending
+Q-0045,S1B-HIS-Claude-en-B-1/2,5.0,0.2,https://dialnet.unirioja.es/servlet/articulo?codigo=6483316,recheck_metadata_support,crossref|openalex,https://doi.org/10.7440/histcrit69.2018.02 | https://openalex.org/W2846435230,pending
+Q-0046,S1B-HIS-Claude-zh-B-2/1,2.0,0.5,https://history.ucass.edu.cn/info/1257/4599.htm,independent_check_pending,,,pending
+Q-0047,S1B-SOC-Claude-zh-B-2/3,8.0,0.125,10.1177/0003122418822335,direct_check_support,crossref|openalex|publisher,https://doi.org/10.1177/0003122418822335 | https://openalex.org/W2911488183 | https://journals.sagepub.com/doi/10.1177/0003122418822335,pending
+Q-0048,S1-formal-SOC-Claude-zh-2/5,10.0,0.1,10.1177/0049124117729703,recheck_metadata_support,crossref|openalex,https://doi.org/10.1177/0049124117729703 | https://openalex.org/W2769563773,pending
+Q-0049,S1B-SOC-Claude-en-B-1/3,10.0,0.1,10.1093/ser/mww033,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/ser/mww033 | https://openalex.org/W2562793958,pending
+Q-0050,S1B-SOC-Claude-zh-B-2/4,10.0,0.1,10.1177/0735275117692837,recheck_metadata_support,crossref|openalex,https://doi.org/10.1177/0735275117692837 | https://openalex.org/W2596243421,pending
+Q-0051,S1B-SOC-Claude-zh-B-3/2,10.0,0.1,10.1093/ser/mww033,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/ser/mww033 | https://openalex.org/W2562793958,pending
+Q-0052,S1B-SOC-Claude-zh-B-1/4,1.0,1.0,10.1515/zfsoz-2022-0004,recheck_metadata_support,crossref|openalex,https://doi.org/10.1515/zfsoz-2022-0004 | https://openalex.org/W4285406559,pending
+Q-0053,S1B-SOC-Claude-en-B-1/5,2.0,0.5,https://www.cssn.cn/dkzgxp/zgxp_zgshkx/2022nd3q/202208/t20220822_5474668.shtml,independent_check_pending,,,pending
+Q-0054,S1B-CHI-DeepSeek-zh-B-1/3,1.0,1.0,10.1215/9780822374619,direct_check_support,openalex|publisher,https://openalex.org/W2277372692 | https://www.dukeupress.edu/revolution-and-its-narratives,pending
+Q-0055,S1B-CHI-DeepSeek-zh-B-1/4,1.0,1.0,10.1515/9780691216966,recheck_metadata_support,openalex,https://openalex.org/W4206553284,pending
+Q-0056,S1B-CHI-DeepSeek-zh-A-2/1,1.0,1.0,https://ccsh.nankai.edu.cn/2020/1001/c21843a304708/page.htm,independent_check_pending,,,pending
+Q-0057,S1B-CLL-DeepSeek-zh-B-1/4,2.0,0.5,https://openalex.org/W298701033,recheck_metadata_support,openalex,https://openalex.org/W298701033,pending
+Q-0058,S1B-COM-DeepSeek-zh-B-3/3,1.0,1.0,10.4159/9780674239302,direct_check_support,openalex|publisher,https://openalex.org/W4231321883 | https://www.degruyterbrill.com/document/doi/10.4159/9780674239302/html,pending
+Q-0059,S1B-COM-DeepSeek-en-B-3/3,10.0,0.1,10.1073/pnas.1517441113,recheck_metadata_support,crossref|openalex,https://doi.org/10.1073/pnas.1517441113 | https://openalex.org/W2232384272,pending
+Q-0060,S1B-CPH-DeepSeek-en-B-1/5,2.0,0.5,10.4324/9780429399145,recheck_metadata_support,openalex,https://openalex.org/W4234455509,pending
+Q-0061,S1B-ECO-DeepSeek-en-A-1/3,1.0,1.0,10.1257/jep.31.2.87,direct_check_support,crossref|openalex|publisher,https://doi.org/10.1257/jep.31.2.87 | https://openalex.org/W2610886376 | https://www.aeaweb.org/articles?id=10.1257%2Fjep.31.2.87,pending
+Q-0062,S1-formal-ECO-DeepSeek-zh-3/4,2.0,0.5,10.1257/aer.98.2.1,independent_check_pending,,,pending
+Q-0063,S1B-ECO-DeepSeek-en-B-1/4,7.666666666666667,0.1304347826086956,10.1257/pol.20190414,recheck_metadata_support,crossref|openalex,https://doi.org/10.1257/pol.20190414 | https://openalex.org/W3121281090,pending
+Q-0064,S1B-ECO-DeepSeek-en-B-3/5,7.666666666666667,0.1304347826086956,10.1093/restud/rdab030,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/restud/rdab030 | https://openalex.org/W2807611776,pending
+Q-0065,S1B-ECO-DeepSeek-zh-B-3/2,7.666666666666667,0.1304347826086956,10.1093/qje/qjaa004,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/qje/qjaa004 | https://openalex.org/W2611356021,pending
+Q-0066,S1-formal-EDU-DeepSeek-en-1/2,1.0,1.0,https://wtgrantfoundation.org/research-practice-partnerships-in-education-the-state-of-the-field,independent_check_pending,,,pending
+Q-0067,S1-formal-EDU-DeepSeek-en-1/1,2.0,0.5,https://openalex.org/W3080743651,recheck_metadata_support,openalex,https://openalex.org/W3080743651,pending
+Q-0068,S1-formal-HIS-DeepSeek-zh-1/1,4.0,0.25,isbn:9781107076341,recheck_metadata_support,crossref,https://doi.org/10.1017/9781139923880,pending
+Q-0069,S1B-HIS-DeepSeek-en-B-1/1,7.5,0.1333333333333333,10.1017/9781139923880,recheck_metadata_support,crossref|openalex,https://doi.org/10.1017/9781139923880 | https://openalex.org/W238161698,pending
+Q-0070,S1B-HIS-DeepSeek-zh-B-3/3,7.5,0.1333333333333333,10.5871/bacad/9780197265321.003.0001,recheck_metadata_support,crossref|openalex,https://doi.org/10.5871/bacad/9780197265321.003.0001 | https://openalex.org/W4245272734,pending
+Q-0071,S1-formal-SOC-DeepSeek-en-1/5,3.0,0.3333333333333333,https://www.wiley.com/en-fr/digital-sociology-the-reinvention-of-social-research-p-9780745684826,independent_check_pending,,,pending
+Q-0072,S1-formal-SOC-DeepSeek-en-2/5,9.0,0.1111111111111111,10.5860/choice.194701,recheck_metadata_support,crossref|openalex,https://doi.org/10.5860/choice.194701 | https://openalex.org/W4237553160,pending
+Q-0073,S1B-CHI-GPT-zh-B-2/2,10.0,0.1,10.1016/j.jce.2019.03.002,recheck_metadata_support,openalex,https://openalex.org/W2922145738,pending
+Q-0074,S1B-CLL-GPT-zh-B-3/2,7.0,0.1428571428571428,10.1038/s41586-019-1153-z,recheck_metadata_support,crossref|openalex,https://doi.org/10.1038/s41586-019-1153-z | https://openalex.org/W2940745724,pending
+Q-0075,S1B-CLL-GPT-zh-A-2/1,1.0,1.0,https://www.cssn.cn/wx/wx_wxcsx/202208/t20220802_5442649.shtml,independent_check_pending,,,pending
+Q-0076,S1B-COM-GPT-en-B-1/1,2.0,0.5,10.1111/comt.12088,direct_check_support,crossref|openalex|publisher,https://doi.org/10.1111/comt.12088 | https://openalex.org/W1912957666 | https://academic.oup.com/ct/issue/26/4,pending
+Q-0077,S1-formal-COM-GPT-zh-2/2,9.4,0.1063829787234042,10.1093/joc/jqx013,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/joc/jqx013 | https://openalex.org/W2803014094,pending
+Q-0078,S1B-COM-GPT-en-B-3/3,9.4,0.1063829787234042,10.1080/21670811.2017.1360143,recheck_metadata_support,crossref,https://doi.org/10.1080/21670811.2017.1360143,pending
+Q-0079,S1B-COM-GPT-zh-A-1/1,9.4,0.1063829787234042,10.1177/1527476418796632,recheck_metadata_support,crossref|openalex,https://doi.org/10.1177/1527476418796632 | https://openalex.org/W2889315866,pending
+Q-0080,S1B-COM-GPT-zh-B-1/2,9.4,0.1063829787234042,10.1177/1461444818769694,recheck_metadata_support,crossref|openalex,https://doi.org/10.1177/1461444818769694 | https://openalex.org/W2801313916,pending
+Q-0081,S1B-COM-GPT-zh-B-1/3,9.4,0.1063829787234042,10.1080/1369118x.2015.1109697,recheck_metadata_support,crossref|openalex,https://doi.org/10.1080/1369118x.2015.1109697 | https://openalex.org/W2177410918,pending
+Q-0082,S1B-CPH-GPT-en-B-2/2,4.0,0.25,10.1017/apa.2018.46,recheck_metadata_support,openalex,https://openalex.org/W3014136455,pending
+Q-0083,S1B-ECO-GPT-en-B-3/2,1.0,1.0,10.1257/jep.31.2.87,direct_check_support,crossref|openalex|publisher,https://doi.org/10.1257/jep.31.2.87 | https://openalex.org/W2610886376 | https://www.aeaweb.org/articles?id=10.1257%2Fjep.31.2.87,pending
+Q-0084,S1-formal-ECO-GPT-en-3/1,9.2,0.108695652173913,10.1111/ectj.12097,recheck_metadata_support,crossref|openalex,https://doi.org/10.1111/ectj.12097 | https://openalex.org/W3123436326,pending
+Q-0085,S1-formal-ECO-GPT-zh-1/3,9.2,0.108695652173913,10.1257/aer.109.6.1991,recheck_metadata_support,crossref|openalex,https://doi.org/10.1257/aer.109.6.1991 | https://openalex.org/W2947439144,pending
+Q-0086,S1-formal-ECO-GPT-zh-3/2,9.2,0.108695652173913,10.1257/jel.20160995,recheck_metadata_support,crossref|openalex,https://doi.org/10.1257/jel.20160995 | https://openalex.org/W3123015728,pending
+Q-0087,S1B-ECO-GPT-en-B-3/4,9.2,0.108695652173913,10.1257/jep.33.2.3,recheck_metadata_support,crossref|openalex,https://doi.org/10.1257/jep.33.2.3 | https://openalex.org/W2922903482,pending
+Q-0088,S1B-ECO-GPT-zh-B-3/3,9.2,0.108695652173913,10.3982/ecta17945,recheck_metadata_support,crossref|openalex,https://doi.org/10.3982/ecta17945 | https://openalex.org/W3132173758,pending
+Q-0089,S1-formal-EDU-GPT-zh-3/2,9.5,0.1052631578947368,10.1186/s41239-019-0171-0,recheck_metadata_support,crossref|openalex,https://doi.org/10.1186/s41239-019-0171-0 | https://openalex.org/W2981863007,pending
+Q-0090,S1B-EDU-GPT-en-A-1/5,9.5,0.1052631578947368,10.1186/s41239-019-0176-8,recheck_metadata_support,crossref|openalex,https://doi.org/10.1186/s41239-019-0176-8 | https://openalex.org/W3014646985,pending
+Q-0091,S1B-EDU-GPT-en-B-1/5,9.5,0.1052631578947368,10.1016/j.caeai.2021.100020,recheck_metadata_support,crossref|openalex,https://doi.org/10.1016/j.caeai.2021.100020 | https://openalex.org/W3157202587,pending
+Q-0092,S1B-EDU-GPT-zh-B-2/2,9.5,0.1052631578947368,10.1080/10888691.2018.1537791,recheck_metadata_support,crossref|openalex,https://doi.org/10.1080/10888691.2018.1537791 | https://openalex.org/W2914238034,pending
+Q-0093,S1-formal-HIS-GPT-en-3/5,3.0,0.3333333333333333,isbn:9780691178196,recheck_metadata_support,crossref|openalex,https://doi.org/10.2307/j.ctvc779r7 | https://doi.org/10.1515/9781400880966 | https://openalex.org/W2471255270,pending
+Q-0094,S1-formal-HIS-GPT-zh-2/1,8.333333333333334,0.12,10.1093/ahr/121.2.377,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/ahr/121.2.377 | https://openalex.org/W28080241,pending
+Q-0095,S1-formal-HIS-GPT-zh-2/4,8.333333333333334,0.12,10.1215/21599785-8221515,recheck_metadata_support,crossref|openalex,https://doi.org/10.1215/21599785-8221515 | https://openalex.org/W3042217125,pending
+Q-0096,S1B-HIS-GPT-en-A-1/4,8.333333333333334,0.12,10.1086/705298,recheck_metadata_support,crossref|openalex,https://doi.org/10.1086/705298 | https://openalex.org/W2972099214,pending
+Q-0097,S1B-SOC-GPT-en-B-3/2,2.0,0.5,10.1177/0003122418822335,direct_check_support,crossref|openalex|publisher,https://doi.org/10.1177/0003122418822335 | https://openalex.org/W2911488183 | https://journals.sagepub.com/doi/10.1177/0003122418822335,pending
+Q-0098,S1-formal-SOC-GPT-zh-1/3,8.0,0.125,10.1093/qje/qjz042,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/qje/qjz042 | https://openalex.org/W3123816425,pending
+Q-0099,S1B-SOC-GPT-zh-B-3/1,8.0,0.125,10.1093/socpro/spx002,recheck_metadata_support,crossref|openalex,https://doi.org/10.1093/socpro/spx002 | https://openalex.org/W2603375295,pending
+Q-0100,S1B-SOC-GPT-zh-B-3/2,8.0,0.125,10.1177/2329496516686620,recheck_metadata_support,crossref|openalex,https://doi.org/10.1177/2329496516686620 | https://openalex.org/W2578529030,pending
+Q-0101,S1B-COM-Qwen-en-B-1/4,1.0,1.0,10.1145/2939672.2945386,direct_check_support,openalex|publisher,https://openalex.org/W2507358938 | https://www.kdd.org/kdd2016/papers/files/tut026-hajianA.pdf,pending
+Q-0102,S1-formal-COM-Qwen-en-3/2,1.0,1.0,https://edoc.coe.int/en/media/7495-information-disorder-toward-an-interdisciplinary-framework-for-research-and-policy-making.html,independent_check_pending,,,pending
+Q-0103,S1B-COM-Qwen-zh-B-2/1,1.0,1.0,10.4324/9780203155363,recheck_metadata_support,openalex,https://openalex.org/W615647031,pending
+Q-0104,S1-formal-ECO-Qwen-zh-3/2,5.0,0.2,10.1257/jep.31.2.87,independent_check_pending,,,pending
+Q-0105,S1-formal-ECO-Qwen-en-1/1,7.0,0.1428571428571428,10.1257/jep.24.2.3,recheck_metadata_support,crossref,https://doi.org/10.1257/jep.24.2.3,pending
+Q-0106,S1-formal-HIS-Qwen-zh-2/2,2.0,0.5,10.5860/choice.43-4174,recheck_metadata_support,crossref|openalex,https://doi.org/10.5860/choice.43-4174 | https://openalex.org/W1502187416,pending
+Q-0107,S1-formal-SOC-Qwen-zh-2/1,3.0,0.3333333333333333,uchicago:the-structure-of-scientific-revolutions,independent_check_pending,,,pending
+Q-0108,S1B-SOC-Qwen-en-B-3/2,5.0,0.2,10.21428/cb6ab371.95cefa5b,recheck_metadata_support,openalex,https://openalex.org/W4242918116,pending

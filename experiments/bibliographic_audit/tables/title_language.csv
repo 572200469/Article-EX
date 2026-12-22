@@ -1,0 +1,4 @@
+﻿title_language,actual,confirmed,previous,eligible,zh,en,mainland,unknown_region,zh_title,unknown_zh_title,errors,strict,accuracy_pending,missing_doi,doi_error,pending_language_possible,non_mainland_confirmed,old_eligible,works,clusters,code_A,code_B,code_C,code_D,code_E,code_F,code_AB_pending,en_pct,zh_pct,mainland_pct,confirmed_pct,errors_pct,zh_title_pct,unknown_zh_title_pct,accuracy_among_confirmed,zh_upper
+en,1284,624,612,513,0,488,0,207,0,0,72,363,189,436,28,693,306,506,306,1038,363,72,0,0,660,0,189,38.006231,0,0,48.598131,5.6074766,0,0,58.173077,53.971963
+other,8,6,6,6,0,0,0,5,0,0,0,4,2,1,0,3,1,6,6,8,4,0,0,0,2,0,2,0,0,0,75,0,0,0,66.666667,37.5
+zh,253,91,89,91,49,0,57,34,253,162,0,0,91,216,0,204,0,89,78,243,0,0,0,0,162,0,91,0,19.367589,22.529644,35.968379,0,100,64.031621,0,100

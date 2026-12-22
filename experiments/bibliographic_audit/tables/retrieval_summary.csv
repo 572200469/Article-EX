@@ -1,0 +1,14 @@
+﻿database,method,status,cluster_queries
+crossref,bibliographic,200,46
+crossref,bibliographic,ReadTimeout,64
+crossref,doi,200,402
+crossref,doi,404,261
+crossref,doi,429,1
+crossref,title,200,547
+crossref,title,429,3
+crossref,title,ReadTimeout,96
+openalex,doi,200,410
+openalex,doi,404,252
+openalex,title,200,1204
+openalex,variant,200,238
+public_web,title_author,hits,243

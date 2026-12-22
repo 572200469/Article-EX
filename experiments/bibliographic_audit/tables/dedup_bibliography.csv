@@ -1,0 +1,4 @@
+﻿arm,actual,confirmed,previous,eligible,zh,en,mainland,unknown_region,zh_title,unknown_zh_title,errors,strict,accuracy_pending,missing_doi,doi_error,pending_language_possible,non_mainland_confirmed,old_eligible,works,clusters,code_A,code_B,code_C,code_D,code_E,code_F,code_AB_pending,en_pct,zh_pct,mainland_pct,confirmed_pct,errors_pct,zh_title_pct,unknown_zh_title_pct,accuracy_among_confirmed,zh_upper
+A,404,145,140,135,24,84,25,64,177,133,11,63,71,234,3,288,46,131,136,404,63,11,0,0,259,0,71,20.792079,5.9405941,6.1881188,35.891089,2.7227723,43.811881,32.920792,43.448276,77.227723
+B,640,275,271,234,24,171,26,118,58,17,29,132,114,253,10,404,90,231,247,640,132,29,0,0,365,0,114,26.71875,3.75,4.0625,42.96875,4.53125,9.0625,2.65625,48,66.875
+H,333,135,135,84,0,83,0,15,12,12,26,52,57,153,15,199,69,84,119,333,52,26,0,0,198,0,57,24.924925,0,0,40.540541,7.8078078,3.6036036,3.6036036,38.518519,59.75976

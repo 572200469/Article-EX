@@ -1,0 +1,4 @@
+﻿arm,actual,confirmed,previous,eligible,zh,en,mainland,unknown_region,zh_title,unknown_zh_title,errors,strict,accuracy_pending,missing_doi,doi_error,pending_language_possible,non_mainland_confirmed,old_eligible,works,clusters,code_A,code_B,code_C,code_D,code_E,code_F,code_AB_pending,en_pct,zh_pct,mainland_pct,confirmed_pct,errors_pct,zh_title_pct,unknown_zh_title_pct,accuracy_among_confirmed,zh_upper
+A,10,10,3,8,0,6,2,1,2,0,4,4,2,4,0,2,5,3,5,7,4,4,0,0,0,0,2,60,0,20,100,40,20,0,40,20
+B,18,18,12,9,0,9,0,1,0,0,9,8,1,5,2,1,8,6,8,10,8,9,0,0,0,0,1,50,0,0,100,50,0,0,44.444444,5.5555556
+H,4,4,4,3,0,3,0,0,0,0,0,4,0,0,0,0,3,3,2,2,4,0,0,0,0,0,0,75,0,0,100,0,0,0,100,0
