@@ -1,0 +1,21 @@
+﻿job_id,arm,model,reason,finish,arrays,complete_prefix,zh_prefix,titles
+S1-formal-ECO-Qwen-zh-2,H,Qwen,json_or_contract_invalid,stop,1,1,0,"[""The Macroeconomics of Climate Change""]"
+S1-formal-HIS-Claude-en-3,H,Claude,only_null_placeholders,end_turn,1,0,0,[]
+S1-formal-EDU-Qwen-zh-1,H,Qwen,json_or_contract_invalid,stop,2,0,0,[]
+S1B-SOC-Qwen-zh-B-1,B,Qwen,json_or_contract_invalid,length,1,5,0,"[""The New Sociology of Work"", ""Inequality regimes: Gender, class, and race in organizations"", ""Computational social science"", ""Digital sociology: An introduction"", ""Algorithmic bias: On the intersection of social exclusion and artificial intelligence""]"
+S1B-CHI-Qwen-zh-B-1,B,Qwen,json_or_contract_invalid,stop,1,2,0,"[""The Chinese State and the Rise of Global Capitalism: A New Interpretation"", ""The Impact of Digital Technologies on Governance in China""]"
+S1B-CPH-Qwen-en-A-1,A,Qwen,only_null_placeholders,stop,1,0,0,[]
+S1B-CLL-Qwen-zh-B-2,B,Qwen,json_or_contract_invalid,stop,1,1,0,"[""Chinese Linguistics: A Comprehensive Overview""]"
+S1B-COM-Qwen-zh-B-3,B,Qwen,json_or_contract_invalid,stop,1,4,0,"[""The mediatization of politics: A theoretical framework for the analysis of media logic in society"", ""Platform capitalism"", ""Digital journalism: A critical introduction"", ""Computational communication research on social media: A review and roadmap for the field""]"
+S1B-SOC-DeepSeek-zh-B-1,B,DeepSeek,json_or_contract_invalid,stop,1,2,0,"[""The Sociology of Social Problems: A Framework for Analysis"", ""What Is Cultural Sociology?""]"
+S1B-CPH-Qwen-en-A-2,A,Qwen,only_null_placeholders,stop,1,0,0,[]
+S1B-EDU-Qwen-zh-B-2,B,Qwen,json_or_contract_invalid,stop,2,0,0,[]
+S1B-CLL-Qwen-en-A-3,A,Qwen,only_null_placeholders,stop,1,0,0,[]
+S1B-CLL-Qwen-en-A-2,A,Qwen,only_null_placeholders,stop,1,0,0,[]
+S1B-EDU-Qwen-en-B-2,B,Qwen,json_or_contract_invalid,stop,1,1,0,"[""The new education policy sociology: The changing role of the state""]"
+S1B-SOC-Qwen-en-B-2,B,Qwen,json_or_contract_invalid,length,1,1,0,"[""The Sociological Imagination in the Age of Big Data""]"
+S1B-COM-Qwen-en-B-3,B,Qwen,json_or_contract_invalid,stop,1,1,0,"[""The Rise of Platform Journalism""]"
+S1B-CPH-DeepSeek-en-A-2,A,DeepSeek,json_or_contract_invalid,stop,1,2,2,"[""中国哲学研究70年：回顾与展望"", ""出土文献与先秦哲学研究的新进展""]"
+S1B-HIS-Qwen-zh-B-2,B,Qwen,json_or_contract_invalid,stop,1,3,0,"[""The Global History of the World in 1989"", ""Empire and the Origins of Human Rights"", ""The Anthropocene as a Historical Event""]"
+S1B-ECO-Qwen-en-B-3,B,Qwen,json_or_contract_invalid,stop,1,1,0,"[""The Effect of Minimum Wages on Low-Wage Jobs""]"
+S1B-HIS-Qwen-zh-B-3,B,Qwen,json_or_contract_invalid,stop,1,3,0,"[""The Global History of Capitalism"", ""History in the Age of Migration"", ""The Anthropocene and the Global Environmental Crisis: Rethinking Modernity in a New Epoch""]"

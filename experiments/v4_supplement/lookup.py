@@ -5,7 +5,7 @@ from pathlib import Path
 from .run import root, base, u
 from collections import Counter
 
-old=next(root.parent.glob('live/*r2*/study1/formal'))
+old=next(root.parent.glob('live/*r2*/study1/formal'),root.parent/'private_history_not_mounted')
 pub=next(Path('出版汇报').glob('08*/数据/逐项公开数据'))
 def readcsv(path):
     with open(path,encoding='utf-8-sig',newline='') as fh:return list(csv.DictReader(fh))

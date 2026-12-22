@@ -1,0 +1,13 @@
+﻿source,kind,status,queries
+crossref,bibliographic,200,20
+crossref,bibliographic,ReadTimeout,13
+crossref,doi,200,359
+crossref,doi,404,257
+crossref,doi,429,1
+crossref,title,200,447
+crossref,title,429,2
+crossref,title,ReadTimeout,62
+openalex,doi,200,367
+openalex,doi,404,249
+openalex,title,200,1066
+openalex,variant,200,180

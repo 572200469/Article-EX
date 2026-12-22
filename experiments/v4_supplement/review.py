@@ -67,6 +67,7 @@ def evaluate(x,c):
     return ok,score,author,yr,journal,same
 
 def run():
+    assert (old/"normalized").exists() and len(list((root/"events").glob("*.json")))==304
     prior=readcsv(pub/'study1_reviewed_positions.csv')
     original={(x['job_id'],int(x['rank'])):x for x in prior if x['in_original_formal']=='True'}
     assert len(original)==383
@@ -75,7 +76,7 @@ def run():
     journals={}
     for x in prior:
         if x['institutional_region']!='unknown':journals[norm(x['checked_journal']),str(x['year_vor'])]=(x['institutional_region'],x['journal_source_links'])
-    for x in csv.DictReader(open(base.parent/'v4/analysis/study1_journal_evidence.tsv',encoding='utf-8-sig'),delimiter='\t'):
+    for x in csv.DictReader(open(base/'verification/study1_journal_evidence.tsv',encoding='utf-8-sig'),delimiter='\t'):
         if x['region'] not in ('US','GB','ES','CN_MAINLAND'):continue
         for yr in range(int(x['from_year']),int(x['to_year'])+1):
             journals[norm(x['title']),str(yr)]=('mainland_exclusive' if x['region']=='CN_MAINLAND' else 'non_mainland',x['institutional_sources']+'|'+x['region_sources'])

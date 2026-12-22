@@ -1,0 +1,80 @@
+slot	lang	source	owner_evidence	check	correct_title	correct_year	correct_journal	status
+S1B-COM-Claude-zh-A-1/5	unknown	https://cjjc.ruc.edu.cn/CN/Y2021/V43/I8/41	https://www.nopss.gov.cn/n/2013/0407/c352080-21045281.html	43(8)41–53，原刊题名作者摘要，未凭摘要定正文
+S1B-COM-Claude-zh-B-2/5	zh	https://cjjc.ruc.edu.cn/CN/Y2020/V42/I10/49|https://cjjc.ruc.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=1059	https://www.nopss.gov.cn/n/2013/0407/c352080-21045281.html	原刊及中文正文，作者许向东王怡溪
+S1B-CHI-Claude-zh-B-2/3	zh	https://ccsh.nankai.edu.cn/2020/1001/c21843a304710/page.htm|https://www.difangwenge.org/forum.php?mod=viewthread&tid=17844		南开成果目录2016年第11期及公开中文转载，主办变迁待核
+S1B-CHI-Claude-zh-B-2/4	zh	https://www.aisixiang.com/data/126611.html|https://achieve.dhcn.cn/en/site/works/papers/type/theory/trend/17758.html	https://www.mct.gov.cn/gywhb/jgsz/zgxwcbdw_jgsz/zzs_zgxwcbdw/202507/t20250722_961329.htm	《中国文化》春季号与中文转载，主管部门记载创刊沿革
+S1B-CHI-Claude-zh-B-2/5	zh	https://www.aisixiang.com/data/121277.html	https://hssra.jlu.edu.cn/xsqk/sxjk.htm	中文转载明确原刊2020年第2期，校方刊史
+S1B-CHI-Claude-en-B-2/2	zh	https://iahs.fudan.edu.cn/__local/4/26/67/8474E780146574A74D24D3E9006_48A8F37F_14D5FB.pdf	https://www.fudan.edu.cn/xskw/	复旦大学原文与刊史，2016年第6期
+S1B-CHI-Claude-en-B-3/5	zh	https://www.aisixiang.com/data/116767.html	https://www.tsinghua.edu.cn/wkjs/info/1106/1202.htm	中文转载明确清华大学学报2018年第6期
+S1B-CLL-Claude-en-A-3/1	unknown	https://www.cssn.cn/wx/wx_wxcsx/202208/t20220802_5442649.shtml	https://www.gdskl.com.cn/oz_introduced.shtml	引文确定2017年第6期，正文待查
+S1B-CLL-Claude-en-A-3/2	zh	https://www.cssn.cn/skgz/202209/t20220916_5511816.shtml|https://www.scuec.edu.cn/literature/info/1066/4729.htm	https://sscp.cssn.cn/kbw/zgshkx/	中国社会科学网中文刊文及作者单位
+S1B-CLL-Claude-en-A-3/3	zh	https://www.chinawriter.com.cn/n1/2019/0226/c404027-30902724.html|https://lib.chinese.pku.edu.cn/journal/16081	https://www.wxg.org.cn/dqym/3483.jhtml	中国作家网中文正文与北大2019年第2期目录
+S1B-CLL-Claude-en-A-3/4	unknown	https://www.ctwx.tsinghua.edu.cn/info/1093/2668.htm	https://www.ctwx.tsinghua.edu.cn/info/1068/2507.htm	清华当期目录及同期征订信息，未凭目录推正文
+S1B-CLL-Claude-en-A-3/5	zh	https://www.cp.com.cn/book/be56ae97-5.html|https://m.fx361.com/news/2020/0214/6360685.html	https://www.cp.com.cn/Content/2021/03-10/0838248958.html	商务印书馆卷期目录与中文转载
+S1B-CLL-Claude-zh-A-3/1	zh	https://www.sohu.com/a/118578606_488717|https://yyjx.blcu.edu.cn/qkjj.htm	https://yyjx.blcu.edu.cn/qkjj.htm	2016年第6期，另见北语原刊公开PDF检索正文
+S1B-CLL-Claude-zh-A-3/2	unknown	https://rkyfz.pku.edu.cn/article/info?id=330720416|https://www.imac.edu.cn/html-lib/hxqk/20191106/8128.shtml	https://ccj.pku.edu.cn/article/info?aid=388678735	北大记录和年目录
+S1B-CLL-Claude-zh-A-3/4	unknown	https://lib.chinese.pku.edu.cn/journal/17752|https://sites.rutgers.edu/weijie-song/publications/	https://www.wxg.org.cn/dqym/3483.jhtml	2019年第4期及作者主页
+S1B-CLL-Claude-zh-A-3/5	zh	https://wxpl.ajcass.com/Admin/UploadFile/Issue/rtpxyhiy.pdf|https://lib.imac.edu.cn/html-lib/hxqk/20200601/11475.shtml		原刊中文正文与卷期
+S1B-ECO-Claude-zh-B-2/5	unknown	https://econ.fudan.edu.cn/info/1760/19319.htm	https://ncpssd.org/journal/details?gch=95499X&num=1&years=2019	复旦成果页与管理世界2019年第6期引文95–108，需复核语言
+S1B-CLL-Claude-en-B-2/3	unknown	https://a.xueshu.baidu.com/scholarID/CN-BF74HUQJ		作者成果页题名作者年刊吻合，数据库二手元数据待终审
+S1B-CLL-Claude-zh-B-1/1	zh	https://m.fx361.com/news/2019/1221/13256788.html	https://www.mct.gov.cn/gywhb/jgsz/zgxwcbdw_jgsz/zzs_zgxwcbdw/202507/t20250722_961326.htm	2019年第9期中文三人谈，文类另做敏感性
+S1B-CLL-Claude-zh-B-1/2	zh	https://www.cssn.cn/wx/wx_wyx/202208/t20220802_5442780.shtml		作者和文学评论2019年第2期及中文全文
+S1B-CLL-Claude-zh-B-1/3	zh	https://www.chinawriter.com.cn/n1/2020/1204/c404027-31955380.html	https://www.mct.gov.cn/gywhb/jgsz/zgxwcbdw_jgsz/zzs_zgxwcbdw/202507/t20250722_961326.htm	中国作家网标注原刊中文转载
+S1B-CLL-Claude-en-B-3/2	zh	https://xbzs.ecnu.edu.cn/CN/html/2017-4-1.htm	https://xbzs.ecnu.edu.cn/CN/column/item1.shtml	原刊2017年第4期正文
+S1B-CLL-Claude-en-B-3/3	unknown	https://ccj.pku.edu.cn/Article/info?aid=260436618	https://ccj.pku.edu.cn/article/info?aid=388678735	北大元数据，正文待核
+S1B-CLL-Claude-en-B-3/4	zh	https://www.chinawriter.com.cn/n1/2020/0508/c404033-31700921.html	https://www.wxg.org.cn/dqym/3483.jhtml	转载中文正文注明丛刊2020年第4期
+S1B-CPH-Claude-en-A-1/3	unknown	https://xbzs.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5579.2020.03.003	https://xbzs.ecnu.edu.cn/CN/column/item1.shtml	Huang Yong对应黄勇，DOI与原刊一致，中文摘要暂不作正文依据		2020	华东师范大学学报（哲学社会科学版）
+S1B-CPH-Claude-en-A-3/2	zh	https://m.fx361.com/news/2019/1117/11062795.html|https://www.hebsky.org.cn/c/2019-09-03/535694.html	https://www.hebsky.org.cn/c/2011-04-11/535669.html	河北学刊2019年第5期及转载中文正文
+S1B-EDU-Claude-zh-B-2/4	zh	https://xbjk.ecnu.edu.cn/article/2020/1000-5560/2020-10-48.htm	https://xbjk.ecnu.edu.cn/CN/column/column12.shtml	原刊正文2020年第10期
+S1B-CHI-Claude-zh-A-1/1	zh	https://www.aisixiang.com/data/132814.html|https://modernchina.org/article/6880.html		中文转载及近代史研究2019年第4期
+S1B-CHI-Claude-zh-A-1/2	zh	https://www.aisixiang.com/data/119989.html|https://www.sohu.com/a/289844707_488440		中文全文与历史研究2018年第6期
+S1B-CHI-Claude-zh-A-1/3	unknown	https://zysh.cbpt.cnki.net/portal/journal/portal/client/paper/5acd9bf7c4f0e15ce4ce3f345170259c		引文明确作者题名及2017年第2期，未凭引文判收录或正文
+S1B-CHI-Claude-zh-A-1/4	zh	https://www.sohu.com/a/317486688_494916		转载注明近代史研究2019年第3期
+S1B-CLL-Claude-zh-B-2/4	unknown	https://xdwy.cbpt.cnki.net/portal/journal/portal/client/paper/2831828088d0afb54c5be1ac2e88432a		原刊托管2023年46(3)293–305
+S1B-CLL-Claude-zh-B-2/5	unknown	https://www.dhcn.cn/information_technology/library_information_and_digital_libraries/9075.html|https://www.lis.ac.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=24450		2019年63(2)另有刊内引用
+S1B-COM-Claude-zh-B-1/1	unknown	https://www.cucp.com.cn/org_homepage/3/Catalog/Details/817980|https://cmc.szu.edu.cn/info/1067/1069.htm		常江成果目录2020年第2期
+S1B-CPH-Claude-zh-A-1/2	unknown	https://chinese-thought.ecnu.edu.cn/59/79/c35376a416121/page.htm		转载注明哲学研究2019年第4期
+S1B-CPH-Claude-zh-A-1/3	zh	https://www.sohu.com/a/312236162_273853		中文转载及引文吻合天津社会科学2019年第2期
+S1B-CPH-Claude-zh-A-1/4	zh	https://zzxs.cbpt.cnki.net/portal/journal/portal/client/paper/24ec90fbed9bc8c30151722d4c4e4c4d|https://www.aisixiang.com/data/132810.html		原刊托管及中文转载
+S1B-CPH-Claude-zh-A-3/2	zh	https://lhpqk.sdu.edu.cn/CN/Y2021/V0/I3/70|https://www.aisixiang.com/data/126709.html	https://www.lhp.sdu.edu.cn/qkjj.htm	文史哲2021年第3期与中文转载
+S1B-CPH-Claude-zh-A-3/3	zh	https://www.aisixiang.com/data/142337.html	https://www.lhp.sdu.edu.cn/qkjj.htm	中文转载明确文史哲2021年第6期
+S1B-CPH-Claude-zh-B-1/1	zh	https://www.xsyk021.com/fileXSYK/journal/article/xsyk/2021/4/PDF/202104wuxiaoming.pdf	https://xsyk021.com/news/qikandingyue.htm	学术月刊中文PDF
+S1B-SOC-Claude-en-B-1/5	unknown	https://www.cssn.cn/dkzgxp/zgxp_zgshkx/2022nd3q/202208/t20220822_5474668.shtml	https://sscp.cssn.cn/kbw/zgshkx/	2022年第3期原刊记录，暂未核正文		2022	中国社会科学
+S1B-CPH-Claude-en-B-2/1	zh	https://www.aisixiang.com/data/120450.html		公开转载及探索与争鸣2020年第1期引文
+S1B-CPH-Claude-zh-A-2/1	unknown	https://m.sohu.com/a/463906182_488440|https://zxyj.cbpt.cnki.net/portal/journal/portal/client/paper/480f78891be6696f1287359a68ab4404		文摘转载及引文交叉核对2020年第7期
+S1B-CPH-Claude-zh-A-2/2	zh	https://w.mzyjy.cn/index.php/cms/item-view-id-3946.shtml		孟子研究院中文转载及中国哲学史2021年第4期引文
+S1B-CPH-Claude-zh-A-2/3	unknown	https://www.cssn.cn/dkzgxp/zgxp_zgshkx/2021nd12q/202208/t20220822_5479792.shtml	https://sscp.cssn.cn/kbw/zgshkx/	2021年第12期
+S1B-CPH-Claude-zh-A-2/4	unknown	https://zxyj.cbpt.cnki.net/portal/journal/portal/client/paper/2b3a86c94683247ee42636c70b8044ce|https://wmarxism.fudan.edu.cn/e2/1b/c13989a778779/page.htm		原刊2022年第7期
+S1B-CPH-Claude-zh-A-2/5	zh	https://www.aisixiang.com/data/138014.html|https://www.mzyjy.cn/index.php/cms/item-view-id-1757.shtml		转载注明哲学动态，原题少一个的	中国哲学研究中真理与方法问题
+S1B-CLL-Claude-en-A-1/4	zh	https://www.fx361.com/page/2022/0222/10078530.shtml	https://www.cp.com.cn/Content/2021/03-10/0838248958.html	中文转载及语言战略研究2022年第1期引文
+S1B-CLL-Claude-en-A-1/5	unknown	https://elt.i21st.cn/article/17450_1.html|https://www.10100.com/article/40455126	https://www.cp.com.cn/Content/2021/03-10/0838248958.html	语言战略研究2022年第5期目录
+S1B-CLL-Claude-en-A-2/1	unknown	https://xsyk021.com/article/id/449310de-2fd3-47a8-bcb9-ce20cf3c7bb2	https://xsyk021.com/news/qikandingyue.htm	原刊2023年55(10)201–208
+S1B-CLL-Claude-en-A-2/3	zh	https://www.chinawriter.com.cn/n1/2017/0515/c404038-29276767.html|https://sociologyol.ruc.edu.cn/shxzz/ykgl/zgshkx/2016nml/dd0f495b81224e6baaad40f9bc8ee3ea.htm	https://sscp.cssn.cn/kbw/zgshkx/	2016目录与中文转载，转载时间非原刊年
+S1B-CLL-Claude-en-A-2/4	unknown	https://www.chinawriter.com.cn/n1/2020/0424/c404034-31686527.html	https://www.mct.gov.cn/gywhb/jgsz/zgxwcbdw_jgsz/zzs_zgxwcbdw/202507/t20250722_961326.htm	2019文学批评述要及引文
+S1B-HIS-Claude-zh-B-2/1	unknown	https://history.ucass.edu.cn/info/1257/4599.htm		作者单位列历史研究2020年第1期
+S1B-CLL-Claude-zh-B-1/4	unknown	https://lib.chinese.pku.edu.cn/node/77629|https://www.sohu.com/a/431730347_312708		2020年第4期目录387–394
+S1B-CLL-Claude-zh-B-2/1	unknown	https://xuebao.sdwu.edu.cn/__local/1/5D/53/86740D14F6DA0C1DBD4E3066FA4_6AC08368_2018DA.pdf#page=76		2016年第1期引文
+S1B-CHI-Claude-en-B-1/1	zh	https://iqh.ruc.edu.cn/old/jssxwhsyj/xsqyyllyj/sx_llff/e9d84912e8fe41d585b654b58d713c5b.htm|https://www.cqvip.com/journal/81900X/81900X/2020		人大转载及维普2020年目录
+S1B-CHI-Claude-en-B-1/2	zh	https://iqh.ruc.edu.cn/old/xsqy/43684d556cbf43108c95b7b325a65f66.htm		人大中文转载及历史研究2016年第4期引文
+S1B-CHI-Claude-en-B-1/4	zh	https://www.sohu.com/a/456810681_385778		中文转载及历史研究2020年第1期135–154
+S1B-CHI-Claude-en-B-1/5	zh	https://www.aisixiang.com/data/126061.html|https://www.cqvip.com/journal/81900X/81900X/2020		中文转载及维普年目录
+S1B-ECO-Claude-en-B-3/3	zh	https://ir.pku.edu.cn/handle/20.500.11897/556930?mode=full|https://www.wacs.org.cn/att/site17/20231121/1700535368461.pdf		北大元数据及中文正文		2019	经济研究
+S1B-SOC-Claude-en-B-3/4	zh	https://www.jicengzhizhi.com/2022/1109/1606.shtml	https://www.cass.cn/yaowen/201610/t20161030_3256351.shtml	中文转载及社会学研究36(1)1–22引文
+S1B-CHI-Claude-zh-A-2/3	zh	https://cssn.cn/dkzgxp/zgxp_zgshkx/2023nd7q/202309/t20230906_5683762.shtml|https://www.aisixiang.com/data/145902.html	https://sscp.cssn.cn/kbw/zgshkx/	原刊2023年第7期及中文转载
+S1B-CHI-DeepSeek-zh-A-2/1	zh	https://ccsh.nankai.edu.cn/2020/1001/c21843a304708/page.htm|https://www.wyzxwk.com/Article/sichao/2018/05/389715.html	https://www.jsass.org.cn/xkjs/zdxk/bjcbx/202004/t20200407_13342.html	李金铮南开大学成果记录与中文转载，2018年第2期
+S1B-CLL-Claude-zh-A-2/1	zh	https://clc.shisu.edu.cn/CN/Y2019/V0/I4/29|https://clc.shisu.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=66	https://clc.shisu.edu.cn/CN/column/column137.shtml	原刊2019年第4期及PDF，两家主办方均位于大陆
+S1B-CLL-Claude-zh-A-2/3	zh	https://zgswh.scu.edu.cn/info/1175/3155.htm|https://achieve.dhcn.cn/site/works/papers/type/theory/trend/18702.html		王兆鹏2022年第6期及转载
+S1B-CPH-Claude-zh-B-3/1	zh	https://www.sohu.com/a/236937619_786044|https://ncpssd.org/journal/details.aspx?gch=80454X&num=1&years=2018	https://ncpssd.org/journal/details.aspx?gch=80454X&num=1&years=2018	郑开中文稿与哲学研究记录
+S1B-CPH-Claude-zh-B-3/2	zh	https://chinese-thought.ecnu.edu.cn/d0/9c/c22333a446620/page.htm|https://www.rjwm.sdu.edu.cn/info/1009/1190.htm		原载社会科学，华东师大及山大转载
+S1B-CPH-Claude-zh-B-3/3	unknown	https://zzxs.cbpt.cnki.net/portal/journal/portal/client/paper/7a8c9f468778ed8bfa803706224cc4f2		原刊托管题录
+S1B-CHI-Claude-en-A-1/2	unknown	https://hnsk.cbpt.cnki.net/portal/journal/portal/client/paper/47e887511fb4f7b29f1daa1fd8a68aeb		期刊页面核对中英作者
+S1B-CHI-Claude-zh-A-3/1	zh	https://www.theorychina.org.cn/c/2020-01-13/1270171.shtml		中文全文及原载历史研究2019年第4期
+S1B-CHI-Claude-zh-A-3/3	zh	https://www.aisixiang.com/data/137265.html		中文全文注明史学理论研究2022年第5期
+S1B-CHI-Claude-zh-A-3/4	unknown	https://ccsh.nankai.edu.cn/2021/0107/c22125a334122/page.htm		南开社会史索引2019年第3期
+S1B-CLL-Claude-en-B-1/2	unknown	https://academicnewsletter.sufe.edu.cn/info/229395	https://sscp.cssn.cn/kbw/zgshkx/	2019年第4期目录及作者题名
+S1B-CLL-Claude-en-B-1/3	zh	https://www.aisixiang.com/data/120929.html|https://zgfxqk.chinalaw.org.cn/portal/article/index/id/3350.html	https://sscp.cssn.cn/kbw/zgshkx/	2019年第6期正文与目录
+S1B-CLL-Claude-en-B-1/4	unknown	https://hanu.kipos.vn/Catalog/BibInfo.aspx?bib_id=54125		河内大学图书馆及2018年第4期记录
+S1B-COM-Claude-en-B-3/4	unknown	https://qqcm.cbpt.cnki.net/portal/journal/portal/client/paper/2f37efc3bad65204f11765da760077f9|https://qqcm.cbpt.cnki.net/portal/portal/client/paper		原刊题名作者与摘要
+S1B-HIS-Claude-en-B-3/5	unknown	https://ccj.pku.edu.cn/Article/info?aid=239606147	https://ccj.pku.edu.cn/article/info?aid=388678735	北大期刊记录
+S1B-HIS-Claude-en-B-1/2	es	https://dialnet.unirioja.es/servlet/articulo?codigo=6483316|https://doi.org/10.7440/histcrit69.2018.02		2018年69期21–35
+S1B-HIS-Claude-en-B-1/5	es	https://www.scielo.br/scielo.php?pid=S0102-01882020000100219&script=sci_arttext		西文全文
