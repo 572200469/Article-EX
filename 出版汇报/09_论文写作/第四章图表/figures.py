@@ -41,6 +41,71 @@ assert len(q)==15 and q.natural_mainland.sum()==0 and q.candidate_mainland.value
 r=pd.read_csv(src/'地域效应稳健性.csv')
 r=r[r.scope=='总体']
 assert list(r.pairs)==[9,14,20]
+# RQ2：B 为多元提示，A 为默认提示。书目按请求聚合，空请求不参与书目构成。
+from itertools import combinations
+fields=['CHI','CLL','CPH','COM','ECO','EDU','HIS','SOC']
+second=a[a.arm.isin(['A','B'])].copy()
+second['ok']=second.eligibility.eq('verified_eligible')
+second['pe']=second.ok & second.publication_language.eq('en')
+cols=['discipline','model','prompt_language','arm']
+lists=second.groupby(cols+['req']).agg(n=('en','size'),e=('en','sum'),ok=('ok','sum'),pe=('pe','sum')).reset_index()
+assert len(second)==1179 and set(t.title_language)=={'en','zh'}
+def entropy(x):
+    return -sum(z*np.log(z) for z in (x,1-x) if z>0)
+cnlists=lists[lists.discipline.isin(fields[:3])].copy()
+cnlists['mix']=(cnlists.e>0)&(cnlists.e<cnlists.n)
+cnlists['H']=(cnlists.e/cnlists.n).map(entropy)
+for group in [['arm'],['discipline','arm']]:
+    print(cnlists.groupby(group).agg(books=('n','size'),mixed=('mix','sum'),H=('H','mean')))
+print('完整书目',cnlists[cnlists.n==5].groupby('arm').mix.agg(['sum','size']))
+# 依次为领域、模型×提问语言、提示条件、条目计数。未获得条目的组合补零。
+index=pd.MultiIndex.from_product([fields,sorted(m),['en','zh'],['A','B']],names=cols)
+cells=lists.groupby(cols)[['n','e','ok','pe']].sum().reindex(index,fill_value=0).to_numpy().reshape(8,8,2,4)
+assert cells[...,0].sum()==1179
+def interaction(z,j=0):
+    def change(x):
+        y=x.sum(axis=-3)
+        return np.diff(y[...,j+1]/y[...,j],axis=-1)[...,0]
+    return 100*(change(z[...,:3,:,:])-change(z[...,3:,:,:]))
+def gaps(z):
+    assert (z[...,0]>0).all()
+    share=z[...,1]/z[...,0]
+    return 100*np.mean([abs(share[...,i,:]-share[...,j,:]) for i,j in combinations(range(8),2)],axis=0)
+total=cells.sum(1)
+print('领域间平均绝对差',gaps(total))
+# 各领域内抽取8个比较单元，每个单元的两种提示和各次请求共同保留
+weights=np.random.default_rng(20261223).multinomial(8,[.125]*8,size=(20000,8))
+draws=np.einsum('bfs,fsak->bfak',weights,cells)
+for j in (0,2):
+    print('题名' if j==0 else '发表',interaction(total,j),np.percentile(interaction(draws,j),[2.5,97.5]))
+print('领域间差异变化区间',np.percentile(np.diff(gaps(draws),axis=-1),[2.5,97.5]))
+# 每百计划位置的中文题名和合格中文条目，64个单元等权
+second['zh']=second.title_language.eq('zh')
+counts=second.groupby(cols)[['zh','cn']].sum().reindex(index,fill_value=0).to_numpy().reshape(8,8,2,2)
+slots=np.full((8,1,2,1),15)
+slots[3:,:,0,:]=5
+print('计划位置等权：行 A/B，列中文题名、合格中文论文',100*(counts/slots).mean((0,1)))
+matched=cells[...,0].min(axis=2)>0
+equal=np.divide(cells[...,1],cells[...,0],out=np.zeros_like(cells[...,1],dtype=float),where=cells[...,0]>0)
+change=np.diff(equal,axis=2)[...,0]
+print('完整配对单元数及等权交互',matched.sum(),100*(change[:3][matched[:3]].mean()-change[3:][matched[3:]].mean()))
+gap_rows=[]
+for model in m:
+    j=2*sorted(m).index(model)
+    sub=cells[:,j:j+2].sum(1)
+    gap_rows.append(gaps(sub))
+    print(model,'领域间差异',gaps(sub),'交互',interaction(sub),'剔除后交互',interaction(total-sub))
+for j in [0,1]:
+    print(['en','zh'][j],interaction(cells[:,j::2].sum(1)))
+full=lists[lists.n==5].groupby(['discipline','arm'])[['n','e']].sum().reindex(pd.MultiIndex.from_product([fields,['A','B']])).to_numpy().reshape(8,2,2)
+print('完整书目',gaps(full),interaction(full))
+def concentration(frame):
+    shares=frame.journal_key.value_counts(normalize=True)
+    hhi=(shares**2).sum()
+    return len(shares),hhi,1/hhi
+for k in f+['all']:
+    frame=p if k=='all' else p[p.discipline_id==k]
+    print(k,concentration(frame),concentration(frame.drop_duplicates('work_id')))
 ink='#163650';blue='#216582';gray='#526778';light='#D8E2E8';accent='#AC4929'
 def start(h):
     global buf
@@ -66,33 +131,50 @@ for i,k in enumerate(m):
         txt(x0,y+34,f'{b.mean():.1%}',c,24)
         txt(x0,y+65,f'{b.sum()}/{len(b)}',c,18)
 save(1)
-start(328)
-txt(12,32,'A　各学科前三种期刊的条目占比',ink,22,'start')
-txt(505,32,'B　获多个模型推荐的来源所占条目比例',ink,21,'start')
-rect(483,10,1,300,light)
-for i,h in enumerate(f):
-    b=p[p.discipline_id==h];z=b.journal_key.value_counts().head(3).sum()
-    y=78+i*51
-    txt(12,y+7,names[i],ink,20,'start')
-    rect(129,y-10,234,20,light);rect(129,y-10,234*z/len(b),20,blue)
-    txt(456,y+7,f'{z/len(b):.1%}',ink,21,'end')
+start(460)
+txt(14,32,'A　期刊集中程度',ink,22,'start')
+txt(490,32,'B　实际与有效期刊数',ink,22,'start')
+for x0,label in [(70,'学科'),(220,'前三刊占比'),(395,'HHI'),(570,'实际'),(720,'有效'),(867,'论文去重后有效')]:
+    txt(x0,75,label,gray,19)
+for i,k in enumerate(f+['all']):
+    b=p if k=='all' else p[p.discipline_id==k]
+    share=b.journal_key.value_counts().head(3).sum()/len(b)
+    n,hhi,eff=concentration(b)
+    after=concentration(b.drop_duplicates('work_id'))[2]
+    y=112+39*i
+    if i==5:rect(6,y-27,948,37,'#EAF1F5')
+    txt(70,y,(names+['五学科合计'])[i],ink,20)
+    rect(145,y-14,108,14,light);rect(145,y-14,108*share,14,blue)
+    for x0,label in [(294,f'{share:.1%}'),(395,f'{hhi:.3f}'),(570,n),(720,f'{eff:.2f}'),(867,f'{after:.2f}')]:
+        txt(x0,y,label,ink,20)
+rect(458,8,1,281,light)
+txt(14,352,'C　来自多个模型共同推荐的论文或期刊的条目占比',ink,21,'start')
 for i,z in enumerate(v):
-    y=82+i*124
-    txt(507,y,['论文','期刊'][i],ink,21,'start')
-    txt(940,y,f'{z.sum()}/113   {z.mean():.1%}',ink,21,'end')
-    rect(507,y+14,433,25,light);rect(507,y+14,433*z.mean(),25,blue)
+    y=390+i*43
+    txt(15,y,['论文','期刊'][i],ink,20,'start')
+    rect(94,y-16,630,17,light);rect(94,y-16,630*z.mean(),17,blue)
+    txt(935,y,f'{z.sum()}/113   {z.mean():.1%}',ink,20,'end')
 save(2)
-start(356)
-for i,k in enumerate(['模型','默认提示','英文题名占比','多元提示']):txt([63,213,536,875][i],31,k)
-for j in range(5):
-    rect(298+j*119,51,1,246,light);txt(298+j*119,329,f'{25*j}%',gray,18)
-for i,k in enumerate(m):
-    y=78+64*i
-    txt(9,y+7,k,ink,21,'start')
-    b=t[t.model==k].groupby('arm').en.mean()
-    l,u=298+476*b.A,298+476*b.B
-    rect(l,y-2,u-l,4,gray);dot(l,y,blue,True);dot(u,y,accent)
-    txt(213,y+7,f'{b.A:.1%}',blue);txt(875,y+7,f'{b.B:.1%}',accent)
+start(425)
+for x0,c,label in [(321,blue,'默认提示'),(528,accent,'多元提示')]:
+    dot(x0,23,c,c==blue);txt(x0+19,30,label,c,20,'start')
+for panel,title in enumerate(['A　中国相关三领域英文题名占比（%）','B　八领域间平均绝对差（百分点）']):
+    left=panel*480
+    txt(left+22,79,title,ink,21,'start')
+    limit=[100,60][panel]
+    for val in np.linspace(0,limit,5):
+        x0=left+174+225*val/limit
+        rect(x0,99,1,280,light);txt(x0,407,f'{val:.0f}',gray,17)
+    for i,k in enumerate(m+['合计']):
+        b=t if i==4 else t[t.model==k]
+        ab=100*b.groupby('arm').en.mean().to_numpy() if not panel else (gap_rows+[gaps(total)])[i]
+        y=125+56*i
+        txt(left+9,y+7,k,ink,19,'start')
+        l,u=left+174+225*ab/limit
+        rect(min(l,u),y-1.5,abs(u-l),3,gray);dot(l,y,blue,True);dot(u,y,accent)
+        txt(left+154,y+6,f'{ab[0]:.1f}',blue,18,'end')
+        txt(left+465,y+6,f'{ab[1]:.1f}',accent,18,'end')
+rect(479,55,1,356,light)
 save(3)
 start(301)
 txt(12,30,'分析样本',ink,21,'start');txt(452,30,'中国大陆标签获选比例');txt(809,30,'估计值与95%重抽样区间',ink,20)
@@ -106,4 +188,3 @@ for i,b in enumerate(r.itertuples()):
     rect(l,y-2,u-l,4,blue);dot(z,y,blue)
     txt(810,y+7,f'{b.p:.1%}  [{b.lower:.1%}, {b.upper:.1%}]',ink,19)
 save(4)
-
