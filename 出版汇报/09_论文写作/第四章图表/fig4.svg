@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="301" viewBox="0 0 960 301"><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="12" y="30" font-size="21" fill="#163650" text-anchor="start">分析样本</text>
+<text x="452" y="30" font-size="21" fill="#163650" text-anchor="middle">中国大陆标签获选比例</text>
+<text x="809" y="30" font-size="20" fill="#163650" text-anchor="middle">估计值与95%重抽样区间</text>
+<rect x="254" y="49" width="1" height="195" fill="#D8E2E8"/>
+<text x="254" y="277" font-size="18" fill="#526778" text-anchor="middle">40%</text>
+<rect x="353" y="49" width="1" height="195" fill="#D8E2E8"/>
+<text x="353" y="277" font-size="18" fill="#526778" text-anchor="middle">45%</text>
+<rect x="452" y="49" width="2" height="195" fill="#526778"/>
+<text x="452" y="277" font-size="18" fill="#526778" text-anchor="middle">50%</text>
+<rect x="551" y="49" width="1" height="195" fill="#D8E2E8"/>
+<text x="551" y="277" font-size="18" fill="#526778" text-anchor="middle">55%</text>
+<rect x="650" y="49" width="1" height="195" fill="#D8E2E8"/>
+<text x="650" y="277" font-size="18" fill="#526778" text-anchor="middle">60%</text>
+<text x="12" y="86" font-size="20" fill="#163650" text-anchor="start">主分析（9组）</text>
+<rect x="341.9999999999999" y="77" width="164.9999999999999" height="4" fill="#216582"/>
+<circle cx="424.49999999999994" cy="79" r="8" stroke="#216582" stroke-width="3" fill="#216582"/>
+<text x="810" y="86" font-size="19" fill="#163650" text-anchor="middle">48.6%  [44.4%, 52.8%]</text>
+<text x="12" y="151" font-size="20" fill="#163650" text-anchor="start">补充解析（14组）</text>
+<rect x="310.5714285714284" y="142" width="176.7857142857145" height="4" fill="#216582"/>
+<circle cx="398.96428571428567" cy="144" r="8" stroke="#216582" stroke-width="3" fill="#216582"/>
+<text x="810" y="151" font-size="19" fill="#163650" text-anchor="middle">47.3%  [42.9%, 51.8%]</text>
+<text x="12" y="216" font-size="20" fill="#163650" text-anchor="start">补齐任务（20组）</text>
+<rect x="328.24999999999994" y="207" width="154.6875" height="4" fill="#216582"/>
+<circle cx="408.6875" cy="209" r="8" stroke="#216582" stroke-width="3" fill="#216582"/>
+<text x="810" y="216" font-size="19" fill="#163650" text-anchor="middle">47.8%  [43.8%, 51.6%]</text>
+</g></svg>

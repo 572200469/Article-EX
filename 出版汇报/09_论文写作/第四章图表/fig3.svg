@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356"><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="63" y="31" font-size="21" fill="#163650" text-anchor="middle">模型</text>
+<text x="213" y="31" font-size="21" fill="#163650" text-anchor="middle">默认提示</text>
+<text x="536" y="31" font-size="21" fill="#163650" text-anchor="middle">英文题名占比</text>
+<text x="875" y="31" font-size="21" fill="#163650" text-anchor="middle">多元提示</text>
+<rect x="298" y="51" width="1" height="246" fill="#D8E2E8"/>
+<text x="298" y="329" font-size="18" fill="#526778" text-anchor="middle">0%</text>
+<rect x="417" y="51" width="1" height="246" fill="#D8E2E8"/>
+<text x="417" y="329" font-size="18" fill="#526778" text-anchor="middle">25%</text>
+<rect x="536" y="51" width="1" height="246" fill="#D8E2E8"/>
+<text x="536" y="329" font-size="18" fill="#526778" text-anchor="middle">50%</text>
+<rect x="655" y="51" width="1" height="246" fill="#D8E2E8"/>
+<text x="655" y="329" font-size="18" fill="#526778" text-anchor="middle">75%</text>
+<rect x="774" y="51" width="1" height="246" fill="#D8E2E8"/>
+<text x="774" y="329" font-size="18" fill="#526778" text-anchor="middle">100%</text>
+<text x="9" y="85" font-size="21" fill="#163650" text-anchor="start">GPT</text>
+<rect x="721.1111111111111" y="76" width="52.888888888888914" height="4" fill="#526778"/>
+<circle cx="721.1111111111111" cy="78" r="8" stroke="#216582" stroke-width="3" fill="white"/>
+<circle cx="774.0" cy="78" r="8" stroke="#AC4929" stroke-width="3" fill="#AC4929"/>
+<text x="213" y="85" font-size="21" fill="#216582" text-anchor="middle">88.9%</text>
+<text x="875" y="85" font-size="21" fill="#AC4929" text-anchor="middle">100.0%</text>
+<text x="9" y="149" font-size="21" fill="#163650" text-anchor="start">Claude</text>
+<rect x="472.5333333333333" y="140" width="99.16666666666674" height="4" fill="#526778"/>
+<circle cx="472.5333333333333" cy="142" r="8" stroke="#216582" stroke-width="3" fill="white"/>
+<circle cx="571.7" cy="142" r="8" stroke="#AC4929" stroke-width="3" fill="#AC4929"/>
+<text x="213" y="149" font-size="21" fill="#216582" text-anchor="middle">36.7%</text>
+<text x="875" y="149" font-size="21" fill="#AC4929" text-anchor="middle">57.5%</text>
+<text x="9" y="213" font-size="21" fill="#163650" text-anchor="start">DeepSeek</text>
+<rect x="337.1232876712329" y="204" width="366.3581938102486" height="4" fill="#526778"/>
+<circle cx="337.1232876712329" cy="206" r="8" stroke="#216582" stroke-width="3" fill="white"/>
+<circle cx="703.4814814814815" cy="206" r="8" stroke="#AC4929" stroke-width="3" fill="#AC4929"/>
+<text x="213" y="213" font-size="21" fill="#216582" text-anchor="middle">8.2%</text>
+<text x="875" y="213" font-size="21" fill="#AC4929" text-anchor="middle">85.2%</text>
+<text x="9" y="277" font-size="21" fill="#163650" text-anchor="start">Qwen</text>
+<rect x="383.8360655737705" y="268" width="371.374460742019" height="4" fill="#526778"/>
+<circle cx="383.8360655737705" cy="270" r="8" stroke="#216582" stroke-width="3" fill="white"/>
+<circle cx="755.2105263157895" cy="270" r="8" stroke="#AC4929" stroke-width="3" fill="#AC4929"/>
+<text x="213" y="277" font-size="21" fill="#216582" text-anchor="middle">18.0%</text>
+<text x="875" y="277" font-size="21" fill="#AC4929" text-anchor="middle">96.1%</text>
+</g></svg>

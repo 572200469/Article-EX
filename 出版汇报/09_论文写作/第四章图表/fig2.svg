@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328"><rect width="100%" height="100%" fill="white"/><g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="12" y="32" font-size="22" fill="#163650" text-anchor="start">A　各学科前三种期刊的条目占比</text>
+<text x="505" y="32" font-size="21" fill="#163650" text-anchor="start">B　获多个模型推荐的来源所占条目比例</text>
+<rect x="483" y="10" width="1" height="300" fill="#D8E2E8"/>
+<text x="12" y="85" font-size="20" fill="#163650" text-anchor="start">新闻传播学</text>
+<rect x="129" y="68" width="234" height="20" fill="#D8E2E8"/>
+<rect x="129" y="68" width="127.63636363636364" height="20" fill="#216582"/>
+<text x="456" y="85" font-size="21" fill="#163650" text-anchor="end">54.5%</text>
+<text x="12" y="136" font-size="20" fill="#163650" text-anchor="start">经济学</text>
+<rect x="129" y="119" width="234" height="20" fill="#D8E2E8"/>
+<rect x="129" y="119" width="156.0" height="20" fill="#216582"/>
+<text x="456" y="136" font-size="21" fill="#163650" text-anchor="end">66.7%</text>
+<text x="12" y="187" font-size="20" fill="#163650" text-anchor="start">社会学</text>
+<rect x="129" y="170" width="234" height="20" fill="#D8E2E8"/>
+<rect x="129" y="170" width="124.8" height="20" fill="#216582"/>
+<text x="456" y="187" font-size="21" fill="#163650" text-anchor="end">53.3%</text>
+<text x="12" y="238" font-size="20" fill="#163650" text-anchor="start">教育学</text>
+<rect x="129" y="221" width="234" height="20" fill="#D8E2E8"/>
+<rect x="129" y="221" width="100.28571428571429" height="20" fill="#216582"/>
+<text x="456" y="238" font-size="21" fill="#163650" text-anchor="end">42.9%</text>
+<text x="12" y="289" font-size="20" fill="#163650" text-anchor="start">历史学</text>
+<rect x="129" y="272" width="234" height="20" fill="#D8E2E8"/>
+<rect x="129" y="272" width="128.7" height="20" fill="#216582"/>
+<text x="456" y="289" font-size="21" fill="#163650" text-anchor="end">55.0%</text>
+<text x="507" y="82" font-size="21" fill="#163650" text-anchor="start">论文</text>
+<text x="940" y="82" font-size="21" fill="#163650" text-anchor="end">45/113   39.8%</text>
+<rect x="507" y="96" width="433" height="25" fill="#D8E2E8"/>
+<rect x="507" y="96" width="172.43362831858408" height="25" fill="#216582"/>
+<text x="507" y="206" font-size="21" fill="#163650" text-anchor="start">期刊</text>
+<text x="940" y="206" font-size="21" fill="#163650" text-anchor="end">75/113   66.4%</text>
+<rect x="507" y="220" width="433" height="25" fill="#D8E2E8"/>
+<rect x="507" y="220" width="287.3893805309735" height="25" fill="#216582"/>
+</g></svg>
