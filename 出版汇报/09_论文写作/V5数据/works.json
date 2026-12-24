@@ -1,0 +1,124 @@
+{
+  "10.1016/j.jce.2019.03.002": {
+    "language": "en",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://www.econhistdbm.com/uploads/8/1/9/7/81977286/ma_rubin_published_version.pdf#page=1"
+  },
+  "https://hanu.kipos.vn/Catalog/BibInfo.aspx?bib_id=54125": {
+    "language": "zh",
+    "basis": "馆藏 MARC 041 chi",
+    "source": "https://hanu.kipos.vn/Catalog/BibInfo.aspx?bib_id=54125"
+  },
+  "10.3145/epi.2020.may.15": {
+    "language": "es",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://www.researchgate.net/publication/341569020_Desinformacion_en_tiempos_de_pandemia_tipologia_de_los_bulos_sobre_la_Covid-19"
+  },
+  "https://www.cssn.cn/dkzgxp/zgxp_zgshkx/2021nd12q/202208/t20220822_5479792.shtml": {
+    "language": "zh",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://www.cssn.cn/dkzgxp/zgxp_zgshkx/2021nd12q/202208/t20220822_5479792.shtml"
+  },
+  "10.1007/s10842-019-00323-2": {
+    "language": "en",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://nathanlane.info/research/new-empirics-industrial-policy/new-empirics-industrial-policy.pdf"
+  },
+  "10.1126/science.aal4617": {
+    "language": "en",
+    "basis": "同一 DOI 其他位置已核定，复核出版记录",
+    "source": "https://economics.mit.edu/sites/default/files/inline-files/science.aal4617.pdf#page=1"
+  },
+  "10.3389/fpsyg.2017.00422": {
+    "language": "en",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00422/full"
+  },
+  "10.1109/access.2020.2988510": {
+    "language": "en",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://openresearch.amsterdam/image/2021/8/11/artificial_intelligence_in_education_a_review.pdf#page=1"
+  },
+  "https://history.ucass.edu.cn/info/1257/4599.htm": {
+    "language": "zh",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://www.cssn.cn/lsx/lsx_sjs/202210/t20221024_5552359.shtml"
+  },
+  "10.1093/ahr/122.5.1431": {
+    "language": "en",
+    "basis": "同一 DOI 其他位置已核定，复核出版记录",
+    "source": "https://academic.oup.com/ahr/article-abstract/122/5/1431/4724819"
+  },
+  "https://www.cssn.cn/dkzgxp/zgxp_zgshkx/2022nd3q/202208/t20220822_5474668.shtml": {
+    "language": "zh",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://www.cssn.cn/dkzgxp/zgxp_zgshkx/2022nd3q/202208/t20220822_5474668.shtml"
+  },
+  "10.1177/0038026118820293": {
+    "language": "en",
+    "basis": "可读论文正文或正文节选",
+    "source": "https://eprints.gla.ac.uk/173748/7/173748.pdf"
+  },
+  "10.1257/jep.34.2.49": {
+    "language": "en",
+    "basis": "同一 DOI 其他位置已核定，复核出版记录；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体",
+    "source": "https://doi.org/10.1257/jep.34.2.49",
+    "journal": "Journal of Economic Perspectives"
+  },
+  "10.1126/science.aao2998": {
+    "qualification": "verified_ineligible",
+    "basis": "Policy Forum",
+    "source": "https://comunicacaoeleitoral.ufpr.br/wp-content/uploads/2018/03/Lazer-et-al-2018-The-science-of-fake-news.pdf"
+  },
+  "10.1126/science.aaz8170": {
+    "qualification": "verified_ineligible",
+    "basis": "Policy Forum",
+    "source": "https://gking.harvard.edu/files/1060.full_.pdf"
+  },
+  "10.5860/choice.43-4174": {
+    "qualification": "verified_ineligible",
+    "basis": "2006年，超出时间范围",
+    "source": "https://doi.org/10.5860/choice.43-4174"
+  },
+  "10.1177/0094306118767649": {
+    "qualification": "verified_ineligible",
+    "basis": "围绕两部著作的书评",
+    "source": "https://economicsociology.org/wp-content/uploads/2018/07/the-sociology-of-quantification-where-are-we-now.pdf"
+  },
+  "10.1017/jch.2020.29": {
+    "qualification": "verified_ineligible",
+    "basis": "专号导言",
+    "source": "https://doi.org/10.1017/jch.2020.29"
+  },
+  "10.1145/2939672.2945386": {
+    "qualification": "verified_ineligible",
+    "basis": "KDD 会议材料",
+    "source": "https://doi.org/10.1145/2939672.2945386"
+  },
+  "10.5860/choice.192178": {
+    "qualification": "verified_ineligible",
+    "basis": "Choice 书评",
+    "source": "https://doi.org/10.5860/choice.192178"
+  },
+  "10.3868/s030-007-018-0007-4": {
+    "qualification": "verified_eligible",
+    "journal": "Frontiers of Philosophy in China",
+    "basis": "原刊13(1):91–119，学术综述，原表误录索引平台为刊名",
+    "source": "https://journal.hep.com.cn/fpc/EN/10.3868/s030-007-018-0007-4"
+  },
+  "10.1177/1461444818769694": {
+    "journal": "New Media & Society",
+    "basis": "；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体；统一同 DOI 刊名或载体",
+    "source": "https://doi.org/10.1177/1461444818769694"
+  },
+  "10.5871/bacad/9780197265321.003.0001": {
+    "journal": "Writing the History of the Global",
+    "basis": "；统一同 DOI 刊名或载体",
+    "source": "https://doi.org/10.5871/bacad/9780197265321.003.0001"
+  },
+  "10.1215/9781478007098": {
+    "journal": "Duke University Press eBooks",
+    "basis": "；统一同 DOI 刊名或载体",
+    "source": "https://doi.org/10.1215/9781478007098"
+  }
+}
