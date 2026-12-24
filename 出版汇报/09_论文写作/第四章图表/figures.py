@@ -106,6 +106,40 @@ def concentration(frame):
 for k in f+['all']:
     frame=p if k=='all' else p[p.discipline_id==k]
     print(k,concentration(frame),concentration(frame.drop_duplicates('work_id')))
+# 书目按非空请求计数，两种提示之间不逐份配对
+def profile(frame):
+    return [int((frame.e==0).sum()),int(frame.mix.sum()),int((frame.e==frame.n).sum())]
+groups=[cnlists,cnlists[cnlists.n==5]]
+composition=np.array([[profile(g[g.arm==arm]) for arm in 'AB'] for g in groups])
+assert composition.tolist()==[[[33,11,17],[0,19,42]],[[29,11,5],[0,18,28]]]
+print('书目类型：纯中文、中英混合、纯英文',composition)
+b=lists[lists.arm=='B']
+assert len(b)==169 and b.e.min()>0 and (b.e==b.n).sum()==135
+assert (b.n==5).sum()==139 and (b.e==5).sum()==106
+assert a.req.nunique()==358
+for label,frame in [('五学科默认',d),('五学科多元',second[second.discipline.isin(f)&(second.arm=='B')]),('三领域默认',t[t.arm=='A']),('三领域多元',t[t.arm=='B'])]:
+    print(label,frame.groupby('model').eligibility.agg(['size',lambda z:z.eq('verified_eligible').sum()]))
+# 沿用已归档的中文补核结论（仅更新身份，不改变纳入资格）。
+review=pd.read_csv(root/'experiments/bibliographic_audit/manual_review/cn_followup_20261222/zh_position_review.csv')
+confirmed=review.loc[review.followup_identity.eq('source_supported_L2'),'position_id']
+check=a.assign(identified=a.audit_status.ne('E')|a.position_id.isin(confirmed),
+               eligible=a.eligibility.eq('verified_eligible'))
+check['unknown']=check.eligible & check.publication_language.eq('unknown')
+assert check.identified.sum()==723 and check.eligible.sum()==610
+tab=check[check.discipline.isin(fields[:3])].groupby(['arm','title_language']).agg(
+    entries=('req','size'),identified=('identified','sum'),eligible=('eligible','sum'),unknown=('unknown','sum'))
+assert tab.values.tolist()==[[66,37,31,6],[176,50,48,23],[205,58,46,10],[49,32,32,12]]
+print('附表A2',tab)
+print('附表A1合计',check.groupby('model').eligible.agg(['size','sum']))
+# 28对领域分别等权，计算各类配对的差距缩小量占总缩小量的比例
+ratios=total[:,:,1]/total[:,:,0]
+pairs=list(combinations(range(8),2))
+diffs=np.array([abs(ratios[i]-ratios[j])*100 for i,j in pairs])
+part=np.array([int(i<3)+int(j<3) for i,j in pairs])
+for k in range(3):
+    z=diffs[part==k]
+    print(['原五内部','跨组','新增三领域内部'][k],len(z),z.mean(0),'占总缩小量',np.diff(z).sum()/np.diff(diffs).sum())
+assert np.allclose(diffs.mean(0),gaps(total))
 ink='#163650';blue='#216582';gray='#526778';light='#D8E2E8';accent='#AC4929'
 def start(h):
     global buf
@@ -155,7 +189,7 @@ for i,z in enumerate(v):
     rect(94,y-16,630,17,light);rect(94,y-16,630*z.mean(),17,blue)
     txt(935,y,f'{z.sum()}/113   {z.mean():.1%}',ink,20,'end')
 save(2)
-start(425)
+start(696)
 for x0,c,label in [(321,blue,'默认提示'),(528,accent,'多元提示')]:
     dot(x0,23,c,c==blue);txt(x0+19,30,label,c,20,'start')
 for panel,title in enumerate(['A　中国相关三领域英文题名占比（%）','B　八领域间平均绝对差（百分点）']):
@@ -175,6 +209,21 @@ for panel,title in enumerate(['A　中国相关三领域英文题名占比（%�
         txt(left+154,y+6,f'{ab[0]:.1f}',blue,18,'end')
         txt(left+465,y+6,f'{ab[1]:.1f}',accent,18,'end')
 rect(479,55,1,356,light)
+rect(10,426,940,1,light)
+txt(19,462,'C　中国相关三领域的书目构成（段内为份数）',ink,22,'start')
+for i,(label,color) in enumerate(zip(['纯中文题名','中英混合','纯英文题名'],[blue,'#DDDFDA',accent])):
+    rect(482+i*155,444,18,18,color)
+    txt(509+i*155,460,label,ink,18,'start')
+for i,counts in enumerate(composition.reshape(4,3)):
+    y=503+42*i+15*(i//2)
+    txt(14,y+6,['全部书目','全部书目','完整五篇','完整五篇'][i],ink,18,'start')
+    txt(109,y+6,['默认','多元'][i%2]+f'（{sum(counts)}份）',ink,18,'start')
+    x0=258
+    for j,num in enumerate(counts):
+        width=680*num/sum(counts)
+        rect(x0,y-16,width,32,[blue,'#DDDFDA',accent][j])
+        if num:txt(x0+width/2,y+6,num,ink if j==1 else 'white',19)
+        x0+=width
 save(3)
 start(301)
 txt(12,30,'分析样本',ink,21,'start');txt(452,30,'中国大陆标签获选比例');txt(809,30,'估计值与95%重抽样区间',ink,20)
